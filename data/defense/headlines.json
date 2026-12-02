@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-11-30T23:10:49.690191+00:00",
+  "fetched_at": "2026-12-02T07:31:11.496182+00:00",
   "theme": "defense",
   "sources": [
     "日経",
@@ -13,16 +13,152 @@
     "SpaceNews"
   ],
   "fetch_notes": [
-    "日経: 49件",
-    "Bloomberg: 14件",
-    "Reuters: 19件",
+    "日経: 失敗 (HTTP Error 429: Too Many Requests)",
+    "Bloomberg: 16件",
+    "Reuters: 15件",
     "CNBC: 3件",
-    "WSJ: 5件",
+    "WSJ: 4件",
     "日刊工業: 2件",
-    "東洋経済: 3件",
-    "SpaceNews: 12件"
+    "東洋経済: 7件",
+    "SpaceNews: 13件"
   ],
   "items": [
+    {
+      "id": "hl-94a22961668e74b0",
+      "date": "2026-12-02",
+      "title": "三菱重が大幅続伸､｢防衛装備品輸出､1兆円規模｣を買い材料視 - 四季報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpdnhUUF9VbnIyX0pna2tvdlRSRDd0ZllsSkZLSnI2aUJrdjBuWFpyVGtWWllvVFdydDZhamtxUmF1NWRMNXJBUDltWWlVWHg1cG1UWnVwTQ?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-02T04:29:04+00:00"
+    },
+    {
+      "id": "hl-e45bc186978640f7",
+      "date": "2026-12-02",
+      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+      "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+      "source": "SpaceNews",
+      "published_at": "2026-12-02T04:08:48+00:00"
+    },
+    {
+      "id": "hl-5e161d004547820c",
+      "date": "2026-12-01",
+      "title": "UK sets up new command centre to boost homeland defence",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS09oMEkxa191dFZPZnpPeUdFbmRPQzBKLUFfZTFXODZNTjA0eUFUQy00Vy10b1llbWFPU0luZXJHNktLaTFCa0hRV1V6R3ZxZmZjb09vUllNenpmWi1yU0J5Z3ROYVdkNUdKSUE0QWRfYnZBcFlOU05ubDl1TjZTLTJpYXdQUHVzY1Riek9KcjN4bHAxaE1TYld3R0RiY2dQZHJ6TjJpZ2l0d1pSckRndnRfbUJEdw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-01T22:38:35+00:00"
+    },
+    {
+      "id": "hl-181b87f2b9080e2e",
+      "date": "2026-12-01",
+      "title": "Trump says Turkey agreed to get rid of Russian S-400 defenses",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNKOUVXQ0RjMEZWS25JUDFzTVFNTlltVHp1TWJIclNJd3F4MEFZeHBtdVlkT2lsZTNEd2JBYUNnaHh4UWVpSkY5a0J2akp3d0hlT0NMNW1IZHhVRldkc1dadXZvd1YyN1dPOGZsd2FsbkkzLVk3S0Rpd2xHOFJWMlJXLVE3X0dkT1Mtd0lKVFF4WEdrR3YwRFZaZHBBV2pzSUppazdYdUJELW4zRDNRRi0xVGNYT0VOUUgtLWp3SQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-01T21:52:23+00:00"
+    },
+    {
+      "id": "hl-0d0ac03c3ff88672",
+      "date": "2026-12-01",
+      "title": "ヨーロッパで動き始めた税･国債に頼らない防衛ラベル債や個人向け防衛ファンドなどが今後の防衛費を賄う｢第3の道｣に",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01U3FIM3N2NnVhakRnNmhwZlBOZGFpbTNNOWdZc2dPUVRuenFtQmQySFJYUVpXN1JuWHB5MkFJR1lsWG4zTkZWelJzV0lJc1dmakFqWEIzcEdUQkk?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-01T20:50:00+00:00"
+    },
+    {
+      "id": "hl-0c4696ff00a38a93",
+      "date": "2026-12-01",
+      "title": "ヨーロッパで動き始めた税･国債に頼らない防衛ラベル債や個人向け防衛ファンドなどが今後の防衛費を賄う｢第3の道｣に",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nNGVpMi1PS21vNTFmY0xpT3pMaHc2TlVaSHlrUHNMYWQwVWlJeTlzUXlVZG1ueklRTEZlTlotTU1JWHBUd0V5bGpMam1xR0JKU3Y2aS14d2FTNl8wNXNj?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-01T20:50:00+00:00"
+    },
+    {
+      "id": "hl-463da5ff60d21cfe",
+      "date": "2026-12-01",
+      "title": "Turkey Says It’s Ready to Give Up Russian Missiles for F-35 Jets",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGhzeEVDYTVXRXNzR0xCYnVhckdLSE5VSS0zdXBvY3dYbTJhZFR4djFXMFhveU1ZRTJ3RUNTMVJnTGxBazlXV1ZMNzZaS2NkaVY2OXFtSGpHV1BGcHY1NVluaHdpbHRXOWNMbGZSc0dLM1ljOUxyWUhWdW9XeGw1SDRCOHpxQ0R2aUdtMXF5WEVjQlNkYTJJS2hYZXppWVEzWWhnTlQ3Y244S0lQS3FwVVRmWmpCZw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-01T16:59:44+00:00"
+    },
+    {
+      "id": "hl-f3766bb5cdd6e905",
+      "date": "2026-12-01",
+      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+      "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+      "source": "SpaceNews",
+      "published_at": "2026-12-01T15:45:53+00:00"
+    },
+    {
+      "id": "hl-edbf76332ce68f4d",
+      "date": "2026-12-01",
+      "title": "Poland to provide immediate support if NATO eastern flank attacked, defence minister says",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkpEdm1SMDBKSk9PRWhwUjZYNGJ1aGhsNkF5b1dWOGFUcDRObjZLNklhTG56a2p3UnZEWkp0ZXItX1pGMjRONHQtYU0zN1c4NUxuZ1V2YThfTHNhd0d2RFRaa1BOR0ItQVJpNlZESVItZndFQXpFRE55dktYeUYyc3ItS3JHRjBuaXdSZlJNR2JmQ19MNkEtczJ2MVJBb2hoSW1ja1FlNHpBSFJLcnVQZWxnbks1dC1QLTBFTzRyd3ZDWjhBN0hEOFdXMEdnVF9YZWlTQUN1M291eXM?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-01T14:16:13+00:00"
+    },
+    {
+      "id": "hl-1a1e052787f9f01a",
+      "date": "2026-12-01",
+      "title": "NATO Opposes Shooting Down Russian Missiles Over Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1huX3R1U01WeUFzek1IUjc5YllubnFLd3BYLVo4R0FnQ0pPdG81azlVbDRHY3VZdWJIYWN4R1VsN205ZGJPVGNuZnZGZzA5b0F2UzRaQ2hhb2NoUV9ZUGV4OVBMSDVYWkdNV2xVc3JOcjl0b3VGS3liNkhfbldyOFlXeWNhN2xvU3YtYW9SZzNoQV9rUXFRbDU0djJYeFo4VkdUUTB3VXVRMlk?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-01T14:04:20+00:00"
+    },
+    {
+      "id": "hl-b8043577182d22f7",
+      "date": "2026-12-01",
+      "title": "Russia Launches Daytime Missile Attack That Kills Five in Kyiv",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZDBtS3lUeUQwS2s4bzRfRm5vbGlJMDZTUVRka2k0Rk1xRzMzb2dOeDZGWmxQMTNucFZZcmVIdzRvVGhBNV9fbVFTUlNaZ3dEN01IRG5vZk5LVnV4dGRpdXBwaU9sZUEydXJrVmdXRllRb3YtX1pDSTI1TW9KUFFTOHlKYnJkeFBhTUNPVThPamF5SkNYenc5bHozOEtpQW0xU3dsNmRlS181ZkdMdmg4YTRnQVBvdw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-01T13:06:08+00:00"
+    },
+    {
+      "id": "hl-a0167570046d4f86",
+      "date": "2026-12-01",
+      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+      "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+      "source": "SpaceNews",
+      "published_at": "2026-12-01T11:00:00+00:00"
+    },
+    {
+      "id": "hl-9f12493a9fac6418",
+      "date": "2026-12-01",
+      "title": "Escalating Ukrainian drone attacks shrink traffic at Moscow airports",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc3NNOHp3ejhBQVRnSmdVZGdQZEd0N21TNjBQaklaZmd5Q0NsX0VNQWlxM0dRaDFjMTV0WWIzaVNCbTZac3ZkUDg1eklOelItczI3YTNJVFNsNWJpS2p5OTBlSFFSSXlzZUxTOG1BejNjNHFkVUZXQkQ2amJsUFN1ZXVPaF9Pc2FENGJqQ3JwU3o2Xzd6SlZrUWpoMTl5dUFTdHZYeVhCM1p5NVVPZXNGRXZQSnFYWnhJSWowMGFkd194bHhacVVj?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-01T07:04:00+00:00"
+    },
+    {
+      "id": "hl-8f36dd92b5863921",
+      "date": "2026-12-01",
+      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZk5lTmdCa1UtNEVwQUFnSWYtSDB6TC1KZ2lsTkRWal9QZ2NzYXNvRFBNUE9NeVhmRS1nMmYwWlZUTHJNTXo0LTZsNXJaVjVjQXBVQjk4eTc0X1N0YjJXdDFESDJoSTN0NWN5U3U4cTXSAXZBVV95cUxPUk9MX243N1A2alJHQWlvMGsxRHN6THQ2M2JnMjZCeXJfSUFJeWljUldKTnhIbHhjVXJPQjhEdFY4d09JSzVOODJfaGlYWk5wV2VYN0NRenhZa3h5OTVCaF95TTlNYzlhTTVBVnBDUG5IZS1UNzl3?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-01T04:06:00+00:00"
+    },
+    {
+      "id": "hl-6e8190d622a58fae",
+      "date": "2026-12-01",
+      "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2FYMS1ZaVlMT19lYWdnQ3dzNkVvSnVPb1d0dE1EWmRwVUJrR0JKd2pZRmItMl9qQXpIcUhZMGdfN3I1bUlfY3ZzNnhORFUxQTBXSDJJYVpiZnJiWFMwZ1dVckxWSjg5SkVub3d6aUxMRktRR1A2TmRpRFBaVXE1am11aDdweVZVSVR1NXhzSnVOcndfVkhObm5B?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-01T00:10:00+00:00"
+    },
+    {
+      "id": "hl-2083b4a5ed03a338",
+      "date": "2026-12-01",
+      "title": "JPMorgan Channels $10 Billion Into UK Defense in Security Push",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGdkMUlMaHVWOVZXUk1XeXRlS1RMNTdfNFJ3YUlUdlZQZG5PNU5vN3F5RURMbXRyaHAzUEx2QzV4bHE0OEtRZmZYWGw3VmF5RHlGMlRla3JKNlJtekRZSzFZR09XRDV6cU14ejM4YnVNVW1MZlRfTXAzT3g1Wkg5QUduS3hZRE5lMmdmeXZzZEhfX19UTUoyYTNhNHphZ3VQS25ueUlfN1AwTVl0QmN0cmdn?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-01T00:01:00+00:00"
+    },
+    {
+      "id": "hl-207a96e3dfae4571",
+      "date": "2026-11-30",
+      "title": "MLB pitchers cheated fans by rigging bets, prosecutor tells jury, as defense questions motive",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOEt3NFRlRGs4T2o3R0JjOXFVcFFscS1LMVlMMnNMLU96WXJNSVJUVWVycEFhTFR1SzVNbGVwRUZ5bXo5cjNvYXBiZnQzaC1HMjREU1E2bjh4T3BYdjBNLThUUFdib21GeUJjSlRQRl9DYzNEbXJMMFQxakFvOFJCSkE4SzRxN3BVVk9XcWhjSXBEM3UzdlZralZzek5CbEU5RkRURWdWdm5ZZFNkLUdGTy12OGROcVdEX29fU1JrVGp6VHlpb2RteQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-11-30T23:18:00+00:00"
+    },
     {
       "id": "hl-1fcb4326144b5302",
       "date": "2026-11-30",
@@ -30,46 +166,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1lxdWhWSmNRM0xCbm9pelpZZlV0ZUNIWHA2Z1ZVQUZGT0NsMEV5QUxRUXI0MGdLSm5oQWZ5eUh6eHg0bEt1ekVLbnU1c1hoMjZBNThlWnFYemlRNF9SMUxTZTNLaVl6Q2E3MEt4YmpLZEJ6ZUp4VF9UZGUxUUNLT3ZpdWVqTDhndVR6cnhxU1NxeFFZdEcxN1oyRVBfa1lYUlp4UWdDNy1QTzN4YUhZY3NB?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-11-30T21:41:11+00:00"
-    },
-    {
-      "id": "hl-ee3f9358e743bdcb",
-      "date": "2026-11-30",
-      "title": "安保3文書改定、スタンド・オフ防衛偏重に警鐘 香田元海将「まず戦略ありき」 - 日経ビジネス電子版",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYMzE3SDM1OW40YjZkcDUzVF9pQjdZWVBNaGhUTllJcGc2RDF3UXVVY2QzRFRUZnNFR2ZWS0xITVNyNVBGWHVHY1VEdHpZZUhBNnlVZThTN1hSSlV2SmlaNEU4ZkNKcUU?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T20:00:00+00:00"
-    },
-    {
-      "id": "hl-edc888e89da9e322",
-      "date": "2026-11-30",
-      "title": "電磁砲で10連射、防衛装備庁が成功 急速充放電がカギ",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWd3emVTYkNHak1PNFAyOHQ0ZUhoRFNyY2lOV0JwcFhoN1ZLR2E5TXdSbUlaUGg5aEY0YmtmZkNjVmNNMXk1bTlENkJZTm1tbk40NnFYbDM2T1hjRC00dVRyY2RDWDFlLWh3OHhFNG82THY5TFdBcFlDSlAxcVUwV2ZIMVgtQ1k?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T20:00:00+00:00"
-    },
-    {
-      "id": "hl-8323e573e6c1f822",
-      "date": "2026-11-30",
-      "title": "防衛産業に財政投融資、有事の増産や新興支援 税収頼らず捻出",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nRHVaUV9kV1hER0NiRUxiNVFKeDR4RXY5LTZqcnFTWVRvR3FRTmZ4anBmNWUxdzNPSEhiaDNmbXFHVjZyMTBET3VvNzBjM3oyLWd6ZFFVRUxQWTctbC01M2pGcHlTWlZqbjQ0Tg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T20:00:00+00:00"
-    },
-    {
-      "id": "hl-fb312546fb87b62e",
-      "date": "2026-11-30",
-      "title": "ドイツ株30日 反落、防衛や消費関連に売り 半導体・AI関連は上昇",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhM2dXSHVyYUdzYVZSNmwxTnR4eVVlOHFrMXNJdXZiZVZGM0htT242YXJJWXJ2dFRMcGxwWjFIRlpoQVRVNDUtZ2RMM09wTTZ4OXE5LUdXWDlIM1B1MTMxTUlmU2JnR1licGhqTw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T19:27:29+00:00"
-    },
-    {
-      "id": "hl-cb01d30de93fa489",
-      "date": "2026-11-30",
-      "title": "Global defence bank launched as other nations given extra time to join",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0Q4RENlakh5dFNadjdPREdqWUlNdUVqekh0eGc5bVZmemZ3SkNuMXFjeFhGUmhGcjZ3Q1dZSzJMcXpDN2R6UklRblEzSUp4RmJXbzZDT0dvdlhpejVoQVRVaUVZOTRyQWtxY0tDUzFma0t1OVZrWTBKeGlvRVYzU2tHM1h4czZ6SFJhUlpNRFk1WmpxcnpNX2VZQ0F5N2hrb0tVVTFGVHVyQQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-11-30T17:45:01+00:00"
     },
     {
       "id": "hl-1aa9649af41fee30",
@@ -96,28 +192,12 @@
       "published_at": "2026-11-30T14:00:00+00:00"
     },
     {
-      "id": "hl-4e044bb015bd8a60",
-      "date": "2026-11-30",
-      "title": "ボクシング増田陸「われながら面白い試合」、初防衛から一夜明け会見",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Q0tzeUhTVFlJbUpIZzBqU2ZYMzB6cXFyMTF4SGZsQ2xxbFJwZGJDeXcxc2xiNW93UUlmSGI1R0laWTdEclNOTVhWTVBIdmRHQ1FoSk5Md09EeXFWNkwwWUdKZjYtNjFjZzd2dg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T11:01:10+00:00"
-    },
-    {
       "id": "hl-5fbb24fcef732a4e",
       "date": "2026-11-30",
       "title": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMnFsX3MzWEtVQ0VvMFBlRkxoU3F2ZHJETkRERzloM1pKemYzd2htcXlVdTRVeFpGNEo4QzNfblJNaVRBMkZXYnpxY1pLZHUxLWc2SlJZTzVTaUJDa0ZaaDRKYl9GTV9uLUEtRFVDQ0hnUE1yV1pHSUZ5dFU3WlpTRGVUdVhpd3luT2RoUjRQUDVTU3JNSzBvbThVdlhrbVVLajdLRUdubk5VenVHd3lwLWZ5d2I3YzFaQUN0WXEtMFF0T3ZqaDloUW1XdzNWdkl4eEtBWDBB?oc=5",
       "source": "Reuters",
       "published_at": "2026-11-30T10:45:26+00:00"
-    },
-    {
-      "id": "hl-985f5833bd4b00d2",
-      "date": "2026-11-30",
-      "title": "防衛費の決着、消費減税法の成立後に 31年度総額をGDP比3%弱の案",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vT21zX290ZVNQQkRPaUI1NWJtdFVTREQ1ZGxmWm5kTFd4dXlVZEpkcXZBanNPaTIzSC1CLVUtUHloWlR1b0RvSFpQQlMwNkRiMWVVanBGakh3V3EzVFpZdHZoSkNuenJYZVdmOQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T10:10:00+00:00"
     },
     {
       "id": "hl-05610168c6a1e1f5",
@@ -136,28 +216,12 @@
       "published_at": "2026-11-30T09:40:48+00:00"
     },
     {
-      "id": "hl-30cf1ace1330d73c",
-      "date": "2026-11-30",
-      "title": "サカナAIが防衛子会社、伊藤錬社長「海外企業との連携や出資も検討」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rbnktWGQxVjg1OFo2RUhuU2hFeC1oaVF2a05GM2dyZ1ZCVUdLX3pHNmhONzh6RlNmWDB4c0xYS3lOaU93Y3BqMkhpd1pqVXBUYXF0N2VBdzVzU0ZBeHFHdHZDeDFzRHlQamtvdA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T09:01:44+00:00"
-    },
-    {
       "id": "hl-e409dd05bbce4ec5",
       "date": "2026-11-30",
       "title": "Canada Moves Ahead With Defense Bank Despite Slow Recruitment",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTBkaWNMalJ6QlpxWFBuRWJkTjZXUHJSekdxa01kcl83d0FzVEFXOHZjNDlXTFhjdnpSY2I3U3Z1VU1aclJySmpEMjk0em9CX0VUaVloUFB3aF9TMG4wYU9XRHBUZWoxeGZ1cXBTdUwtZk14a21tTmFMcWFVYkxYWmx5LTlkN3FBS1BZdW5vX0EzMEo3REIyb0VmUGQ2MzJMdUFXTXdaVVpRdlRwMEpNZGFYZWpoaTlyUGpRbEFGeHN1MFp1cHc?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-11-30T08:00:00+00:00"
-    },
-    {
-      "id": "hl-800c8b0edcfe501d",
-      "date": "2026-11-30",
-      "title": "【長崎】精密部品の新田鉄工所、5億円で新工場 宇宙防衛関連の受注増に対応",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40ekppRnZWRXF5YmE4anluYVExUHJLSkdDb0dEY3hZemYtQnZJQ08yMjhZNzNXTzFoNC1TZlZNOXRCVzBhcTdHOTVMRkZsSDM4Qmo5SzJkMkN0UUE2Y1lJdlNzRmtHR0Y5bmpVLQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T04:32:58+00:00"
     },
     {
       "id": "hl-9fa3b9fd741acfc2",
@@ -176,84 +240,12 @@
       "published_at": "2026-11-29T20:00:00+00:00"
     },
     {
-      "id": "hl-25cb6fdd03b6b242",
-      "date": "2026-11-29",
-      "title": "防衛費「増額を」計53% 「増やす必要ない」37%、日経世論調査",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JYmlIeWpQSXpTZlhsOUE1YnU0b3JURU9SRGxQR1RzbC11eFBITHBsMDJyUTRMOW4yQWdOenJxUE9KSmJZRVVIOVlMenEweVZyd01WLUxNR2tPYS1TRFlWZmJQMHZVaUpKd0pKbw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T17:00:00+00:00"
-    },
-    {
-      "id": "hl-71afa340634a4e20",
-      "date": "2026-11-29",
-      "title": "スイス国防省高官「日本の防衛企業を誘致」 ドローン技術で協業意欲",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRdmwxVmdkMkF5NmZ2Z2NxQXBPeGZMUndOVDd3ZVhZRVNDVll1T1FjTkdmamhUZjVMb1liZ0t2TzIyOGp5UEpBRGZremxGQWZGMENMY0l2MG80dEtndjB5SHlJRUpYSDdtUXF0OQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T15:01:00+00:00"
-    },
-    {
-      "id": "hl-cab23f65e156fec3",
-      "date": "2026-11-29",
-      "title": "ボクシング増田陸、激闘制し防衛 4回鮮烈ダウンで堤聖也にリベンジ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlOENzZEE5bWRrTjVmVWpNSmRDdTVtTFE0c0FMVV9qdHNJTE1SaG9uWUNMTDNXZFJWMlljQjhLMERQV3BQYzNSaUs4cUFvVWh6UTFia2VTYTlSWktYQzBCXzVtSFpobzUyVHJpSQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T13:55:36+00:00"
-    },
-    {
       "id": "hl-03d85453416b664a",
       "date": "2026-11-29",
       "title": "Czech President Calls Defense Minister’s Actions ‘Destructive’",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQektOaFVPRmZkcTdrWXY3Z0VqMks3WXc4LWpTNVlGLWdsUEI1WTFhX1Z6RlZfU1dsTU5TWVI4eXhBVC0zSHNYSWJ4UUZPQ012WFI4SFhmX0lzVlhzYkJJMHpkYVRXeTBwSFlMU2tNdXc5TUFnV1pzRnVmWEZsRFZuUVBFTGZnWFM1RGtyaFl2RjJfUzlOSXJFT3l5VUtYS1U4UXpVcy0wTzFOakpRSDIycQ?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-11-29T12:59:06+00:00"
-    },
-    {
-      "id": "hl-a07c56ff23a73979",
-      "date": "2026-11-29",
-      "title": "ボクシング寺地拳四朗、KO防衛 世界戦20戦目も充実の勝利",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OYVRMbDItcDc5VmdLaGtKZGJ6cUdROEM4X3lpWllIenFIbURyR0U2Um9iT2NpX0ptai1TdTdCTVRtdkZzbTFIcTZSWGVIT0hBaW9kTndMc2xKa1pQMzJWN2ZZS25OYmV2ejI5WQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T12:48:18+00:00"
-    },
-    {
-      "id": "hl-bf38ce3fe75da94c",
-      "date": "2026-11-29",
-      "title": "ボクシング増田陸、堤聖也下し初防衛 寺地拳四朗は5回KO防衛",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoVnBTNWN4SE1kdzRMOExNb19adHR6b1JlR0swNHd4cnlQY1dMbVNfYnRJLV9yemlmb0RlX2QycXJzWFhDVkhJOTFCWFdLSFNqOS1fMU9IMXpSdkNORno2NHByTi1JLVBOa2VSZQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T12:31:01+00:00"
-    },
-    {
-      "id": "hl-8b4326cdd3582301",
-      "date": "2026-11-29",
-      "title": "パキスタン軍、サウジアラビアに部隊派遣 防衛協定でフーシ対抗か",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NOElIOXJ5RGZZRU1pR2syOGJzeW1HdEZySVlCWnpWSjJvRTR2V29tRTFUN0gycmMyRWtlYWNhd2lkdkNWTktoYkRONDZHRzk4bVpDMDNhTy1rXzhOTHNQWmY1R1k5ak44UVFmbQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T12:10:58+00:00"
-    },
-    {
-      "id": "hl-6b6829d5a4f006a7",
-      "date": "2026-11-28",
-      "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-11-28T22:43:55+00:00"
-    },
-    {
-      "id": "hl-7fff5f44e9846fea",
-      "date": "2026-11-28",
-      "title": "防衛費拡大、高市首相は国債発行・増税に慎重 欧州では起債の動き",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtckIwN0x6QmZTSzdNSXpyTjhHWXE5ZHhJNmNUMHR2Rkx3MWJjNUdtR2EtWDJ6Z1F4MzdBMnhLa2dsZlJWaHd6WUZUbFVLWEVOMXJiNmpDcklabTFNUGl4WHUxeDd2MHN5VzJYUw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-28T09:34:23+00:00"
-    },
-    {
-      "id": "hl-92750db4ce0bc59e",
-      "date": "2026-11-28",
-      "title": "U.S. military repelled drones at UK airbase this month, FT reports",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOREYzRHVuWjlfbXE3Wm5OM090NXgxVXMwTDQwZEtESnlwc3cxSDJOS0w4dmlEUElIRjJYX05UdUF4b2l6WXNuQ3ZKMVV3WkFBUnl0bm9uTUpSM3I5T090UTJFQ3ZhV2xmVUQ3ZjhseVFScHpiMGQtSzFUV2lOckNUakJvSVQ0VzBtWF9KVTM4TWh3Rzhib2l6bHJyODNFRXFPN3fSAacBQVVfeXFMTXhyXzVnX2VhX1VUTVg1eFIta1JaNklMTFlzcVF2a3ZDNnV6WlhHY3VnclNsUkQ3TjE0YldRSVZRdG1HZUR1LUZwclJNdlVSaG05aE9TUGFwbnNrUThZTnA0dGdRMi1rWm9mbUJmRGNCYTNXNWRPeFI2c1NNMFhhT3FyUDdhRWlCUDZJY0JyWEIwdFdRbTlKS2VpR1RPZEhKcGsyNVBYNGs?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-11-28T07:40:14+00:00"
     },
     {
       "id": "hl-67b81504f83d8123",
@@ -280,10 +272,26 @@
       "published_at": "2026-11-28T03:30:47+00:00"
     },
     {
+      "id": "hl-5e44166f3d652bf8",
+      "date": "2026-11-27",
+      "title": "｢傑作機｣と礼賛された海自P-1哨戒機のお粗末な惨状､防衛省と軍事専門誌が直視してこなかった国産機の致命的欠陥",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JN2FyOGE3MUhlUkYweEhCelFoUDhpeDEyVERaRUpBV1dlTnNmUkJBaFhQZERpeFQyaThDNVBFZUdfNlVVaW05cWo1QktJa2Y3WFFOd2xBWWtJcWM?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-11-27T21:00:00+00:00"
+    },
+    {
       "id": "hl-4432e95dba7c0f45",
       "date": "2026-11-27",
       "title": "｢傑作機｣と礼賛された海自P-1哨戒機のお粗末な惨状､防衛省と軍事専門誌が直視してこなかった国産機の致命的欠陥",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxcnlHeUVLank0LURXTmgzaERGcDlBR3hmazIzcng2aUpLdGdjMURGRFdFS25vNENLTnRIYUZiX2ZVWFp2QjFlcjNNOEc3V3J4eS1lQ1NFUkhwUGEyMGpN?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-11-27T21:00:00+00:00"
+    },
+    {
+      "id": "hl-05b18609e7592f9a",
+      "date": "2026-11-27",
+      "title": "｢傑作機｣と礼賛された海自P-1哨戒機のお粗末な惨状､防衛省と軍事専門誌が直視してこなかった国産機の致命的欠陥",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qelFSaUJHRnY2Tm1EY0Y1OWJ0LTgweVlJMG9HMUpWYWJZT3d4MFF5NHNGRXYxeXhWRHV2di1yXzh3dU9YZDRtalQyR2hGVEgwRUpDNVJ5bzh6anc?oc=5",
       "source": "東洋経済",
       "published_at": "2026-11-27T21:00:00+00:00"
     },
@@ -304,52 +312,20 @@
       "published_at": "2026-11-27T15:35:22+00:00"
     },
     {
+      "id": "hl-bad89478808a6dc7",
+      "date": "2026-11-27",
+      "title": "‘Peace Through Strength’ Review: Reagan’s Military Resurgence",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTRSYzRVdlYxbGM3Y25QSGlwcVlCREJsa1NJVE43QjdrOEFqODY5VG9OendQM1JUVDdfek1tV1IyOW9Idml0Rl95cXFhd2ZfQjRqSktudmo4aHpsMFlZZ2taMFF5SlNxOGE2emw5RXNHYlc2RnFLM1VTRmU3SGhyVC1hX1dhVjRuU21HMElqbzJaTmVZRWxfZEc3Sl80LWtEdW1kb1BJLTk?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-11-27T13:00:00+00:00"
+    },
+    {
       "id": "hl-4721a7c5f9ff9677",
       "date": "2026-11-27",
       "title": "Russian forces hit Kyiv with ballistic missiles, seven wounded, mayor says",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUhrdXc0NFhybXpCcmF1VjM2RlFseVBqOW0xdXJBQlZWT0w5TmZRTjFTbEpjWTVlZHBmMHZMQ0tVcm5OMnk5RjhKWklxQlFfY1hDQTB4dmZNQWwwd2tLb0xLNGRNbUpNXzNCZGw0Sm1fNlhkSEUzNUZvQ2hkVHNOMGhOOFJlSnZJcXQ4UldFb01FY2J2YmpLUW1NTi1rWnRBb3c?oc=5",
       "source": "Reuters",
       "published_at": "2026-11-27T11:10:42+00:00"
-    },
-    {
-      "id": "hl-193abc23611cbca2",
-      "date": "2026-11-27",
-      "title": "国民民主党・榛葉賀津也幹事長、防衛費「70兆円程度は必要」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QbW4zSnZlM2hxUmhGaXVNaEtEN2V6MFdTbGNJYUpjX1BVQTl1RDFxaTFtckdTSld5bm9GVkljRjRQRklHNXhkUXo4dzdiRG5NSG1iUGlHeVRCekh5T3BPQ0hnRFZLUkpicVhidw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T10:30:00+00:00"
-    },
-    {
-      "id": "hl-cb7809d764f55bbe",
-      "date": "2026-11-27",
-      "title": "小泉防衛相、献金「公選法違反せず」 返金済みと説明",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DZVNDVjVVQlNEeko2ZjBOWWF1LXJGUnJ6cXozeC1NQktfTGJ1NS1kRzc1cHhmVzg1YklWblJFYWJTa3lsZmJ6VmVkMHlRbmRtMTIybnR2S0FaeUgxR3poNTdhSEE3RGluTlZyNg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T10:00:00+00:00"
-    },
-    {
-      "id": "hl-8762dbf20b602521",
-      "date": "2026-11-27",
-      "title": "ボクシング、石井武志「一番成長できた期間」 初防衛から一夜",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93Sk9fejU2YnNiU2pSRXBCclZsQ1pyOXdScV9MdEx4SHJJQk80X2wzaEtpMEJ3QS1aRGJJN2NRbnlfQU5QNjhUUExQdE9yMHctUk1sVnI3dnJMM2daOEl2aEVOclM1QXIxTUFtag?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T09:49:52+00:00"
-    },
-    {
-      "id": "hl-f4a3e037255c673d",
-      "date": "2026-11-27",
-      "title": "サカナAIが防衛特化子会社 社員・機密情報を国内に限定、受注拡大へ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MT0EyLUMyQVlaLXBhT0YzLWxkMDJvSy1fVEg0RGFqLTlEUGRid213VElacWF5aGRvQmlCcEs1NXZVdm1uZnlFLTJ0eW55OWV2bW9aS0w4VzhWV21aTmVHVVM3SnUxcWdZZ19XZw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T08:00:00+00:00"
-    },
-    {
-      "id": "hl-1550f6e92c6c1629",
-      "date": "2026-11-27",
-      "title": "三菱重工が反発、政策面で防衛事業への追い風（27日の株式市場）",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95WHpPMVd3eml6T0k1Uk5vcmFDcTNTeTBrNkdPTC14XzU5cHNKU3hPQWpDMFNudllFMV9xMlA5WmQxZ2JUWm1PTEpwVjhxekFYWHVyOUtKOVVIeXUwRjAwVGNEZFlkVVA4M3Myaw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T07:30:00+00:00"
     },
     {
       "id": "hl-76c9c5169e0bf07a",
@@ -368,44 +344,12 @@
       "published_at": "2026-11-27T05:01:00+00:00"
     },
     {
-      "id": "hl-376e3bcc4091bce5",
-      "date": "2026-11-27",
-      "title": "三菱重工業株が一時4.8%高 「政府、防衛費5年間56.3兆円で調整」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZUURtQ3dySV96cWxXUWZHanRiOGZ1N2lLYmE5cnpJXzMxS1VrdDllU2k3eHpMR1J5cWRqWVl5Qm55cTNYNUYzNFQyWE9kd0daT3RkU24tZ1p2M2hjbHZBbDFGbU50T0dWNlVzaA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T04:18:25+00:00"
-    },
-    {
-      "id": "hl-3bcc083c28dd1ce0",
-      "date": "2026-11-27",
-      "title": "防衛省がAI活用拡大へ新組織 データを一元管理、新方針公表",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81SzZKeWFEa2ZZTjFCci11dGtVMElsTFFHQndJbXh5YVpfeGpnSjBYcnJBVTFucnZJak5xVzh2dll6dElhV2VvQkZWdXBRajJ3N21HMVpxakprYUVaeWp2ZGtFQzh2X3k2VVpUMQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T03:00:00+00:00"
-    },
-    {
-      "id": "hl-537bec9744708e60",
-      "date": "2026-11-27",
-      "title": "防衛費財源、個人と企業「応分の負担を」 経団連研究会が提言",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UcnZ3ZXJqS0pzejJOZDhpMW9UcGVPczJRM2ZzWXRPWF9Jd2pma1BkT0tPVzZZTC1vNHZRd2JWVVgxWFo5clFMWHh1ZXRjMFFaZ3hjRE1lVS1mRU1VcEFSb0NNeVM1Q0pxMS03cg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T02:20:05+00:00"
-    },
-    {
       "id": "hl-9d9da7267b205ac7",
       "date": "2026-11-27",
       "title": "テラドローンが買い気配､ドローンとGCSを防衛装備庁に納品 - 四季報オンライン",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91Ml9KMFVoVDhXNGNQUEFHWGloXzd4elY5WHVUSUZXMDcwOU9mZ28zQ2ZURFFNVlNkT3NfNW1IWjhjc2EyQ2RzTjJtVWpIRHJhdTJZWmt0aw?oc=5",
       "source": "東洋経済",
       "published_at": "2026-11-27T01:00:47+00:00"
-    },
-    {
-      "id": "hl-f6ee459cc94b956f",
-      "date": "2026-11-26",
-      "title": "自衛隊だけでは戦えない 防衛産業・インフラ企業は有事の業務計画を - 日経ビジネス電子版",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vVkRCS1hLY2hWQ082S0tHSDZtYk5QYjV5Vk5Gd2t2ZTNWYUI3RWtvRjlzWmNxLUN3VTRGUmVzNElYMWxCbVBUQ3JJUzFmdk4xS0pTUm1rMkFqZVNVSW11QWo2VXFMdFk?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T20:00:00+00:00"
     },
     {
       "id": "hl-fa427ff0a18e50ba",
@@ -456,36 +400,12 @@
       "published_at": "2026-11-26T15:21:33+00:00"
     },
     {
-      "id": "hl-656b7e921570b162",
+      "id": "hl-7e0cc4d1bc4d1e76",
       "date": "2026-11-26",
-      "title": "ボクシング石井武志、ダウン奪う完勝で初防衛 WBAミニマム級",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MRER1RVN2T2hQNDRxeDNqdl9KUnZUdkdCdV9xY0FMMi1mRUNfSGR1U2VqUjRfazkwQUc5aHljcVcwbnppTzdDcVpTVmVPQ2VOVnc2emZzNDFFRXVHa3JSaVhPY21VZlZwREhFUQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T13:03:23+00:00"
-    },
-    {
-      "id": "hl-310063afbd6fc8df",
-      "date": "2026-11-26",
-      "title": "ボクシングのダブル世界戦、矢吹正道・石井武志が判定で防衛成功",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YaFJtcUQ1VFo5aWEzMldzM0ROUFhINHo0dFFzVnFSMEQwdUFqZ0d6NWZ3anpiRWtwZkhtYnd3bXA2QW5GNGxfY3JheHphOVljRWNSV3BzZlE4OHVhMjNrTmpxS0lGSEF3TlAyUg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T12:35:09+00:00"
-    },
-    {
-      "id": "hl-541174612b75f563",
-      "date": "2026-11-26",
-      "title": "テラドローン、防衛装備庁が採用した国産・AI自律型迎撃ドローン「Terra B1」の生産・納品を完了",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdDNDLWtVbDJZYmEzZFBXYVVwTGdQVHVMaVlZaDgzWGxYNWhBR05TMElKOC15T2lYeVlYOHA5enc3eXp3RlFKTXd1R2h4amt1RXNZc25maGFmU3R3ZmRyRVZWS3dhLUJNNGJIRQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T08:08:57+00:00"
-    },
-    {
-      "id": "hl-7387f3a8fd0d46ae",
-      "date": "2026-11-26",
-      "title": "テラドローン、複数の迎撃ドローンを制御する「国産GCS（地上管制局）」を開発し防衛装備庁へ納品",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuUlFCUnFRVnY4S2poSlBDRE5ZSVYxNXVUUktKa2E0N21WZ3lfWUFia2FGSkFlSDA2SWg0SGtYdUJUWGJTb3gzLWFjeFI4RTdibU5fcGRndzJiak1xWnRNQ212S2h0NmFMY3RRdA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T08:08:55+00:00"
+      "title": "Turkey’s Defense Chief to Meet Hegseth to Discuss Russian S-400s",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUtKYVoxdmhvMFRJTDhxakNVUGV0aGxzMkNiZHJfUXlCMFpxUlRpZjhUTUpJaThFazE1NHB0UzY5aXFWckg5SkVCMk5nVUwxNGFMd3dtTjl4N1dPWHhyOHh0alhiQ0UwWWQ2ZXkwY2o5Qm1iNHNsMm52bGliai1VbzBpOGd3Q1dkajdDbzBvc2dDODg2ZVBtZV9VblZwVk5LVVBLY3FnRW5pTVA2QklQejMzM0VHQQ?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-11-26T09:00:01+00:00"
     },
     {
       "id": "hl-324887bbb83434d0",
@@ -494,94 +414,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORlcyX2doYmFvWDBHM2dOQjVJODM4WGlENzRhdndkX1BZRG5XcFppVVJFSWtYNEFaNi03OFNFVjdpRXZrSDV4TTdUcFN2LVd6anhmdlV3U1czYUtEMXhtS0RTZksxSzBBSVVGRXozb3MzMnVOQTlYNGItOGR1X1RteFFjQVhXMHh6TFJNWktES0xiMFVvRnZIVjdDbVplcjZJVnZtVWJHVE1QXzJSYUE?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-11-26T07:33:00+00:00"
-    },
-    {
-      "id": "hl-c56a6a31e4733d83",
-      "date": "2026-11-26",
-      "title": "テラドローン、防衛装備庁が日本初採用した国産・AI 自律型迎撃ドローン「Terra B1」の生産・納",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUVR6QUp3S2VyZkM5aDcyWjNjR2tjT1lTc0hWalVTbldrbTVpR3AwdG1Odk1hNVVyNVlQS1JGT18xWEM1aGhyeUZLN3BOTWl4akhBMGhTTGF5YXZLeTZ0clN4ZGc0LTZKZE4tVWIyZVo0c1J0LWI4TTlmZEZ2elEyQnNRUHQ4eDVOeWdVbW9hS0cxQ2tlYkwyeEFhQXE?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T06:40:55+00:00"
-    },
-    {
-      "id": "hl-8ab8a48ef2c48904",
-      "date": "2026-11-26",
-      "title": "テラドローン、複数の迎撃ドローンを制御する「国産 GCS（地上管制局）」を自社開 発、防衛装",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRkhhNDc0TVduRjRkOW9WNzFtVkN1QldVVlFlYkhBREltRFMtaVFjRFNEUC1JdmFBRUZ4b29ENkZaUVZQSjZNMGN6ZGw0UUIyMFFaWWRVRkpFOHhIWFhJWnNrSTRMdkhmc0RYeGVqYnBrMnBsckpCVlhpanR0STVqQzNZSXdkR2JVNVNNc01TTXVvNFdFbW9EOC1VcVc?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T06:40:48+00:00"
-    },
-    {
-      "id": "hl-a63bf86e465927e6",
-      "date": "2026-11-26",
-      "title": "Ｔｅｒｒａ Ｄｒｏｎｅ[278A]：テラドローン、複数の迎撃ドローンを制御する「国産GCS（地上管制局）」を自社開発、防衛装備庁へ納品 2026年11月26日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YbVNnTnFXVVo4VWVKVlNZWjM4SldTNTZDZFF4SC1hQzZidS1ORlZ3YVdCT2FFZlRoYzNFbEZDQkFMZFRkVlk2Q284clpVdnNuUFl6bzRPXzVrdkhpb1hhMUpnSUs4ckVVLWc?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T06:30:00+00:00"
-    },
-    {
-      "id": "hl-17cd5669207cfe74",
-      "date": "2026-11-26",
-      "title": "Ｔｅｒｒａ Ｄｒｏｎｅ[278A]：テラドローン、防衛装備庁が日本初採用した国産・AI 自律型迎撃ドローン「Terra B1」の生産・納品を完了 2026年11月26日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wLUptZ0JEX1ViQS13RS12WWlvWWRGME0zQVdnYks4MGZJY09iRFZjU1lmQXBNd3lVZ0l3ZDJEVUVQUG55aExFTFlNLVpPaTZUWU9EYm1pamRIRlFwOWhGM1k2WDdhVzMxTUE?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T06:30:00+00:00"
-    },
-    {
-      "id": "hl-2453b025e388e5a8",
-      "date": "2026-11-26",
-      "title": "トルコ投資局副総裁「日本と防衛産業で協力」 輸出額は1年で5割増",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FdVRLSUJfMTQ4d0JKY1VPNThiZXZBeHF0dWtnMFFwRFRMNHFFNkxoR1Nla1dEQ0JkTnp0aVhBVFA5elJPMWFHbEc0OW04RGpUMDdhYnd0TGtXRmhYVnVHQVNPNjdjbkJBLUNuWQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T02:00:00+00:00"
-    },
-    {
-      "id": "hl-3dcae53da9f9d209",
-      "date": "2026-11-25",
-      "title": "芥川賞作家に罰金30万円、沖縄防衛局のフェンス損壊 那覇地裁判決",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83Q21BRnFFUkdfaDZucE54NmVSWWl2ZUt6NXhsOWx0Z0NYdE5FaDV2NG5pbXRGTnkzVlVtTlhzZUdSSFZlVmY1ZldlZExvSDg5RFFJMnBKLXJLcW56UEpsOHNiaC0tSHdVMDBhSw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-25T23:00:00+00:00"
-    },
-    {
-      "id": "hl-512ef51b4131f9a6",
-      "date": "2026-11-25",
-      "title": "IT大手4社がサイバー防衛体制を強化 富士通は関連商談が倍増 - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tc3A2VlhRc3JjcXh5eTF2eU11YnBkRW1ZNWZId2xNNUhWbm5IdDE5OUJnaWN5LUVFVWdBb2dkc2hjRTlhUC1tU1NvX05WRjZyZmtZbDlvVklKMkJlV2xReUQtRXpQOU84Yk5tWVVXMXVTUQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-25T22:03:00+00:00"
-    },
-    {
-      "id": "hl-85a477c71775ae89",
-      "date": "2026-11-25",
-      "title": "三菱重工業、受注残豊富で成長確度高く 防衛費増が焦点 - 日経ヴェリタス",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XZ2Q4bEh2ZzY3dnpGRzR3YnFxaE9UQzY5Ni1ZTVNFNVEwa1VsOFFxVlZNTGp3eFdHUTAyNzVUVVkyeFpNTlZaV0Rna0NYekxHaGxNOXpyZGZVUGhveVQ2LTdzQWVlUVZGVDl6RjJLeHFYajZzTjZMZ0RXRU5Ndw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-25T20:00:00+00:00"
-    },
-    {
-      "id": "hl-25ee02c88a532cb9",
-      "date": "2026-11-25",
-      "title": "「防衛装備品がデジタル領域に拡大」 日本企業に好機、森田NEC社長",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MeEdsT3R1N19JN1dqOGRSV1BQR2hZdTNCSU9KM2ZYMW1HdEJfZHB6OUdjZ1lIN3BYakpxdk1sVVUxcmFDTlRqZXJNNWVzSnRWcGhiQU43ai1rdEpjbHNYclpfZWJJaERidndLbw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-25T20:00:00+00:00"
-    },
-    {
-      "id": "hl-110186bd076d11fa",
-      "date": "2026-11-25",
-      "title": "インド新興勢、防衛ドローンで台頭 軍の大型調達追い風",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZZXctQUtpUG5ZMG9pbHBVbGRuaGMxeUNtM3NfVUtpQW1IeVJ6YjVBMXJYLWk3c3U1R1dPcWpKRTZjTWR1ZVloZ1piSk9WU1pOUzZSRmhySUVZWnNNRkhELUVpMG5OQnQ3NWFFZA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-25T20:00:00+00:00"
-    },
-    {
-      "id": "hl-410362d448ed4647",
-      "date": "2026-11-25",
-      "title": "Morocco enlists financial sector in defence industry push",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdXpBYkI1Ylp3Y2d4a2VXTWcxdC1OUjBSTjc0eWdERkY3X20zcXl5Q0hROFZYem5qbWFSMGl0UHgzd1JLRm40UWtrWGFPZkVQd2FYNHVrQnhsWjR0YnBmSGR5RXR6ZXZaU21NVkp3ZzZON256dzVza0FfNWItRnNMelZxLVBpeFVWMXQ1eXplNDlUdVZKd0N2dGNsUHlRbTdyS0NWQnlB?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-11-25T18:30:12+00:00"
     },
     {
       "id": "hl-101da6b2d3066c76",
@@ -598,6 +430,70 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81bWpnTjJyUW9MRkhmc1hDTmMwZXB3c3lsM1VRVjExcTBVMjN6WHctdzlVX0lxay1PS3M1dmJFMmtuQm9wbXYzaWZPREFqVXIyTWN3dW1RamViRlJQTmljOTM2M0gtRC12Vjk4bno2WllUVUVkdXFXQWJNZw?oc=5",
       "source": "CNBC",
       "published_at": "2026-11-25T17:00:38+00:00"
+    },
+    {
+      "id": "hl-4da4644a387bde21",
+      "date": "2026-11-25",
+      "title": "Poland Asks NATO to Shoot Down Russian Missiles Over Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcHAyQjdxSFM5NzJ2MjljeVFRZlZMZUdFNVR0Sy0taTE5N0V2aXJ2ODRuckdvSENDeVN0ZWRhX3FMMTd4Sm82ZDRCelhQMWl2dU9ZS0FSUXJraWpKbUJ5bXRzUl8xdWlNRmtGYzA4eHVUM3VRUnd4aTNmeUNJTU83Q2laYzlEdEJFcXMtVkc4OWg3b1F3MWZ4V0tZMy1zcjhyeXFnQnpnZlh1N0dCUy16eg?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-11-25T15:25:32+00:00"
+    },
+    {
+      "id": "hl-49ed2a228f3ee903",
+      "date": "2026-11-25",
+      "title": "Polish defence official calls for regional border no-fly zones",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmw1Z0s5cGRwRDQ5NDRBY3JzQ2x2a0dXUlFUNXdkRFNqd0VhMFJvdnVDUExHUVVZNC10Yzd1OFJoZmlXT2I4MVppSFQ1RHA1SjB1Z2ZRUzZuN2FKNG1vejBFdlpGWlJBQmgwYnhDSzVlVGplNVQ1NmhHU0E1Ui1uQlU5UjFvcXZRc0x0Wklwa1B1eGxTbTBFdlNKNUpSS3NwV3hJTEFnQlJNU3FWOHBidTJzMDA0cVZ3aWxrZ0NB?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-11-25T14:01:43+00:00"
+    },
+    {
+      "id": "hl-9990e47236e58778",
+      "date": "2026-11-24",
+      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
+      "url": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
+      "source": "SpaceNews",
+      "published_at": "2026-11-24T15:17:50+00:00"
+    },
+    {
+      "id": "hl-318cf1ae3d3e3cc7",
+      "date": "2026-11-19",
+      "title": "The sweet spot for constellation size",
+      "url": "https://spacenews.com/the-sweet-spot-for-constellation-size/",
+      "source": "SpaceNews",
+      "published_at": "2026-11-19T17:25:17+00:00"
+    },
+    {
+      "id": "hl-7f5bbae4d1431dda",
+      "date": "2026-11-19",
+      "title": "Making the case for optical",
+      "url": "https://spacenews.com/making-the-case-for-optical/",
+      "source": "SpaceNews",
+      "published_at": "2026-11-19T15:38:18+00:00"
+    },
+    {
+      "id": "hl-d4402ff57db0d19c",
+      "date": "2026-11-18",
+      "title": "Flexell Space and ALATYR Sign MoU to Explore Solar Power Solutions for Orbital Data Centers",
+      "url": "https://spacenews.com/flexell-space-and-alatyr-sign-mou-to-explore-solar-power-solutions-for-orbital-data-centers/",
+      "source": "SpaceNews",
+      "published_at": "2026-11-18T22:02:00+00:00"
+    },
+    {
+      "id": "hl-f2ab3ad290423d31",
+      "date": "2026-11-18",
+      "title": "All Points Logistics Announces Partnership with Expeditors for Space Prep Logistics Center at Kennedy Space Center",
+      "url": "https://spacenews.com/all-points-logistics-announces-partnership-with-expeditors-for-space-prep-logistics-center-at-kennedy-space-center/",
+      "source": "SpaceNews",
+      "published_at": "2026-11-18T20:31:51+00:00"
+    },
+    {
+      "id": "hl-0a51cf362b04bf25",
+      "date": "2026-11-18",
+      "title": "Origami and solar arrays",
+      "url": "https://spacenews.com/origami-and-solar-arrays/",
+      "source": "SpaceNews",
+      "published_at": "2026-11-18T16:56:05+00:00"
     }
   ]
 }

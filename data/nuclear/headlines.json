@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-11-30T23:11:00.135891+00:00",
+  "fetched_at": "2026-12-02T07:31:18.987681+00:00",
   "theme": "nuclear",
   "sources": [
     "日経",
@@ -12,22 +12,30 @@
     "東洋経済"
   ],
   "fetch_notes": [
-    "日経: 18件",
-    "Bloomberg: 10件",
+    "日経: 失敗 (HTTP Error 429: Too Many Requests)",
+    "Bloomberg: 6件",
     "Reuters: 8件",
     "CNBC: 1件",
     "WSJ: 1件",
-    "日刊工業: 3件",
-    "東洋経済: 5件"
+    "日刊工業: 2件",
+    "東洋経済: 失敗 (HTTP Error 429: Too Many Requests)"
   ],
   "items": [
     {
-      "id": "hl-c544a7df41abf1d4",
-      "date": "2026-11-30",
-      "title": "Russia proposes local ceasefire from December 5 to repair power line to Zaporizhzhia nuclear plant",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5",
+      "id": "hl-874c926d97427d07",
+      "date": "2026-12-02",
+      "title": "ONE Nuclear Energy Inc. (ONEN) Stock Price Today - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wTGRiSmZ1dnV5R3NsRlVsQWg2NnBoLXFLZi1rRTBNYWF5LWhRNERtc2w4cEhNYm5KTm5VSF90b2prcnNnZTBkY0xKLUtwcjdoSjR5Wg?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-02T04:38:44+00:00"
+    },
+    {
+      "id": "hl-5f282b367e340017",
+      "date": "2026-12-01",
+      "title": "US senators expect vote soon on bid to block Saudi nuclear pact",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzNyVVVOd2pISlRxR280dTBWdTBNNmppMmRhbnFuOG5URWRjRTlOY2dNcXQ4ZEEzRGtIakxNVnVzOExyS0NYaFJNY1BiaHBYS3pxMGlvYi1KQm5RVnNrNzdoVkJ1RVVHXzlyZnQ3OXBzSXBsZFM4bE1ETUp3cU84dEtwdGdlOEhIcTlQRFZEZTVVZW1DVWtSa2ZCYWE1RmdjeUtPX2dYai1HLUU1RVhMaw?oc=5",
       "source": "Reuters",
-      "published_at": "2026-11-30T22:41:18+00:00"
+      "published_at": "2026-12-01T20:48:40+00:00"
     },
     {
       "id": "hl-cd260fb4f12ec814",
@@ -35,15 +43,15 @@
       "title": "US licenses plant that aims to be the first to enrich uranium with lasers",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRG54bzduMzkwX0p0NG9JSllVWXJkZTVDSk1SMGhGNG5xRWJNS04yU29wMkd1ODFDaThvTTNWaTdlcDl3UjJrMi0zbW9uQ3kwUGI2TFBPcUZmWVlxdWpPdmVCUlRGVTc0aW9uV2lvSTRGSkMwenR6NlI4OGI2UDd3Sk9jLThMdG8yOUpOdjVGU1czQXFGcVF0aXF4RXM1QjJzLWJCSjZMSVl6Y2Nsal96cEltWWREZw?oc=5",
       "source": "Reuters",
-      "published_at": "2026-11-30T22:40:27+00:00"
+      "published_at": "2026-11-30T22:40:00+00:00"
     },
     {
-      "id": "hl-9502bcf06e1df8fc",
+      "id": "hl-1c9c116fd7b329eb",
       "date": "2026-11-30",
-      "title": "日本製鋼所･松尾社長「原発部材、他社が経験できないことが参入障壁」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvd29FUHlOOU4yY29vQ2JZLTdIMTl4Z2Z0MUF2RGFHRW91YXlneGlSRHlwbTdtdU56Z0phek9ScDZwMWJsVklhMnFXeW5VSlA1S1FndDd3Y1lvT1UtNUxRM25BekZINm9WcHlJVQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T20:00:00+00:00"
+      "title": "Russia proposes local ceasefire to repair Zaporizhzhia nuclear plant power line",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-11-30T22:39:00+00:00"
     },
     {
       "id": "hl-92b422f4e5131906",
@@ -54,60 +62,12 @@
       "published_at": "2026-11-30T20:00:00+00:00"
     },
     {
-      "id": "hl-deb66dbc28be804e",
-      "date": "2026-11-30",
-      "title": "関西電力｢美浜原発4号機｣は道遠く 運転50年の3号機、保全の改善急務",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xRnJRNWxFVlJQbU5SQ3dJVWRjWWNyZDk2enQ1VFBVeHZtM2hZbEwzTl9qU2FzUndPblZDNTU3N25qT3R3U2tOV09zX0s0a25sUGV3ZFh0bHllQ3g3MVZSd1RPOUhBNmpwNmZMbg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T15:00:00+00:00"
-    },
-    {
       "id": "hl-3c933482c936c327",
       "date": "2026-11-30",
       "title": "Japan's 57 firms form alliance to build nuclear fusion reactor by 2030s",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZHlIUHBpNjlTU2Y3NkVMTlc1R0NkbUR1Q014ZjhHRkxWMThCYzB5Y2J1elpfbFNxM2d2T3NVNWpLdjBlXy1fTXFCT1c0aXNmazhEODBUMkNLaEY3S0QybHpRZXV3TkxQR2NmbjNhUDlLb3ExYlMta2J2LWw2LXV4TnN0bUtiQ2pRWFpzaGdkeHN6enpNQzFtcy1RN3JmaXdoakhPamxJYVJ6V2pSR2Qwb0RweVFtQXFKYnZN?oc=5",
       "source": "Reuters",
       "published_at": "2026-11-30T11:00:18+00:00"
-    },
-    {
-      "id": "hl-1b3f0aa172c54b1a",
-      "date": "2026-11-30",
-      "title": "北海道電力、泊原発3号機のテロ対策施設費1910億円に増加",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JUGdoTTVKd1dJQ0NneWpZN1hJRzQwdDRuTWhzandNR1c4MmU3dkQ2SEFKWXJPLVVSSmRZdk1ZdVlXeVdlb0FkY092MFE1S2tGRTNTLWpZai1sNnVtaVFxblR6cXdQYmZaazgxNg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T10:14:43+00:00"
-    },
-    {
-      "id": "hl-4987a750b5ae1e48",
-      "date": "2026-11-30",
-      "title": "新潟県と建設業協会、柏崎刈羽原発の全面緊急事態対応で協定",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10azdVeWVKVEd5UEpRcS1nWDhCdFp6TG9OalFUdUpDa2JOeWcyd3FPdzd3RjlTTUU4ZkFwbnFrUGwtdWdodTFySnl3eXBaUUFpVHJiUTdEcmNPT3dSTmNnRnpKdzVrY2ptblIzTA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T09:21:38+00:00"
-    },
-    {
-      "id": "hl-fb40d0e5e9c50352",
-      "date": "2026-11-29",
-      "title": "「アジア版IEA」は戦略的進化の途上 次の焦点は韓国、その先に原子力協力 - 日経ビジネス電子版",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2S0FRNFlubm1HUGhoTWhkZ0c1UU1PcVdXRF9nV2swdlJyLVd1OHV4dkpiS1FfbWFIc0N3MU1za3hsd0tkOGFZd3F4dVNtREl5SlN5cW5TdVN1eDEwQkszczJZNlg1SG8?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T20:00:00+00:00"
-    },
-    {
-      "id": "hl-b7c6faef0ba64989",
-      "date": "2026-11-29",
-      "title": "原発被災地の地域再生はガクチカか 大学研究補助の要件に「定着」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KSko1UGh6WVRuaDhhSk5SWG5GdF9fVE85SUNmQTMxRGV1RmhpS0NJN25sVTBHNWFNZWs2Um1WekJ3UXV5LUw5T19vcUk0Ykx2QlkxZkVWbXpPaUE1bXpLT3ZraHhvTmFjYXFBQQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T20:00:00+00:00"
-    },
-    {
-      "id": "hl-7b0c844bba9fa0eb",
-      "date": "2026-11-28",
-      "title": "ロシア最新鋭原子力潜水艦ペルミ、極東に配備 初の極超音速弾常備",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQk9fS2RqaHZwQW5KZDJNTElHdDE2SzlONk9MaGxFbmdRelk1Q213RGNBc1Y5dmg1QThmdmYyUENLVnd1Zk9KY2VTYzVhb3pJWFA3aG1tdmwxLTQwZ0tlWGZaajl5aXg0MHdFeQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-28T22:34:23+00:00"
     },
     {
       "id": "hl-70810ba4a28754d5",
@@ -118,14 +78,6 @@
       "published_at": "2026-11-28T14:13:23+00:00"
     },
     {
-      "id": "hl-9a0a45f2e8cdb54f",
-      "date": "2026-11-27",
-      "title": "NuScale Power Corp. (SMR) Stock Price Today - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYUzNXQktmRzVMM1RNRy1PcXNmVHQ0MHlNS1pZZ3RBa1NIN2hmQnNQaG5XOUR4TWxmZ01haWhpUGxvazh5cTJXcUJRdmdHQlNDeG5j?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-11-27T18:00:00+00:00"
-    },
-    {
       "id": "hl-8749b4566041d43b",
       "date": "2026-11-27",
       "title": "Lithuania could return to building nuclear power, energy minister says",
@@ -134,28 +86,12 @@
       "published_at": "2026-11-27T08:00:00+00:00"
     },
     {
-      "id": "hl-b3675f3beb82abc4",
-      "date": "2026-11-27",
-      "title": "ニュースケール・パワー Ａ 株価[SMR/NuScalePower A]最新ニュース 日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92dzlLY3d6TENNZ01YOTFTbWVpbzZXNWY3MDEtNHlHcmxldGNodncyZE5PN1NyQVBCS3RqRzRTU0hTZ29PWl9TbHlxTTNyX3FHMmE2ag?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T03:59:00+00:00"
-    },
-    {
       "id": "hl-1461a22ee2ad06e4",
       "date": "2026-11-27",
       "title": "IAEA working with Russia, Ukraine on ceasefire to repair power link at Zaporizhzhia nuclear plant",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXlld0FmMFoxdUVjNlhmNURVMmZwLXJNcXZrVkhEQWxOLS14ajJFb2VQZzBOOUZKM1Z1VGwzLURERG9lUWdGczh0bTZGTGJqdC00Nk9tYjZLR21iN1ZRbEtmTHhnRFAzV3lYRzVRN2txb3h0TUxoeENQbmNTeHlmN1AtNnBnTE1rYTRnYmxxTXNBUkh1WTdZVHpBN3h2XzNYMXlUaWVLRmlOR051bTIwbE9BWVhJRjRHSWxVd0pXQy1tdnc?oc=5",
       "source": "Reuters",
       "published_at": "2026-11-27T00:37:15+00:00"
-    },
-    {
-      "id": "hl-d9e2ca2aabc3b8ff",
-      "date": "2026-11-26",
-      "title": "東電HD、福島第一・第二原発 廃炉・復興組織を統合 判断迅速化",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MSXhyclNpd0VWVFluZEtxX3BQelcwV2xNUjRGUUZ5cHdwQTFhS2dWV3Z5ZE52bWxvaXUtY2p1Nmg1TUlZVDFiaVprLXhYM1hMMUZmT0xUalE?oc=5",
-      "source": "日刊工業",
-      "published_at": "2026-11-26T20:00:00+00:00"
     },
     {
       "id": "hl-867218fc48fd7eea",
@@ -182,22 +118,6 @@
       "published_at": "2026-11-26T10:35:17+00:00"
     },
     {
-      "id": "hl-ecbb0d3747eff0a0",
-      "date": "2026-11-26",
-      "title": "東京電力、AIインフラに10兆円 データセンター向け送電網・原発増強",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhNVZDRzBuQnJnckxvSjRkY0VQSGZmbkwxb29STk9saFU0V2diQjZwcDZPM1Ewb1pSR3BpQWRrajZMb2Vpd21kMUplR1pDbGFXT05MeV9BX3R0TVdLbFU2UFVqazF6OXhQVExIMg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T09:00:00+00:00"
-    },
-    {
-      "id": "hl-d5614b5e5fe18361",
-      "date": "2026-11-26",
-      "title": "中部電力、浜岡原発関係者を処分 勝野前会長は報酬5割減6カ月",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93RGp3bWV3RVZlUDR6ckYwZTR6cnBtUGUxNENNc24ydXFhT24zT1dBZUFiTTdKYlJTLVNJZW5PSF9ueXJmN2YyRmwtNTNiTkdWbnhXRjFFSHc1Qkxzc1Fac0QxaEdFQUNkam1vYQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T07:59:36+00:00"
-    },
-    {
       "id": "hl-39dc9d79d9ff8b99",
       "date": "2026-11-26",
       "title": "North Korea's Kim calls for nuclear arsenal expansion, says status 'will never change'",
@@ -211,15 +131,7 @@
       "title": "Japan’s Tepco Delays Nuclear Reactor Restart on Building Issue",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGNMMkhLY2VERnJQSldVcFJZTTE4djRCUVFRb1JUWE5SdGUxOXZvY0gtM0pDSHAzc1c4c2xyVHN4bzZwLUItdDV1Yi1uTUttVVZxbVNsX2FvNmdaYUVCMXFISlZZd2VGM3hzMGE3eUp0Y3JFYkpTYlEydTNib283d3N5Z2FORng0Y2JMckZNNlktZmdjc3hwVkt2Zk5iTlZSNURycExxUDNTa3BJaTg4cy1JOA?oc=5",
       "source": "Bloomberg",
-      "published_at": "2026-11-26T04:23:47+00:00"
-    },
-    {
-      "id": "hl-f9c34bbfde95bcb6",
-      "date": "2026-11-26",
-      "title": "東京電力、原発テロ対策施設の完成を再度延期 柏崎刈羽7号機",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HR3FoSWZYVUxFc1Q4QlJmalRDQ1ZMYXBudUlEdXgyNTN2enZOeGpKU1Z2bzVnUjBibF9TSFRjeG5USmctTTJBLWhJNmJfV0JXWGZQTmgzTXh1eWhNOGRvWV8zU0EzMHFnQ2VObA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T03:35:00+00:00"
+      "published_at": "2026-11-26T04:23:00+00:00"
     },
     {
       "id": "hl-680b5045be5bb0b6",
@@ -228,14 +140,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOHdWRkFVcXpJSUdzaGxicmF2T3NRTDRNdVJQZUxQR0hZc1QtdmJaeVZhb0J3SXprV0YxV053WVF6TXo0VUhFbE5RaXRMMFdpemdyTFQ4eFd5SzVqa3U3VHhTWnhoeUNXQlBjWG9uTFBGa2JPWGltOUg0aFI3TnpLOW9tX1BOaE51LUdMb2lQWGQxUkZneVBYV2RTRUtMSGo3N0tPRW5SR3VtMm9XNXdiTXFlYUdBbDF4VmJhazFobzZmZ0E?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-11-26T02:52:00+00:00"
-    },
-    {
-      "id": "hl-e9acfbbad0aa0929",
-      "date": "2026-11-26",
-      "title": "東京電力ホールディングス[9501]：柏崎刈羽原子力発電所 特定重大事故等対処施設の工事工程見直しについて 2026年11月26日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJZnJjeThBM3BHa2NiWDFUX05NN2VkRGxJMkgwSDQ0b0F6VG5ZcHJQY01VUEdUUU5lUnRWOEY1TVhtZU0wdS1nVWdXSkprSFlyMGlWdUhMZWQxS3lpc1ZnNGVEXy1CMFpYS3c?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-26T01:00:00+00:00"
     },
     {
       "id": "hl-75691a8ee4d82582",
@@ -252,62 +156,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEtjWU1NMFI0aG95UkwxYlJGbE83UUQwdlI3V1VjblBRcDl0NjQzUXUwSlhzMXQ2VjhHSnNZVWZqelkyRFB3VWx6RWNLcGVoMG56eGRoVjA5TnAzQm5VYThxZG02MlloQUpUME54WW5OSEt2WlFHSHcwZUNJbTlCSEVnbTluVXFwaEM1dXJMU1BZRHAtUDllYm5GVTBES1hzRXVmNjduU3ZzbmxrcVJSNlZR?oc=5",
       "source": "Reuters",
       "published_at": "2026-11-25T19:40:34+00:00"
-    },
-    {
-      "id": "hl-edeabd7223627e85",
-      "date": "2026-11-25",
-      "title": "死亡事故発生の柏崎刈羽原発、安全確認できた現場から順次工事再開へ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MazQxT2h2WVpNSjA1clRNYzluN1FqM2hoUFNWWWZ1NW5lbnRlWTVFeFFkeGprdXRKOXhUTkRxbWFQc3NreV9GcmxJQ2ZRdXpOeUZ1ZU1KQjlkVUg4VzVEZF9wNjlldjRKUDFVSA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-25T09:35:30+00:00"
-    },
-    {
-      "id": "hl-5a9c9590defb917b",
-      "date": "2026-11-25",
-      "title": "Canada’s AtkinsRealis Expects Poland to Choose Second Nuclear Plant Partner in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbV9pcVF5eVhtT3lrNURzd0NOU0g3RWd6WDlxSDM2elZoVHJGaTFHbGZjTEFwWG9NTW1Zb0oxV0h0ODVYZU1ObmJZd2VWdnJxOTZlT1RnVWNlemNXbkJiOHlYRkdzWDJicFBJN3pDV0hoZm1ZanB2T1pCdnFpRTJrZlNLb1hva0RGa1BGTzluenA1UmdLMDk1bkM2T1Q4ZzhYZUdpenh1X3hBZENaN2tmbnJBSDBpZmI4dlhZS3ZjRHJtanc?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-11-25T06:15:00+00:00"
-    },
-    {
-      "id": "hl-8003b44658dcad30",
-      "date": "2026-11-25",
-      "title": "東京電力ホールディングス[9501]：原子力損害賠償・廃炉等支援機構からの資金の交付について 2026年11月25日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MlVrZW82VG1pMWp5NlFfTldvbjdlc2Z0cFBOVmFlRktrbTdoRFFLeG9VdFZkdWx0MjJ3TXctbWozNlZsTkJkUUhhanl3XzB1Z2dBUFRaTDlsa09sSkxXV0RjWG1hSHJPcWc?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-25T02:00:00+00:00"
-    },
-    {
-      "id": "hl-2410e6c1d9f0daed",
-      "date": "2026-11-24",
-      "title": "Britain launches inquiry into impact of nuclear tests on veterans",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV1otRnZaY1o1MWZjRmwyaWtmOVFzSHdvMlhwa0R4cTVMbVlMOHJnMllIbDlkbExRYkRWQ0xCT1ppa2ctMTE4TGMyd0xJYTBTLUV2UjhzT0ZxclZ5aUxzRVB3Q2pKZVQyaDdlY01uaW9GNmZKS25tM2pPWGU3TWpQNnNEZE0wN294SHI4bnBPUVN1RnM4a095UE05Q1o4dGlEZk9DeU5wbw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-11-24T22:47:33+00:00"
-    },
-    {
-      "id": "hl-9bddfd5dc38c1a2f",
-      "date": "2026-11-24",
-      "title": "EDF Unit Plans €1 Billion Forge as New Nuclear Push Readied",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEdnWUpXbmFmbVFCYTYzV2JROUhQNzRJa1ZEUnNTTWEtbjd0TGRPODRQM3RKZkFyMWppZzJwVjNiSDFsMDRkQkh0a0hkN3JHdUtmdC04MjdFcmhueHhZV0E2STJMdEVqS1ZlZzhNUnNpZzQ0clBmSmI2bldNMWMxTGhRNnA0cEM5cDJfWHgtcmxSQW8wdXRDWHk2QzVCWTJPLXZ4SWE4S2ZUV3RfY3c?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-11-24T14:31:16+00:00"
-    },
-    {
-      "id": "hl-d2accee709177ac7",
-      "date": "2026-11-24",
-      "title": "電力株指数が8カ月ぶり安値 原発再稼働の遅れ懸念で逆行安",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kRUlxSWo0RDMzbXU4cmphc3RWQ0Y0WlRFMGJrcmRSWHdZOFhDRGNKTU9TbGJPZ05jVDlFZDlBOVJqekg4OG5Hc0o3anBiaHlScXhVLUo4anhTVlVpMGotU213SzRfR3BGX3VHXw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-24T11:16:26+00:00"
-    },
-    {
-      "id": "hl-6628ba7f0342c3e1",
-      "date": "2026-11-24",
-      "title": "柏崎刈羽原発の死亡事故、新潟商議所連会頭「非常に残念」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SblM2ZXFEVGg0RzFPNFZpT0dZZ2s0ZkQ0aUNSSlR0UGM3VFgweWhwQzJHaVZJMEFpOGFIWnN1UEtKSEp6dDhtVV9IOElGcno5V0ptTlRkUkY0ZHN2ZWJwNWpGSWs1cWZMRDNQcg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-24T07:11:26+00:00"
     }
   ]
 }
