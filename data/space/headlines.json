@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-02T07:31:17.034413+00:00",
+  "fetched_at": "2026-12-03T12:19:12.666505+00:00",
   "theme": "space",
   "sources": [
     "日経",
@@ -13,23 +13,143 @@
     "SpaceNews"
   ],
   "fetch_notes": [
-    "日経: 40件",
+    "日経: 失敗 (HTTP Error 429: Too Many Requests)",
     "Bloomberg: 12件",
-    "Reuters: 12件",
-    "CNBC: 14件",
-    "WSJ: 2件",
+    "Reuters: 15件",
+    "CNBC: 9件",
+    "WSJ: 3件",
     "日刊工業: 3件",
-    "東洋経済: 7件",
-    "SpaceNews: 13件"
+    "東洋経済: 16件",
+    "SpaceNews: 14件"
   ],
   "items": [
     {
-      "id": "hl-6542bd719fdfd8d6",
+      "id": "hl-a4be9f63de11823b",
+      "date": "2026-12-03",
+      "title": "画像 | 福岡の｢81歳の宇宙人｣が焼く《行列が絶えない絶品ハンバーガー》､国内や海外にも\"弟子\"が増える背景",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SVHUyakt1OVFqd254OEp5eW81UTlSZ1lQNnhZOV83STU1bk16RlpxNUJVQjVjaDdzOEh6RjFsSkxJWWNsUU9yemxxM2hmSzMxMVM1Ymx1Zzh3QlVVNnc?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-03T03:00:00+00:00"
+    },
+    {
+      "id": "hl-d3a93df177772d69",
+      "date": "2026-12-03",
+      "title": "画像 | KDDI｢山口衛星通信所｣が宇宙の玄関口に､海外通信を支えた57年の拠点が低軌道衛星時代に狙う新たな役割",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjWS1uT0M1WFJWV0NQNGowem9IU2duNU12Qkx1ZjM0Tk1kVDczdmJtaVpZQ0JmM3lRNHFqdUg3b1dtcU80VzZ3MUlyaGI3LUttNlF4MEF6NmtGYWdoYmc?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-03T02:30:00+00:00"
+    },
+    {
+      "id": "hl-c9c3937d547377af",
+      "date": "2026-12-03",
+      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+      "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+      "source": "SpaceNews",
+      "published_at": "2026-12-03T02:00:00+00:00"
+    },
+    {
+      "id": "hl-b571b3ee95b84941",
+      "date": "2026-12-03",
+      "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-03T00:04:00+00:00"
+    },
+    {
+      "id": "hl-4ad261d4187e02d4",
       "date": "2026-12-02",
-      "title": "清水建設、ロケットの液体燃料タンクを造形 金属3Dプリンター活用",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2RTlpdkZhZnJ3bDdpYjljbEpPMTk1X2FJSGNrV0VpX0doSmRaTlh3STYxaG5ZWXp4QjFLM285TFRBREl2YlpNZkxwdWY1WkVBVEhPN3YyVDZNbmp5bnJqME91Y0pRWWhETVgxUA?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-02T05:50:04+00:00"
+      "title": "Amazon Leo to invest nearly $2 billion in Washington to expand satellite production",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaXJuOEhGV01pcWFObkJxVW5hVVB3R1NQTGVWT1Z5T2V1ZjRjZV9XbWdkUzYyMy1icGRNUTNqQkdSbEVmOHo2LWJlTnEwbG9mUWpJTHMwMXVybUFLTFZQblVnTEhSTm93aTI2amVuMjZOTzdUeGpZUkQtXzVQT3pZRDJtUlcwcWllNUVqNFhpV2N3Q0xYSWlweW9VLWFCWk82bGxUZTJsYVkxak90MW5lZEJRZy1lOWVDQ0V3UmM3NmRRM0tKb1hyZGJFaFk?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-02T21:14:37+00:00"
+    },
+    {
+      "id": "hl-137252a5cca5b4d0",
+      "date": "2026-12-02",
+      "title": "Germany plans $7 billion space defence package, media report",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUFwUldRbXlkWjVyUWE2a2ppaWFaTFpTdHc1WE1hSThocTdJZV8wSGVGQ0ZEUXE3RXUzU2xYZ1ppOGM0eXdKZVNrTVFlX2FmWl9LNDcybDdRZnNaV2d1U09ZQUFYUG5aS1kyMGQ0MUFfQU9JSHJMUkZyamx3MVN0aXdVOURJazVoVjBJUGl0RmxMRXFMdjRFN2g4SkdkdUN0NFFrNy12RmxmSV83bFZHZEN6LXM5VWFoZWVxQ0RR?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-02T19:22:26+00:00"
+    },
+    {
+      "id": "hl-3dece39b32331409",
+      "date": "2026-12-02",
+      "title": "Pentagon Says China Conducted Recent Test of Space-Based Weapon",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUFJfSDJlek1zZi1zNURTWl8zc1JaYmE4SUp3OVhhQ0tUdVVpZ090bnA4NnlaY2sxcmVNaHJFZkd1Q1dYMXhsdjNYNVRwb2R4OTA1QkdKOFlrWXhSMmVPMDNGSXpFMnVzaDJ1N2lTTkdEMkpIVWJxeGRXTFZNUG04OWNfeXY2alBUeE1UeVNXMGYxNTZ2NHloUkNuM2xoS1EtQUtGaUlrelk0Z2tmWEFWMF9QbUY?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-02T17:32:58+00:00"
+    },
+    {
+      "id": "hl-3ac2f729f9d27e39",
+      "date": "2026-12-02",
+      "title": "Basalt Space: Why we’re here.",
+      "url": "https://spacenews.com/basalt-space-why-were-here/",
+      "source": "SpaceNews",
+      "published_at": "2026-12-02T14:00:00+00:00"
+    },
+    {
+      "id": "hl-a4700c15a9425f19",
+      "date": "2026-12-02",
+      "title": "Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3NpU0hsajl2VXJtVkY4YVdPbGg0S0Q5azlXa0FPdXl5Q3llZ3JiNTZmUkdyaHp3b0pObi1XVmVZYjlfSGxtaWtSX2ZLSm0tQmhEdlhhVTNsZkxET2dwOUFDN0dTMllqWVdBSlVTUTlQMTlKano0ajZ0TTI5cHEwVzh3QXdyc1dBV08tTHU5eG0wVEZTWWktdW9QZHpwbm9PalZmdDMwc2tITWMyUDRoamQ0MHdYdw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-02T13:05:15+00:00"
+    },
+    {
+      "id": "hl-f2344d8a6562b518",
+      "date": "2026-12-02",
+      "title": "Musk’s SpaceX-Tesla Merger Fails the Acid Test",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-02T12:08:09+00:00"
+    },
+    {
+      "id": "hl-1fde9794fbb1ff25",
+      "date": "2026-12-02",
+      "title": "ECB omits 2029 launch date for digital euro as talks hit snag",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNazhqSTU3dUR1bzhrbkU3VExOU1JzVFZCcm5YMU5BZjJQdmw3ZDVNNVBiUmlScTg5NTg3WE1pS3NidUYwczAtdmZoeUd5X19pcnZyZERpMnpIZE1IajcweDg3OXpkUF9tQWVoZFk2bk1UQjNlUEpMUWQ5elNINVR4dElZVDIxVnZwLWR5dW8zTlNHZHN3UnF6QmNLbWthTjR0ZWpBaVhfOV94SUk?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-02T11:14:15+00:00"
+    },
+    {
+      "id": "hl-91dbc17670a864aa",
+      "date": "2026-12-02",
+      "title": "How to Pay for College: Sell Ad Space on the Walls of Your Family’s Home",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3JBUTE1WDdZdFB5ZXI3WVJfcjRBTDJzZE9IRWRobXU5aXZBXzk2emNTWV9rSnVsTlIyNlU5R2Jnd01kQU1qdzJGMnZiVkc3dFJPNTFwc3laRC1pWGplclFnUVJrUHpjbTdRQi13eDdxOU1rcjhMOVFDd3hpVXJUU1RaOGVNcnZhYkw3MkdNZ3gzUzNGOXd0cy14RlJGdDdlNU5lTVoybW1PeUdjOXc?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-02T10:30:00+00:00"
+    },
+    {
+      "id": "hl-b6edafdb790fa579",
+      "date": "2026-12-02",
+      "title": "｢新世代の夜行列車｣欧州で開発ラッシュ続く背景 スタートアップ企業から宇宙研究機関まで参戦の写真一覧",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15ZGNsSkx3OGJMRWhURlJxNkFFc2VnNzl1YzdKbzlfbEdKM1pzRjJjYjJ0Mnp1eXhqYnUwNTJjR0NyRXdSdVctbFA4ZklqeXZZc1RobXVWS0tsVFRlQldJ?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-02T10:23:43+00:00"
+    },
+    {
+      "id": "hl-1712120c9c1a1de0",
+      "date": "2026-12-02",
+      "title": "UK targets Russia's space ambitions with new round of sanctions",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHRkcDU4Z0ZHMURhODN5N1BNMFEyc0ppU00taUc3LXRMLUg1V3ZrcjJIUDBqZUg0RG4yT2ZOYUVVWmlwbEI1UjZQRXREX2dfV3lRMzZsWkFqTG54R3I3UVJYWkVpRVUwc1FBS3Q3OENfNE9jLWVGZm9hYllKdVBGLXlmYTFHek9JZjA4YkNPaS0waFZQUjFDSWx6d2JseWN1QVZYd2FoUFo0d2FWeldxb2VOYjdTVVVXM1ZVMWp5RQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-02T07:42:00+00:00"
+    },
+    {
+      "id": "hl-51db54770ff07397",
+      "date": "2026-12-02",
+      "title": "画像 | 滞空時間6秒､公道不可の｢ロケット｣モデル——テスラの《空飛ぶクルマ》は商機を生むか 2ページ目 | ビジネス",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNVkVhYmUzSkNHdGNzdXkySEM4YS1IaGRaQkI5X19mNGlQcG9FWDhLZWc2WV9UWTd3TDAtTXBsU0NudWRKR1h4VXJnbFlfTEZWcDVOcmFJWGJVOFNGX2c?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-02T06:49:44+00:00"
+    },
+    {
+      "id": "hl-07e4359de6e73eca",
+      "date": "2026-12-02",
+      "title": "Thales Alenia Space, Cisco announce orbit AI partnership",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUlFZFlBVlpKTkVXdlFRNG5iYnAtazQ0UzNVR25Zb190TTNUemE5dW5rNXM4enRsa05aRm1iQkI4MnMtVnRwZ1lDLTQ0R0dWOVFpb09JSkJTZ01ENWxvYmw2aDBRSEZsVkwzYzdVeDZvM3RETENLUl9Fdk1kcmU4SU1MRkF5U2tNSE5EUFN4ckdzclhmRXh0SnR2RmFaM2NReE5tWnBTLXlXMnlXdDBlOFd0Y28?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-02T06:33:00+00:00"
     },
     {
       "id": "hl-e45bc186978640f7",
@@ -40,10 +160,26 @@
       "published_at": "2026-12-02T04:08:48+00:00"
     },
     {
-      "id": "hl-a4be9f63de11823b",
+      "id": "hl-ecc5858ecb439670",
+      "date": "2026-12-02",
+      "title": "｢新世代の夜行列車｣欧州で開発ラッシュ続く背景 スタートアップ企業から宇宙研究機関まで参戦の写真一覧",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uM21QX3k1Wk1fdDZmaWRRTEp2VmJOQVJqVEcwQmZQNmVoWUJ2bllfM2dFa1hKZ2dVVllOQlJxQ0JJSkFnOHhycjZnaTJrOXY3bGZCM0dTdHNFbE1aYVE?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-02T04:00:00+00:00"
+    },
+    {
+      "id": "hl-a68859aa8c7da23f",
+      "date": "2026-12-02",
+      "title": "｢新世代の夜行列車｣欧州で開発ラッシュ続く背景 スタートアップ企業から宇宙研究機関まで参戦の写真一覧",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TUGEzVml0QU1QYnU2MGE3SHZLLWNKSG1jT3pTclhYa3l0aDQyVlZlUWdmMkdfWm5QTkdWTDNjOUt2OG04cUJWQnlCOTJwU2VGZ3Q0Q2Q2RWxYQmxFWlNn?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-02T03:57:13+00:00"
+    },
+    {
+      "id": "hl-bd459de8d9ced710",
       "date": "2026-12-02",
       "title": "画像 | 福岡の｢81歳の宇宙人｣が焼く《行列が絶えない絶品ハンバーガー》､国内や海外にも\"弟子\"が増える背景",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SVHUyakt1OVFqd254OEp5eW81UTlSZ1lQNnhZOV83STU1bk16RlpxNUJVQjVjaDdzOEh6RjFsSkxJWWNsUU9yemxxM2hmSzMxMVM1Ymx1Zzh3QlVVNnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEYURlZl8tOXUtWks0VHB4NHhsd1I0MWdWLVZiTmp4STVXQ1UzeTVQX2dBYURtUW9NVk0xRlp6LTNoZ0JvNG0xdWpuMGFXR2E4cElSRnBSSjBidUVvV1E?oc=5",
       "source": "東洋経済",
       "published_at": "2026-12-02T03:00:00+00:00"
     },
@@ -56,44 +192,12 @@
       "published_at": "2026-12-02T03:00:00+00:00"
     },
     {
-      "id": "hl-bf8a08de09768691",
-      "date": "2026-12-02",
-      "title": "東京科学大・東京都市大・茨城大、衛星の軌道変化から宇宙天気の地球大気への影響を解明",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93MEdvUFlaM28zU1BSMmhMMi00Q0RBMHlIRmljX1RVNUlvZzBDMFVzdHZNVWRBWVV5Mno2ZDJodXV3NHdIekpvcHVmc2Q5aTlmRUstMWpRYlRSZjNzQWZCN2syc2FyN0lNX3JZQw?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-02T02:58:56+00:00"
-    },
-    {
       "id": "hl-73148f01cd86f1cc",
       "date": "2026-12-02",
       "title": "｢新世代の夜行列車｣欧州で開発ラッシュ続く背景 スタートアップ企業から宇宙研究機関まで参戦の写真一覧",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9saktDdzJ5aWZvTU5Fd1hqR2g3ZlhUNk4wWm9jRzRSeU54ekVvUExDUUlUb1lxaFV1cU1WQzhLYUxDSHZnWUMwV00tc0FUYjF5cGhMME43NVVrSjZkc2dn?oc=5",
       "source": "東洋経済",
       "published_at": "2026-12-02T02:55:18+00:00"
-    },
-    {
-      "id": "hl-48839eb7f88c9fe8",
-      "date": "2026-12-02",
-      "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVGxnWEMxZmQ0eGlxbEtDZTcyOTFDT0pBYzdhNnhUNDN6VVdXbWl2TEJuYVpVYjdFMFh3REwzN3U2bzVuYUlsazh4ZlVRaFNwLUpwN01ZQnhNOGZRV1lnd2JITzBPNTU3Vm1mWmxrMi12UzhzNzhzWjdUSW5weEFFMlozc2ExdERNS2pSUS1lSFpUNFlyR0ljeU5RUTRVOWpfRV8tdDJFQzZ4bHhhSG03bjFxZmdSRkVxUUxWOG9XSXMzNWlvbTlBQjVaSXZISDMydEE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-02T01:45:00+00:00"
-    },
-    {
-      "id": "hl-7d850830412b5587",
-      "date": "2026-12-01",
-      "title": "NVIDIA、スペースXと宇宙AIで協力 フアン氏議会聴取の裏で",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYUkJ1QjBKcG1ONmJla0ZOUDJVSHdVck9Sb1lIVllSYlUxcDRKUUVXRFR0aTlka1ZvM2c5MVBGUzFzUngwbzJHV1U5ekRwVVdydWk5emcxTXBnNGhhVV9qS0RGSGVzN1JBNFJPRQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T22:51:25+00:00"
-    },
-    {
-      "id": "hl-21ec64c3758535af",
-      "date": "2026-12-01",
-      "title": "横浜で新型ロケット開発 将来宇宙輸送システム拠点ルポ - 日経BizGate",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLdzhTYlJNV2R4a2NHSjNZZmVrUUFwR2p3STZBZ3NWeWE1ZE53dDB6NzRLdUhFcE5VTnlneUtGTjBGMGUya3pRRzYtdlBSZnhkazRrWjRFby1NdFZ1TWxGU0hHZmNBc3FUN0dXYjJMZFk?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T21:30:00+00:00"
     },
     {
       "id": "hl-30af331c9f805acf",
@@ -104,20 +208,20 @@
       "published_at": "2026-12-01T21:02:11+00:00"
     },
     {
-      "id": "hl-3ca3cd518a8c59a2",
-      "date": "2026-12-01",
-      "title": "Any country with a threat in its airspace has a right to knock it down, says Rubio",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2tETlFmNnB5cVRwRE9NY1NhQ2U4WF96a2xsVVIxU2tYTjlJNWVGdHVOTXRsLUpyelQ0RmtSMXFULXFsUUJMSUprWlpGZjZRdnRTQkh5WTZVdFFWSTBmQnhHV0lHR0o0Y2NzZ2ZVYjJMRHA4NkRqc0ZpaTZaWlFMX0VEVVVUVU5uZTZ5dFhLOVJvVE45Vk45S1lySEZJRDBYc1pZMHlGOE1UaDFTTUpVQVU0dw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-01T20:42:55+00:00"
-    },
-    {
       "id": "hl-4dacef8c4c33bb32",
       "date": "2026-12-01",
       "title": "Nvidia Touts Space Computers, US Production at DC Event",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeTVOY1BEVGEyaGdPSTJ2SjUwUHl5RFdDZTVGcEczeUhIX1NnZE1FSjYwd3A0em5WSHkyY25rQktCZUo0NHFLbGRzNzJhdVZDZjYxSHd6TFNNMGJrV2w3bVVhd0lQaXF0dy00WU1zclRCMjhERzJRM3ZoRGN4QjNvNFFDdHNkV3ZCMTB5bUpVRUdwMjI3WVJQellxdDRicHVDTGllcldHcXV5VEY3RnIyYzlTRy0?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-12-01T20:39:12+00:00"
+    },
+    {
+      "id": "hl-5ed57b1799d4df61",
+      "date": "2026-12-01",
+      "title": "ロボ・航空宇宙産業集積 福島県、大規模投資・人材育成を支援",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MNzFMMU5yOC1BUG1ja1pLcTFzRlNQVVZkdGpkZFVwbGhrbkcydFExZ0p2M19TQkNSSVhQVmhQVWhlV1Y2VEFzajdsNTRvZ1g4RlJfbUhnWUI?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-01T20:00:00+00:00"
     },
     {
       "id": "hl-51376529db8e24fc",
@@ -128,20 +232,20 @@
       "published_at": "2026-12-01T20:00:00+00:00"
     },
     {
-      "id": "hl-b04ada8008ef2fe9",
-      "date": "2026-12-01",
-      "title": "EXCLUSIVE: China tested new space weapon in orbit in October, sources say",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOU1tdDN2VlRUX0ZvR2lqWi0xd3UxX0plTzY1Y1VvS1hUcEVzemFWSTNZUjJVWW9ZdEtpMTdJUE5iYnFTb01wS2J2Z3dEdFd6QUVqMTk2NUlSMHlnaE5nQVc3ajZJSHViYVpLTEluaV81cFIyb0FvX1lES0R5SDY4bFdkNlktYUxvTmZvck9SYzRtWW1aRTR1bnpFSWUwY1lBZlJmX3RrVDNta1F0TnI2dFF2bEY?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-01T18:20:50+00:00"
-    },
-    {
       "id": "hl-8590ff7c8faa7391",
       "date": "2026-12-01",
       "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1meUVOT1NFSTQ2TWhfaEdfbkkyZllnNVczLXlyNzdnOHN1eXVGOXFKNUg2Ty1PbGVCOHozdVA2R1lVV3NRT0s1ZWVOdk05dDZ0S3AwNVJWZ1FIamlVZC1rTE4tVHpIVHJKMGxLMnFnTzIzemI50gF6QVVfeXFMTWI1RWc1eklkdU03bTllZElMYmc2dWoyRXdsY3RMNUt2MDVhOXQwSlJxWjNqS2wwem5VX2hkdXV5b3l1TW9vVHk4Z09ibkg4VFlEbVVtdEpqcDdYbTdocnJVaU5RZlpma18zNlVNcGhYMDBNYnpNMUc2Rmc?oc=5",
       "source": "CNBC",
       "published_at": "2026-12-01T16:48:27+00:00"
+    },
+    {
+      "id": "hl-b04ada8008ef2fe9",
+      "date": "2026-12-01",
+      "title": "EXCLUSIVE: China tested new space weapon in orbit in October, sources say",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOU1tdDN2VlRUX0ZvR2lqWi0xd3UxX0plTzY1Y1VvS1hUcEVzemFWSTNZUjJVWW9ZdEtpMTdJUE5iYnFTb01wS2J2Z3dEdFd6QUVqMTk2NUlSMHlnaE5nQVc3ajZJSHViYVpLTEluaV81cFIyb0FvX1lES0R5SDY4bFdkNlktYUxvTmZvck9SYzRtWW1aRTR1bnpFSWUwY1lBZlJmX3RrVDNta1F0TnI2dFF2bEY?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-01T16:05:00+00:00"
     },
     {
       "id": "hl-f3766bb5cdd6e905",
@@ -158,14 +262,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS1dzVGpDbmI5dlZmUkM4blBUdHM5NVE2RnAweDloXzFjREZxYmtaTkV6MWlSY1l6TjVrYmRfRktIaG5XLXpXNmZtT0hZd3pyNjdJcC1uZ2NGU2NER1RxbXFGLUYzOVZIUXdFMlQ2dlo4aWdfNnYyMlZ5TFlxX05GZVdLdEhKTHJDUXI1bTFvQkY1ekRH?oc=5",
       "source": "CNBC",
       "published_at": "2026-12-01T13:26:13+00:00"
-    },
-    {
-      "id": "hl-97cd518628efd976",
-      "date": "2026-12-01",
-      "title": "ロケット開発のインターステラ、新たに社外取締役2人起用 計5人に",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02dDVST19tQVdEX0hUdkszRXZWTTB1dWF0QjAtdDViX0VTU3hNbTU3R2NCa01FZVlhMnhkVWJGMGpiVlBEOTBOVHRBSDdlb2hpSjdicVA2dS1tMG1TT1pPOWM2NGdrY0h3UGdTaA?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T11:50:16+00:00"
     },
     {
       "id": "hl-a0167570046d4f86",
@@ -192,60 +288,12 @@
       "published_at": "2026-12-01T10:00:01+00:00"
     },
     {
-      "id": "hl-2efbde1c262d5eae",
+      "id": "hl-1434bdd209f43edc",
       "date": "2026-12-01",
-      "title": "福島県の140の企業･銀行･大学 航空宇宙産業の活性化へ連絡団体",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SYi1Kd1BFUlFtYTBmSHRDQjV3N3J0RFhObWYwV2pzNjQ4TExZSmVkNGJQdXBmaHlBMkR4OWxtWlBkZ0Nwak5HNGlrOUY0aEtfTUEzRmJ3RTdIaEhELXVKYVljbGRoeW1QVnV2OQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T09:30:00+00:00"
-    },
-    {
-      "id": "hl-8676f272003c0aac",
-      "date": "2026-12-01",
-      "title": "JALと東北大発の宇宙スタートアップが協業 運航管理や整備で",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14anVWRV9QY3dPWXZpY1JLRk9YT1lCX1BiT2pnVlB1UldjYTFITFVITmNVWHZaUGdlVkpRTDFQMDdJSU0yYS1YUFNaZDJETTBaS2F0Y1VoYjlFVnRDeXFfbmFPaHhLMnZGa3NMYQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T09:27:55+00:00"
-    },
-    {
-      "id": "hl-97b4c9aaa2cd9f86",
-      "date": "2026-12-01",
-      "title": "JALグループとElevationSpace、地球低軌道輸送の協業に関する基本合意書を締結",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iRzJaWDM5U2xMdmp5cW9lVXhpa1ZNMEotVUlVOVNkWmRBcmlXTmRMeHd1X0ZyY1JqZ0xjaTIxOHVpVUpQZWhVSmJSamg3R3NjSVNyY2tJWkFsT2o4SHBNblY2NkpNMXJ5NHpDUg?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T08:12:55+00:00"
-    },
-    {
-      "id": "hl-ecddd6aa135d73fd",
-      "date": "2026-12-01",
-      "title": "マウスのひげ、宇宙で元素組成変化 環境ストレス影響か",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LSWJKdkdCTWw3Q2FKM1lXR1hSYXQ1QXdzOXEtYWZ6VXczVDhuSzJwRU1QRUlMRnJpTlVXWDlGM291RkgzcGpNQjFXVGpSc2FVTXJWV09BaGdaVGptbmlIamUyWmJ1NmVzdzFOZg?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T05:00:00+00:00"
-    },
-    {
-      "id": "hl-a98ee7b275b4efd4",
-      "date": "2026-12-01",
-      "title": "JAXA、イプシロンロケット7号機（イプシロンSロケット実証機）の打上げについて発表",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfcUZLVW9LMENiSks4T2dDNGFwUEE0M2Fzd19JMnhjUk82RnprUWJPQ2dzZWZfOFZQU0Z4NHVRVWwzXzBXTmp3MTBjWmJPNjRKY3RMVDNLTmk2bk5VcUs2YjV5Z2I4WjNyc3FzMQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T04:54:49+00:00"
-    },
-    {
-      "id": "hl-1b375c1007419af7",
-      "date": "2026-12-01",
-      "title": "小型ロケット「イプシロンS」、JAXAが2月1日打ち上げ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MWloxU2JTUWVMbFM0QnFLU00zNFpUaUl1S1lGWmlkM2drQ1lqV0tLT2hBRzFSSTUxTWZmTUM1b0Q0MWJxbE5UN3IxNW1mMHVrdTYtakttcDVPS0dxYzR6SW15bV83UDVKR2FodQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T02:46:54+00:00"
-    },
-    {
-      "id": "hl-e774d223b7eb7ab1",
-      "date": "2026-12-01",
-      "title": "JTBとASTRO GATE、宇宙産業の裾野拡大に向けMOUを締結",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQUx5UXEydXpySU40dzRCZkhiNEZQS0tsdkptWldOOUVfZ0tWaFZES08wZzJqd1dLYXFwOUp2YXdVOVc4U2o3LTVLR1hsYVpmNllmUEFjRjVrLTEwWk1Za3hEWUZ0eFBtcnY0?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T01:50:58+00:00"
+      "title": "India Preparing for Workhorse Rocket Launch After Two Fails",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzRyYlNXeW9kZk9uQXA5a215MjZPZXhIZElJU3lVWjJuaVU2RVNucUFmNEtCdmdwOGpSQ3hDMTNlcGhCYnltRl9GLVl5azJQeTZRZmlObDBEZThsVkZQX00ybUF2WGpfdkxRakxCVFVRNkFzMWFMNHZManZKeWZLWlZoS2NzYnh2LVl2YTVXb01zN3hBNkpWWDBwdHkzTmxhMXRUSTdHTkVuTUl2MV83YkVYMDNUUQ?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-01T07:23:00+00:00"
     },
     {
       "id": "hl-be8b9615a58b72c5",
@@ -288,46 +336,6 @@
       "published_at": "2026-11-30T20:27:23+00:00"
     },
     {
-      "id": "hl-a41c7dfce594e9be",
-      "date": "2026-11-30",
-      "title": "編集者の視点「スペースX宇宙データセンター計画が承認」",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYllfTi1INkU4dFFJLU5KbFNmLXN3elVkSW5rcEVUd184Zjc4R2gtVmFXSnJoTlMySUJZR3BoV3dEeVBkWkJnMXBfN1VINENDQU9YRDZvdHRoNVh0U0ZkYXZiZnZUQy1CSTNqeGlpV1JUQTlQcjAzVjYzY2JnZjcwanhnVzN6YjQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T20:00:00+00:00"
-    },
-    {
-      "id": "hl-58623c6d0ac2a82d",
-      "date": "2026-11-30",
-      "title": "雪印メグ大樹工場、HOSPO滑走路でリレーマラソン 農業と宇宙コラボ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wMjJrMWdfQ1ZnV2hSbldWR1h2SXlqbC1tX3ZsTFpSYjdnTTJtUzBTYUFjOG1TSFJmOHdKaGJRV3pNZEludnEtMzVlbUc1dl9jUjZwd2JlRXZhTkJYMmV2Um9SNFVKaU1qTi1kTw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T20:00:00+00:00"
-    },
-    {
-      "id": "hl-2c654802b55e6062",
-      "date": "2026-11-30",
-      "title": "スペースX追うロケット・ラボ 通信買収・大型機で総合宇宙企業へ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DVmc3eGVVMzRHV1VieUg5LWZJUFl2amJBekRNWlJxb3BlaXhlUFFHUjF0TC1SVndETFpKUFpNYkZzTTdpSmRlTkhVZmhEUElZempmcUEwX21iQnNXVXg1ZHplRUMtcHpmNnpiTg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T20:00:00+00:00"
-    },
-    {
-      "id": "hl-d4d1a43ee4fb3ffb",
-      "date": "2026-11-30",
-      "title": "長編アニメ『我々は宇宙人』異例のヒット 映画産業の変革に挑む起業家 - 日経クロストレンド",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNSHcwejVrbDM0b1lXVkFQX3JKcHM4MVN5YzNnRUFzWXlGb25TV0wwS2RZY01MT2g5UHF1VmxRYWJpempTNXJXWDYtTVRmSHBSdjZDTnZ3RGtEVHFPRzVTd2RJSm1Xdw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T15:01:00+00:00"
-    },
-    {
-      "id": "hl-7cc2c209f281ef42",
-      "date": "2026-11-30",
-      "title": "長編アニメ『我々は宇宙人』異例のヒット 映画産業の変革に挑む起業家 （2ページ目） - 日経クロストレンド",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxWXZ2Zk1MYkpjUU50c01UTFVpN0V2RlpLQXpMR0dsVGNSbFFmRmhVLWZuRk91ZVJQMGZlNEpJcXVsdkQ3WnlXS3dmZTdiTFBqTVAzZkdhcUxZYnZRVTFpR2hmd2hMZ1ZCUk00?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T15:01:00+00:00"
-    },
-    {
       "id": "hl-22f3b021c84c3402",
       "date": "2026-11-30",
       "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
@@ -352,14 +360,6 @@
       "published_at": "2026-11-30T12:00:00+00:00"
     },
     {
-      "id": "hl-371d7ed7b21a794e",
-      "date": "2026-11-30",
-      "title": "きょうの5本 スペースX、実態は宇宙より「設備貸し」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GdVdoaFhMQzBsNG41Tjh2VDhfb3d6R29NLUZmZjhRU3pDV214QXJLNFhPTGQydWUxaThVMlZ0emtkUnhjNHlSYWhNbENqaWxlSXVQb1BscU1MRFdwR2VkUUdWZm03d2hIT3Z6WA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T12:00:00+00:00"
-    },
-    {
       "id": "hl-a2ecbae470ac9fbf",
       "date": "2026-11-30",
       "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
@@ -368,52 +368,20 @@
       "published_at": "2026-11-30T10:30:00+00:00"
     },
     {
-      "id": "hl-028727269828edbf",
+      "id": "hl-14f6296193ceefd4",
       "date": "2026-11-30",
-      "title": "中国宇宙船に初搭乗の外国人飛行士が帰還 パキスタン人",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pc19aald5bmhMbEJmM0pMVDk4Sm9PYUZNc3pHTTBCNEF1eHVTcERaZFMwb2M1cUtjRTBvZUlZRnRoM3J2NFRlVXVSZ25lZDRsM28yTHVuZFdqNklxa3RQdHNUOUgzM2RYZHVGbg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T06:00:49+00:00"
+      "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-11-30T08:34:12+00:00"
     },
     {
-      "id": "hl-800c8b0edcfe501d",
-      "date": "2026-11-30",
-      "title": "【長崎】精密部品の新田鉄工所、5億円で新工場 宇宙防衛関連の受注増に対応",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40ekppRnZWRXF5YmE4anluYVExUHJLSkdDb0dEY3hZemYtQnZJQ08yMjhZNzNXTzFoNC1TZlZNOXRCVzBhcTdHOTVMRkZsSDM4Qmo5SzJkMkN0UUE2Y1lJdlNzRmtHR0Y5bmpVLQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T04:32:58+00:00"
-    },
-    {
-      "id": "hl-15ba6b856fcb4f46",
-      "date": "2026-11-30",
-      "title": "小型ロケット「イプシロンS」2月打ち上げへ H3と複数機体制に",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zSGJncGpNazhBNUExUjlBOEVrZTJ2cDZPMGhzS29SOEMta2pyaUY5bEVpRlNyNVZ4OWNIT29qYmQxalhBc1FEd1A0X1V1eDZzZ2hkb0RBV05jSUc2WjJiNDBtZGJncnNleGtpWA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T02:30:00+00:00"
-    },
-    {
-      "id": "hl-51a149bf601e3682",
+      "id": "hl-9e824f9b8146347f",
       "date": "2026-11-29",
-      "title": "宇宙飛行士も世代交代「JAXAが宇宙飛行士募集、倍率2000倍」など3本をお届けします",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YRUNDdjNzZDZmVFpXU2l3czBkZTFRNG12ZVdtNWhESlh1bW1yOTZJdUN0cUF2aGpvSWJZaTEwNWhyM295OUdJRVVFamNQUTg3YzJXMlZHMGdLY2gwTU1PZWRRTUt5UlhFQXFKNFQ3ZWlVenhNRXZ1YjA4MmNaUQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T20:00:02+00:00"
-    },
-    {
-      "id": "hl-da42c1663e221d4f",
-      "date": "2026-11-29",
-      "title": "国内通信会社が衛星通信に注力 楽天は自律性確保、NTTは光による大容量化（3ページ目） - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04ODRkRGFrMHltbFExWVZoX056WGc4bHVtdEpVX3lKZUJIcmFqTF9ObzRNU2JkMkVONUc3RkRIbU1PZ2JweXdLSmlMNXNEa0pZMDE4d3k5ZFJPN3NTT3duOFJQclIzMEJhZGtVeQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T20:00:00+00:00"
-    },
-    {
-      "id": "hl-686fbd09cf117a8d",
-      "date": "2026-11-29",
-      "title": "スペースX、実態は宇宙より「設備貸し」 衛星通信でAI投資の資金捻出",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjb1JpNG1sc0VWQU95eGZPYU00bzVXdmR3ejVhRkI4SVR6SDhRWlJUVkduM29CZjlFXzJqa1owY0Etd19VOXJQS3FpR2xFejJTM2FoWlMtTVNSY3RFNkZmMS1VMGRYN3ZnRW9RSw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T20:00:00+00:00"
+      "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-11-29T21:38:00+00:00"
     },
     {
       "id": "hl-097366c57406bb56",
@@ -424,20 +392,12 @@
       "published_at": "2026-11-29T20:00:00+00:00"
     },
     {
-      "id": "hl-14f6296193ceefd4",
-      "date": "2026-11-29",
-      "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-11-29T16:25:00+00:00"
-    },
-    {
-      "id": "hl-c70749ca2c42ae84",
+      "id": "hl-7599c34fa3dc8b3e",
       "date": "2026-11-28",
-      "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXZUZm95NEpDcjUtQldLVzMzTFpRWTY4VjNDZHIzRndQRkhEbzEzS1B2OW04NXBxbHpDcFdaZ2RTMFdMLXR3YkpJUmczdnZRbGpSY2U2MmlXQzlTRWVzLS03Y3FQRnZrcFRvU0xDYzVVdXJCN1poNFJhaVZ6dzM1RGtrODY4bmZOVFliZWlsNHhZamtWaWw2QWlSNkNidVI4bVkxZVI1NjhYRWpMMmJrdlI1ejE?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-11-28T14:39:36+00:00"
+      "title": "2027年は黄金時代到来へ！｢宇宙開発｣飛躍担う注目11銘柄 - 四季報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hV1luWUtfZzNhNnBVNlQ5NVJTVHBQclpTUk9ERzBTR1pCZ1AwM1QxN0JHZDdhRDVtbVR3OGxYTDlueUZ1M09zS1dCUGZucE1uanA0OHRoOA?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-11-28T22:00:00+00:00"
     },
     {
       "id": "hl-b986632e3ccd0754",
@@ -454,30 +414,6 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVW43NnQ4b1RjWWJMaTR2Sm1uTGlJZFREQlNac0daSUJ1S2hKV1hTWTJwWWRzam9wN1lZdDR5dlQ1OG1uZl93V2xYenB1eDktWFJxakNoZnQta1JkeHpPSk5RaGlHOG41cW9QbzY3NE9UYTlvT1Z6ekZpM0FYcXZINXlWdWlOV25scUVwUHZoX3d5RW5mRlFpRVh2dENlTVZpTVdoT0p30gGrAUFVX3lxTE01aHBUMHB5SzRvWk5mMXgtNXNrM1JGTHNHMEl1YVVVVzFqcmoyT0xsaWdSMFNwNkhoeFFHcEtVRFdaZk0yZXdGUUVoTUVKQ01TLUtNMFpPbS1aWUxPMFhrZ3BoVVZ6dlZwZkRiT1lVcnE2U0l0bjdQdXZUZG9mUTVSVmQ1VndCVjdFTWlJV0hmV01yTU9RVkVFdzJQQXhZYmtYT050NFE0ekpVSQ?oc=5",
       "source": "CNBC",
       "published_at": "2026-11-28T10:50:44+00:00"
-    },
-    {
-      "id": "hl-e7461664bfa126fb",
-      "date": "2026-11-28",
-      "title": "衛星の位置データ共有、政府が国際ルールに関与へ 安保3文書に明記",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wUGg4ZWJQV0l5OUNEYzBtN0lyZDRHMXNvNEVySExlZUFfcU9TODVYNE1FSGxuVjBkS2VBZjVmY2VENGJCR3BQUGlHZmhQVUtKalo1QndNWmNrdWRFbG5NbnVvcTUwcEEzTXE3QQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-28T09:35:12+00:00"
-    },
-    {
-      "id": "hl-d4fb8d2a0db0f0b4",
-      "date": "2026-11-28",
-      "title": "PODCAST: Black Friday, SpaceX satellites and Iraq's crackdown",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmxWXzBXcVJiZU9LTGxoU2tzSEdSMjdSdDkyTTdadWpWRXJLQ0JiOFBfRTB0VWY2ckJtREl3TGdGZ3BvV00wMkZtNE04YWpybExYR0ZNX2dSVkJDZ25BNUlsNGVlUUFZMWpDOVJnbThTeDJnSVJOZ1pwcTR3SlZVeWo5ZkFnQzE5REJyOHcwQ1hxRzltMnc?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-11-28T04:06:17+00:00"
-    },
-    {
-      "id": "hl-8656847082474ce0",
-      "date": "2026-11-27",
-      "title": "乗り遅れるな、宇宙ビジネス - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTU9rdGdhbXVPNUtla29NcHFIak02NUU2ajhXOFhKOTJYOWVlLVRyMnVKcGZWdndBbnBhaFM4aG10UER6VVFWMTBLdGJmS1AzTndydm1nZHliRHpTVF9JTTNEajVmRVNNUW53RWoyRlZ5enJBMUxXOGRnZk1fWWc1d1V3aGxaaGdQeXJ1QzAtRWNfN0VHZV9lekRPYUt1RjZTNTZGYkFfenNXeUx5aVhROVRjODJOLXhf?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T18:32:17+00:00"
     },
     {
       "id": "hl-096c788e4697a7c2",
@@ -512,30 +448,6 @@
       "published_at": "2026-11-27T14:41:00+00:00"
     },
     {
-      "id": "hl-c0fc3d102c979d5b",
-      "date": "2026-11-27",
-      "title": "Walmart is crushing SpaceX. Only one is a bargain",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zSFdVam9JSGRvaFBidTJFemtDZ1dTcmVfS2R2dzBPVzNjQ21SNjFUdDExTEhRWVdieDhYRWsyLV9aRGhrblc5RlR2eUN4R1M2dmhwXzlWb1oyQmVsRFZVcEs3RjVqM2dfcUhjUEpScU1jQzdLalFGa1hCMUs?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-11-27T13:56:12+00:00"
-    },
-    {
-      "id": "hl-85f1f5281af55551",
-      "date": "2026-11-27",
-      "title": "Ｓｙｎｓｐｅｃｔｉｖｅ[290A]：自社14機目の小型SAR衛星StriXシリーズ打上げ完了に関するお知らせ 2026年11月27日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yQUZMTFdFdE9Zc2F5SmpwOE5HbUlSekE4aFNoSjBqQjl3d2ZicFBWQ0k0Z1k4Z2NKeWFfay1fWnh5ejdYeE96a3JFNFY1MTFpU051T1RtUnRZcWI4Ujl4LVhJUHhsT1ZyYWc?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T06:30:00+00:00"
-    },
-    {
-      "id": "hl-b5dee447522b9937",
-      "date": "2026-11-27",
-      "title": "宇宙飛行士は倍率2000倍、JAXAは発信力など見極め 30年代にも月面へ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UN3dJNF9vcm1NWlRqeWFId1pnOFRnUHRZdHE3ZkpXNllJMm9zR3BvNm1MaVN1NzJSRVNLb0xTR0hSaFY4eWRFaWJVRzR4ME00cDdJb0NaTnBDYTFLb0M4d2hLdGNfQUdkNGVoTw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T04:52:14+00:00"
-    },
-    {
       "id": "hl-cd9e305de063d451",
       "date": "2026-11-27",
       "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
@@ -544,44 +456,12 @@
       "published_at": "2026-11-27T04:20:00+00:00"
     },
     {
-      "id": "hl-dde29fb4063cea8f",
-      "date": "2026-11-27",
-      "title": "早稲田大学、宇宙QOL向上図る 地球外 誰でも快適に",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zZHVPWkFzd3E5RTF3VFk4V3NLOWhmRHE2cXAwZnF6cHU4S1VwZ0FIWE5tX3pNRkE0Sm8tMDN4VTNoWXJOOFdpcW8zcTQzLTRvWW5FS2FCT28?oc=5",
-      "source": "日刊工業",
-      "published_at": "2026-11-27T03:00:00+00:00"
-    },
-    {
-      "id": "hl-f5559b94a6578f14",
-      "date": "2026-11-27",
-      "title": "ニコン、国際宇宙ステーションで「NEMO」を活用した3つのライフサイエンス実験を開始",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FTTgwaUNULVJxRDlxYXBtbzJrei0wQjFXV1NzcExfU2ZFTmtMQ2tmMldJem1Gc0E2eG0xbDA0LThPeVdZN2tXb3ZrWnFhc2JxSVpwM1c2VWtGTjB1SHZjQk5oY2RObzhTTVhWUA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T02:56:50+00:00"
-    },
-    {
       "id": "hl-ac7f8965c4d2fc02",
       "date": "2026-11-27",
       "title": "AI boom fuels demand for commercial and industrial space: JLL",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb1d6TzRhT3Y1VXowcm1QLV93a2FzNWdEcnpHcXdlQjAtY0otZVB4cFVUa0VERWJGc2drSm4wNEZfLUs5ZThuSm5lV3gyUlctVHg4eS1TdTMtbzVJVE5TanJQeFo0MmM0WVF3Qy1SYUVlbUxYaUpmdnk2cF9IYVF0MWJBTnZ4ZF96WVJQM2FfaWszejk5dFNnVjJ6TEJVM21NSmc?oc=5",
       "source": "CNBC",
       "published_at": "2026-11-27T02:05:00+00:00"
-    },
-    {
-      "id": "hl-d3896676b5bf506e",
-      "date": "2026-11-27",
-      "title": "ロシアの核搭載衛星、標的はウクライナ支える米通信網か 日本にも脅威",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXZ0JkZ0hvWTZMWUttNTlzR3prZ2VQWHpuVUFSeFctM2NiZ1JCeDVRS2xTTzVQY2p1TGFvTTdJdlRfRTlWRWVnRVZZMGRfM29UczhyYm5MdGI5UzFxY2RYSkF1a1cyNjJSSDhOSw?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T02:00:00+00:00"
-    },
-    {
-      "id": "hl-fe6fab52d3c6d19a",
-      "date": "2026-11-27",
-      "title": "日本人宇宙飛行士、JAXAが27年4月にも募集開始 月面探査見据え",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aYlBmQVpnMlAwazNkWWc0Z0JRZ1NMeFVFbVNnczF1WlFlWlpULTNUWFY2ZjV0VkpQT3lPbDY3ZzZPYUZqMEp4bWlWRHhFQUx2emxwSHNBOEk2N2hMV3drWEY0QVBJTXJtYWlBaA?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-27T00:29:00+00:00"
     },
     {
       "id": "hl-a807c560d4ec3441",
@@ -598,6 +478,70 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSjg1OVFibDU2bFpQd0pYX1NWM3c2N25fN3l6TXVBYWk0SUw5RUdQV1NjUWx1Tm1remRsdWhzYjQzd0ZOei1FTlh4VFl3RzBfeXg2UDFLVmN0UFltWkJpdjJNUXBHRXlST0ttV1YwMFhmU0NSOVZ6aldXVTJXUGVfNzhtSWw0VnZBMmI1NHRMZU5QTUZMRHotMXRHTkRWNGNfWXdMbksxWjNPU2RVMDN1Q0FjSXg?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-11-26T21:57:16+00:00"
+    },
+    {
+      "id": "hl-d1060aeb264f365b",
+      "date": "2026-11-26",
+      "title": "楽天･AST､136機の日本専用衛星網整備へ 三菱重工と国内打ち上げも協議…コンステ競争は実装能力競うフェーズに突入",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByTmpENGsxZG14OFIzRG1ZbjJ0NXY3MlFRdDZsQjJyOW9MOGNtd0xJOFJta0l0T2kzeUpRQkZ4ZVdnTHNrQUZpQVNkdXFUUXRNOWVIb2lMNXRyeEE?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-11-26T21:00:00+00:00"
+    },
+    {
+      "id": "hl-882a42174f2ada6d",
+      "date": "2026-11-26",
+      "title": "楽天･AST､136機の日本専用衛星網整備へ 三菱重工と国内打ち上げも協議…コンステ競争は実装能力競うフェーズに突入",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85Wk5ScVR4aUF1U3M2QjctM3dQQlRBVVJxMG9RUkFGMUNYcUZzekdBVEVZaldTcnNCT3VzRF9rRTR3NXlrSkRSX25wbzc4elcxaFJPY3RUcEkxdHRxNG9v?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-11-26T21:00:00+00:00"
+    },
+    {
+      "id": "hl-3d5d5da29b56443c",
+      "date": "2026-11-26",
+      "title": "Musk pledges two SpaceX shares for every US child in $18 billion AI charm offensive",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNklmekFZWmFURnFwVlBHa2FlTGZwYkxaSkNSRUxMV2lsanFDc2hkdGF1RGhHWlJoUTBicHFXY1B3dWxHa0xmdU5mYzFBbGpYN3Z5N2xTS2U1bVBJeVZQVHRucldkRVhsVlVfNldnTWpRclIzSjJQa0tMMnBFVGhDTS1HYzdwVlctaXowdDJtdVJaNkxLcXo2Tk9Odi1XZnI0c1JScHZycXhWRUNUZmQ4?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-11-26T20:27:35+00:00"
+    },
+    {
+      "id": "hl-24c298c471ecb1c6",
+      "date": "2026-11-26",
+      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
+      "url": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
+      "source": "SpaceNews",
+      "published_at": "2026-11-26T17:53:00+00:00"
+    },
+    {
+      "id": "hl-b64a9b880a6e485d",
+      "date": "2026-11-26",
+      "title": "Mexico seeking talks with US on SpaceX airspace use",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU3MtcGEzRThwZDdGaEZ4RktzRml6Y0hfNllQby1FQi02alpfdmdXM2ROZk1idmpVcHFoYXJaRG53UnEwWjhDXzRtYzVPWjB4UVJ5Tno1OXV6OGFJZEtyTHc2RHNYVE9Uc0hseU5IaEdHNXdOSlI0MkNWYTFUUXNjNVhHdXpQanEzaWhvQ3NaUk11Nlc5Z1lUR3VFak5WX2JPZWdPOUVDaFEtLWRzMVZ5cHJHLTg?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-11-26T16:33:03+00:00"
+    },
+    {
+      "id": "hl-9990e47236e58778",
+      "date": "2026-11-24",
+      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
+      "url": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
+      "source": "SpaceNews",
+      "published_at": "2026-11-24T15:17:50+00:00"
+    },
+    {
+      "id": "hl-318cf1ae3d3e3cc7",
+      "date": "2026-11-19",
+      "title": "The sweet spot for constellation size",
+      "url": "https://spacenews.com/the-sweet-spot-for-constellation-size/",
+      "source": "SpaceNews",
+      "published_at": "2026-11-19T17:25:17+00:00"
+    },
+    {
+      "id": "hl-7f5bbae4d1431dda",
+      "date": "2026-11-19",
+      "title": "Making the case for optical",
+      "url": "https://spacenews.com/making-the-case-for-optical/",
+      "source": "SpaceNews",
+      "published_at": "2026-11-19T15:38:18+00:00"
     }
   ]
 }
