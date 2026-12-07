@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-04T18:42:04.514332+00:00",
+  "fetched_at": "2026-12-07T23:37:09.649720+00:00",
   "theme": "nuclear",
   "sources": [
     "日経",
@@ -12,15 +12,103 @@
     "東洋経済"
   ],
   "fetch_notes": [
-    "日経: 20件",
-    "Bloomberg: 5件",
-    "Reuters: 失敗 (HTTP Error 429: Too Many Requests)",
+    "日経: 14件",
+    "Bloomberg: 8件",
+    "Reuters: 9件",
     "CNBC: 0件",
-    "WSJ: 失敗 (HTTP Error 429: Too Many Requests)",
-    "日刊工業: 1件",
-    "東洋経済: 7件"
+    "WSJ: 2件",
+    "日刊工業: 2件",
+    "東洋経済: 8件"
   ],
   "items": [
+    {
+      "id": "hl-fa151338e6fe600d",
+      "date": "2026-12-07",
+      "title": "イラン、ピックアックス山の核開発否定 原子力長官「単なる山だ」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOOC10cmV2VXdMRU5abWtwMnJKaFE2Yl9hNzFaLXRCRzZ4aHFoYUZxaUNZSndvWkJTbF9ySlA4aWNsblA5X25TcFBJbmFTelNfbzlFOEhycGhpMmF2S3hzcEFzN0VVcjVtVHBVQQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-07T20:33:36+00:00"
+    },
+    {
+      "id": "hl-05a70052f84edaa4",
+      "date": "2026-12-07",
+      "title": "原子力機構の価値 原子力の社会実装に向けて（193）「隠れα核種」映す新カメラ",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XeW9zZkQ3N0ZORG1xcEJvSUhVRFdFSk5ydHA5RHc5SnJEU0N4Q1NyNXlqbjBNQzNhVVNaNjNNS2JNS2hNa1VLM0hqVWw3eUlkWXVIcnE2T0Q?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-07T20:00:00+00:00"
+    },
+    {
+      "id": "hl-20fa1854a5d7bd27",
+      "date": "2026-12-07",
+      "title": "Germany's Hades signs MoU to extract uranium in Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLThGMVhoQ0tpSnVJM05kQVI3OHNObFFxM1dIVVd3QVE3VlUxb3hrc0F2Y3dXdGdXemd5b3NFdkM0T2J1X1RfQi1BUmhFMktnQnRZMHhNbHNYZFllVXp0MmlXbU5LSmF3aW05YXZpdHdjVGdrQk1RRVgtX0I4cmZ1X25iV2I0aFlEX0xHN3ZsVkgzSkg0cVAwMEFTRkZJOFk1Z0gwM09Mcw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-07T10:51:38+00:00"
+    },
+    {
+      "id": "hl-a97e9b341c1783e4",
+      "date": "2026-12-07",
+      "title": "Brazil's Nuclear Power Bet Comes Due: Analyst Reaction",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGVGMGV4eTd6QTBDWkhUSFVMQnNleWhRV0lMZzNjYUlQVEdpRHhodU5DZzltUlhhSlVocGEzXzhYc2lFdUJmS0RXNjdNOXRJbldDa3JUYmlTZDNyUG9FeWs5ZEVHdGkybXB1YnhoZi04akJxcTRyY1h0dU0yeVhKVGFrM1FsRXlfTTJtRVNtbnI3VGN6MzZjQU92RGRrcDhSc0tNRjdmRHpGVzloVUE?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-07T10:35:41+00:00"
+    },
+    {
+      "id": "hl-4c91abc7c5648901",
+      "date": "2026-12-07",
+      "title": "福島原発処理水、IAEA調査団の7回目検証開始 11日まで",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFUktWUTlFM0FjOVNyTi1tLTJWUmdId1FFMlZIZXJyMW5VMFFMOVFWVVhVRmgyV29sRTFFT2I1NlV1NWdzYWQ3MUpFV0hubmY2QWVmcGw0VTR5X2hUQ3RDcWk5WlViR2lUMW1FLQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-07T09:37:37+00:00"
+    },
+    {
+      "id": "hl-f79293b9d5af9c15",
+      "date": "2026-12-06",
+      "title": "編集者の視点「原発新興Xエナジー、60年ぶりと米国初」",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcFdsd1FpdG9RNEdTNVh6YmNmYVZaOTRMY196SnZiQU45V05LN1FiRzhBeGM3Ykd2QWJSNkxrSXdNaTBCYVFyRUNfLTRONjA3LWdaVEFORV9NZmtFdjl2WGN4X29PM2JLZXBnTTFWVHNGdEpzeGVZS2EyUVpCSkRZaGNQblR6bGc?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-06T20:00:00+00:00"
+    },
+    {
+      "id": "hl-073f26d7d303e943",
+      "date": "2026-12-06",
+      "title": "検証2026／原発建て替え 40年代まで最大5基",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBESUdCT0tZR05xYWVUYnJlcXdsdkUtMFRWdUFMaFNZVm9ZNnd0c3JjSjVFZ2psSTlnS3gwZFVqMGtGNVhjN1IyamNJSFhUd0UxRk5saVUzbGw?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-06T20:00:00+00:00"
+    },
+    {
+      "id": "hl-8fdc1e83df02a961",
+      "date": "2026-12-05",
+      "title": "【VIVANTで話題「核融合」とは】原子力発電（核分裂）とは何が違う？／世界と比べて日本企業の技術力は？／いつ実用化できる？／核融合エネルギー（フュージョンエネルギー）が「地上の太陽」と言われる理由",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kSXVER21xRHNscHBrZ2w0R0pwQUFTbkZRVWFTNFAwX1dQcHFVbDk5Zkd6SHR5N1VMQm1fWGhUZVZDc1Z5bkNSMWZaTEVWSG16MzFGNi1RQUVIRlFoenFV?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-05T10:00:00+00:00"
+    },
+    {
+      "id": "hl-a5b7ec287258788f",
+      "date": "2026-12-04",
+      "title": "Hungary reassesses Russian-backed Paks nuclear project amid energy shift",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQkxsa2ZDdGpIUzRHUVBGTWM3czkxb3NfbHFCVDdmZ1kyXzBkcnItUVQybkNPaVVzV3ZsS3piUV8yMjB4aFc5VUNfek5IX3BaSDdOZFVieTJLRmpRLXNtWUZwWVdIY1hjdnVOdFJjY0Fpc0dyVi1mSnVsQy1peFBWQUdFaDN2Mlh3ZXg0eVV4aUpwcDBJeHZ3LXJyMlRvYjdWZXU4TDlQMW52VVcwWUFmZDJwR004ZDBUWkZtdkxqWGxydw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-04T18:00:42+00:00"
+    },
+    {
+      "id": "hl-1241230141dd6098",
+      "date": "2026-12-04",
+      "title": "Oklo Tests System for Burying Nuclear Waste Deep Underground",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEQxTmtGNTUzOFlJcHpiQ1ctdG93SUxUVmlIZ2pwU05YSVluR0x6aXN4UV8wZ29HOXRTTi1Mc2NPYnNNVUhaOXVUUWFYOGNKUzhZcFFjbnNKbVpjMGlmT2NPdlFIS3dnREU1aXlTSmstWFRpT0pJZVhwTDQxQmQ1a0lNal9MU3AtUlZUNDRnWUU2SVpuU1B6UTFHbXhUblhPdTNuX3lyTlJuNTdLcW9FdTZ2YlF3dw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-04T17:51:13+00:00"
+    },
+    {
+      "id": "hl-2dc97c7c12776743",
+      "date": "2026-12-04",
+      "title": "Explosion at Russian Nuclear-Research Facility Kills Five",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnFuNklsWmprbTRlQ1NEWHAtanU3UE81ZWtKWVNfeHNaZzBfN1MzckJKenQ4eF92WC1HRXhSMFpxZG5KaHVUdjJGYXlJam9HQW9senVlX0FCYzhWRHlkS3kwbnN4MWVjc3hDNkRYamxZVy1EdTdlbHVDekdYT1BfS3hoVDVFMzVsR2tEVkFzQzhVdmduSFRlTmc4V2tBU1pj?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-04T17:43:00+00:00"
+    },
     {
       "id": "hl-f3d94f24780eb5b6",
       "date": "2026-12-04",
@@ -28,6 +116,14 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd3a0ZOWUF2WWZndUtCMEJYTXFMTGl3MHhNaGkzVlNROVhwNC03Q25RVHNqWXA0bFphN1o2TmpDOFpnVlZ5c2Z5aTJTTzR1OGFHZDYxNDhNZHd5dFFMYXBwbWpxbUsyQ2VpSDMtNHpLMXI2VjNqY1FtNWRMUjlMOUV1blk5c3NXNDY4dU1icGRsZU1XLXQteDRhV21RX1JVZUxLVE9HZFlld3pocEE?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-12-04T12:32:41+00:00"
+    },
+    {
+      "id": "hl-31cf9267b38e35de",
+      "date": "2026-12-04",
+      "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-04T07:29:00+00:00"
     },
     {
       "id": "hl-58c853ef20fd2738",
@@ -38,10 +134,26 @@
       "published_at": "2026-12-04T05:45:25+00:00"
     },
     {
-      "id": "hl-884d90cb14e16181",
+      "id": "hl-3740ff7676388e97",
+      "date": "2026-12-04",
+      "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb0tqYnNWSlM3eDlsWjE2clJyR0lINE9iZVhiY0RaODZHeS1hN19IcG11LVBjenBhOVlQUjZ1b0I3emJOOUQwWDd4cmVvZ1R4NmlPRFlfWWdMMnhQcnZqblplXzdCam1nR3ZjNUJlRlZPQllEeXc1a01DZ2VCNi1adGp6OWttVjhIc3FIdzNienNVM21yUU1wblNURmZHdGpxYlNzRjB6YTJQaUtOV2hnSWlKeVhSNThTbG80OGxlSkt6MEdyX1VfaDFfUFQtSFpIUFN3ejc5WC1JWk0?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-04T03:08:00+00:00"
+    },
+    {
+      "id": "hl-735c0ea10c643ebd",
+      "date": "2026-12-03",
+      "title": "France making plans for eight new nuclear reactors, says Macron",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaEJZV2lsV1N1U3BQOXdWN0Z5Y3NIWVhDa0lCdnpGcmVsRWdvR2JweEZJUXJ2WDlGNEl3LTBKajY0NTJxeTBDTmxNRXl3MUdtbFVLVnMyd3NBSVBlNGxKYTlhVnhwTEtqSEE2NnBjUUFYWG4xMjVxTm95SEZ3ckc1U2ZMR1prQnpnU1lEMzlvVlNpbjZaYlkzY3M3QjE2dVZHVXh2RmJ6SW9FZENYeDZF?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-03T21:16:47+00:00"
+    },
+    {
+      "id": "hl-a67f15d7e0b680b6",
       "date": "2026-12-03",
       "title": "日本が原子力潜水艦の導入以前に問うべき根源的な問題､｢隠蔽体質｣色濃い防衛省･自衛隊に原潜を任せていいのか",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoSDdmUVV1TjRMMWo0eWFQbUN0Mk9RSGc5Y09Qc2FKcG5XYnItQmFqVGI2SzNqbHAydnRZWDJDaFp6dVY2aUxIRENoaU9rZDE1ZlV3UlZ4OUVlRTg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBMFpDdjFRZzNRZXJJZVk4WEZGaEJLQ05taXdMZG1rUkdNUllSdXZjb3V1eDNoZHIzUS1JN21VMmtFUllsZlkyNjM4S3p6Zk1USUZUaXgtRFMxaU0?oc=5",
       "source": "東洋経済",
       "published_at": "2026-12-03T21:00:00+00:00"
     },
@@ -70,20 +182,20 @@
       "published_at": "2026-12-03T15:20:05+00:00"
     },
     {
+      "id": "hl-aae17dcdcf91eb27",
+      "date": "2026-12-03",
+      "title": "関西電力、原発の「安い電気」いつまで コスト増で企業向け料金上げ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CMWpXQ3JnaGxNZ0kxSVZtOXVqMGxiQlZxRWplSkJLYW1CT0xrSUdnNnFESkJSU1RlWkpUS1Rrb2FNalVWdVRNYUdxNWIzMENieHVYeUdfRFdndEF0UTZlX2ZsUzM2MzlaRFhRaA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-03T08:20:00+00:00"
+    },
+    {
       "id": "hl-23990497226156ad",
       "date": "2026-12-03",
       "title": "女川原発の死亡事故、東北電力が再発防止策を発表",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QZDVVZHFkX21iX1lyMUc0NC1ySkdxa3YzckppaDBSaWItd3p6dlBMeXFkblp2RlY4ekpVY2tEU0RSYnVEQkV3R0ViZkNveFFOQm8ya1VoTjQ4QVd5dnBYWm5YV0V1RkdsTHVKcA?oc=5",
       "source": "日経",
       "published_at": "2026-12-03T08:20:00+00:00"
-    },
-    {
-      "id": "hl-ec451c3e7b5ed555",
-      "date": "2026-12-03",
-      "title": "新潟県、原発事故に備え季節・時間帯別のバス避難可能台数を調査へ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBodjhhYndPcVBpc1ZwRk5idGZ0V0lWb1VNMnA5bE8yOEJCaDdXWlB3REZuRTB0TUd1a3BVY2JTbkFDWDhCNkVETHVQLVpSUHAwRlFicWk2OEY5ZUpHUXNMX3JXRzlZelloZDFIYg?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-03T07:40:57+00:00"
     },
     {
       "id": "hl-ab0bc0b94ac69f35",
@@ -102,6 +214,22 @@
       "published_at": "2026-12-03T03:44:44+00:00"
     },
     {
+      "id": "hl-9f08d85a092d75ee",
+      "date": "2026-12-03",
+      "title": "TEPCO plans outside majority stake in non-nuclear holding company, Nikkei says",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lnRWNPbzRWUTR5V25RSnFmVkdqT1dQVDNDUVYyb2VxZnd5Ti1hc0RGeWtOUjh2SkFBeEsyWUV6ODR0VXM0UVRHajJQUlVPR0dmLVpsc2VOeThMSklIcUxWTjVHR3FtZGVOM3NPblk0ZFhkdkxGR1hCeWtHaWZEdk5hVUZBNENKMlltdjFnRVQzOTd0aVhHSVhfbmVlTmRIVWRYUEpqWUttcEpFelRQWlZfR3JYQ2Z3R011ekVuS0FWLUF3?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-03T03:28:46+00:00"
+    },
+    {
+      "id": "hl-5cab3234ee0845fe",
+      "date": "2026-12-03",
+      "title": "South Korea says China has not accepted North Korea as nuclear weapons state, Yonhap reports",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdEZDcV9jdXAxeU16aElSdHZzbV82LTRjNW5kam1fSDlVSlhhZlNia21IbkozcTRRZHNhZkg5UDhIRTZuNlFFNlUzazZxNDFjN1F4VTdnXzAxZXh6cDNiN0VJLUlJS3lSRnlqbk1CSlpTM0dvaWZBa3M3Z3FRUnh0aXo5Zkh6SXFlUXMzRFQ1T1JxRHFaczYtdjlEYVQxRVluV1QtUXdieXFvTVBkWVF5ZVJHUDVDd2Nydkw4TnhIZ1NIUQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-03T03:12:00+00:00"
+    },
+    {
       "id": "hl-1dc5477ac0ae02b1",
       "date": "2026-12-03",
       "title": "東京電力が外部資本を過半受け入れ 原発除く事業新会社に、国は黄金株",
@@ -116,6 +244,14 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWC01VGQxcUlCTGc0cTRRSTlPbGNMNWpoYWRPSDRrbUZWMHhCbTk2X3hQdTB4R3RrS3diYUdZNnRicTlhTC1uRHYtN2QzMXUzTU1QTEpfUXhSWmZwVnRCakZFRHRJWDNFbExGWXdjVDlXOTJaNFpFZllWNF9aR2syWFNadUFZRm1BZ202RWdwTV82U3JEYzlDSXpIVmlEaWFUbXctTUZB?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-12-03T00:01:00+00:00"
+    },
+    {
+      "id": "hl-59ce9d2253828b59",
+      "date": "2026-12-02",
+      "title": "EXCLUSIVE: Duke moves to extend life of North Carolina nuclear power plant by 20 years",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYldOSmJKelVwWmo3aC13VE9nQjVqbHh0bk9vWEdRaHRDWFZSV04ybldEaG50bDlpSklva1I5MXVkNldweFM1UVViYzRrTEZVSzZPTDZ2dDktTW9HYUVEMUJjSlMyaUMyR3VNbE5yQ01fdjFxcHFrRkxkb1N0VTIwTGJHWl9abE1TVFlHbFlRR004bnBGLWd5cTJ3NjRURURFVmxfdTNzU1Y0MnNTalpfSUZBN1RHRUd0ZmlfSEJn?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-02T21:48:00+00:00"
     },
     {
       "id": "hl-e829a7a9939ffd30",
@@ -142,20 +278,12 @@
       "published_at": "2026-12-02T09:29:33+00:00"
     },
     {
-      "id": "hl-2034f112ea637807",
-      "date": "2026-12-02",
-      "title": "原発を持たないシンガポールに、なぜ世界の原子力関係者が集まるのか？――ラッフルズ・ホテルの国際会議で見えた投資の最前線｜花輪陽子（ファミリーオフィス実務家協会 代表理事） - 日経COMEMO",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wd2Y4LVF1R0RDWXY1THlsMV8wU1h2U25MY2JBR3BVdjVrdWhmZWs1MnNLMmpxNVltT1RwSEhwWEJ2MkVEdklrVGFJSmRRczduV3dxNUsza1kyaVlMZ2VUci1lSVh5MWhCdE5qYWJoUVJ5OXhBWTM4?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "id": "hl-aae17dcdcf91eb27",
+      "id": "hl-5f282b367e340017",
       "date": "2026-12-01",
-      "title": "関西電力、原発の「安い電気」いつまで コスト増で企業向け料金上げ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CMWpXQ3JnaGxNZ0kxSVZtOXVqMGxiQlZxRWplSkJLYW1CT0xrSUdnNnFESkJSU1RlWkpUS1Rrb2FNalVWdVRNYUdxNWIzMENieHVYeUdfRFdndEF0UTZlX2ZsUzM2MzlaRFhRaA?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-01T15:00:00+00:00"
+      "title": "US senators expect vote soon on bid to block Saudi nuclear pact",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzNyVVVOd2pISlRxR280dTBWdTBNNmppMmRhbnFuOG5URWRjRTlOY2dNcXQ4ZEEzRGtIakxNVnVzOExyS0NYaFJNY1BiaHBYS3pxMGlvYi1KQm5RVnNrNzdoVkJ1RVVHXzlyZnQ3OXBzSXBsZFM4bE1ETUp3cU84dEtwdGdlOEhIcTlQRFZEZTVVZW1DVWtSa2ZCYWE1RmdjeUtPX2dYai1HLUU1RVhMaw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-01T20:48:40+00:00"
     },
     {
       "id": "hl-760a08d3c2f30522",
@@ -172,70 +300,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BRWFqSUNzSzVRYjF2WmdOM0ZXOVN2UGw5YUV6Yk1pOG9lWHRGMVZETVBvQ1hxMXFGa0d4Nmk4eXBNT1g2a1NJNWJXSXNQWHJycHJDbkloRmhiVUdLV3JZYjVrX1FxLTlYOFd6cg?oc=5",
       "source": "日経",
       "published_at": "2026-12-01T05:50:37+00:00"
-    },
-    {
-      "id": "hl-9502bcf06e1df8fc",
-      "date": "2026-11-30",
-      "title": "日本製鋼所･松尾社長「原発部材、他社が経験できないことが参入障壁」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvd29FUHlOOU4yY29vQ2JZLTdIMTl4Z2Z0MUF2RGFHRW91YXlneGlSRHlwbTdtdU56Z0phek9ScDZwMWJsVklhMnFXeW5VSlA1S1FndDd3Y1lvT1UtNUxRM25BekZINm9WcHlJVQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T20:00:00+00:00"
-    },
-    {
-      "id": "hl-92b422f4e5131906",
-      "date": "2026-11-30",
-      "title": "原子力機構の価値 原子力の社会実装に向けて（192）代替肉の「食感」分子機構変化で探る",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTdmcxYXp3RVFqdUhmcmJuMDR1ZnB4aTRfN2hUdzMyVnpwakRVMm9Wdk1RYTJ5d0VTQTRBNnEwcDU4NkJQX0JiRXlONlAtWHVRc0FXM2h5OHM?oc=5",
-      "source": "日刊工業",
-      "published_at": "2026-11-30T20:00:00+00:00"
-    },
-    {
-      "id": "hl-deb66dbc28be804e",
-      "date": "2026-11-30",
-      "title": "関西電力｢美浜原発4号機｣は道遠く 運転50年の3号機、保全の改善急務",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xRnJRNWxFVlJQbU5SQ3dJVWRjWWNyZDk2enQ1VFBVeHZtM2hZbEwzTl9qU2FzUndPblZDNTU3N25qT3R3U2tOV09zX0s0a25sUGV3ZFh0bHllQ3g3MVZSd1RPOUhBNmpwNmZMbg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T15:00:00+00:00"
-    },
-    {
-      "id": "hl-1b3f0aa172c54b1a",
-      "date": "2026-11-30",
-      "title": "北海道電力、泊原発3号機のテロ対策施設費1910億円に増加",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JUGdoTTVKd1dJQ0NneWpZN1hJRzQwdDRuTWhzandNR1c4MmU3dkQ2SEFKWXJPLVVSSmRZdk1ZdVlXeVdlb0FkY092MFE1S2tGRTNTLWpZai1sNnVtaVFxblR6cXdQYmZaazgxNg?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-30T10:14:43+00:00"
-    },
-    {
-      "id": "hl-fb40d0e5e9c50352",
-      "date": "2026-11-29",
-      "title": "「アジア版IEA」は戦略的進化の途上 次の焦点は韓国、その先に原子力協力 - 日経ビジネス電子版",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2S0FRNFlubm1HUGhoTWhkZ0c1UU1PcVdXRF9nV2swdlJyLVd1OHV4dkpiS1FfbWFIc0N3MU1za3hsd0tkOGFZd3F4dVNtREl5SlN5cW5TdVN1eDEwQkszczJZNlg1SG8?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T20:00:00+00:00"
-    },
-    {
-      "id": "hl-b7c6faef0ba64989",
-      "date": "2026-11-29",
-      "title": "原発被災地の地域再生はガクチカか 大学研究補助の要件に「定着」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KSko1UGh6WVRuaDhhSk5SWG5GdF9fVE85SUNmQTMxRGV1RmhpS0NJN25sVTBHNWFNZWs2Um1WekJ3UXV5LUw5T19vcUk0Ykx2QlkxZkVWbXpPaUE1bXpLT3ZraHhvTmFjYXFBQQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-29T20:00:00+00:00"
-    },
-    {
-      "id": "hl-7b0c844bba9fa0eb",
-      "date": "2026-11-28",
-      "title": "ロシア最新鋭原子力潜水艦ペルミ、極東に配備 初の極超音速弾常備",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQk9fS2RqaHZwQW5KZDJNTElHdDE2SzlONk9MaGxFbmdRelk1Q213RGNBc1Y5dmg1QThmdmYyUENLVnd1Zk9KY2VTYzVhb3pJWFA3aG1tdmwxLTQwZ0tlWGZaajl5aXg0MHdFeQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-11-28T22:34:23+00:00"
-    },
-    {
-      "id": "hl-70810ba4a28754d5",
-      "date": "2026-11-28",
-      "title": "Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEZMeG4zeE9HMzJHaG4yNnpQYWlwQTJ6VHRmN2RwcnVmRnJkNDczZ0RiZXIyM2tjbTdRakR2aS1MX1ZfLS1PcmJ2UmNDMVFtSDNyNG5ZTFYyXzNtZUdPUHNXWmVybzhyOTJWd1hhTnBNYUlPbll1UnBlQXBQZ0t5NzlWS0pvOEExelRDLVgycHBtNFd3RUhNdktxaTRMUExYSmtSN3JBV0dhc201UjAxejg3OExZUQ?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-11-28T14:13:23+00:00"
     }
   ]
 }
