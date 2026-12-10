@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-08T21:48:54.963287+00:00",
+  "fetched_at": "2026-12-10T00:36:29.153291+00:00",
   "theme": "nuclear",
   "sources": [
     "日経",
@@ -12,19 +12,67 @@
     "東洋経済"
   ],
   "fetch_notes": [
-    "日経: 13件",
-    "Bloomberg: 9件",
-    "Reuters: 9件",
+    "日経: 14件",
+    "Bloomberg: 7件",
+    "Reuters: 11件",
     "CNBC: 0件",
-    "WSJ: 2件",
+    "WSJ: 1件",
     "日刊工業: 3件",
-    "東洋経済: 9件"
+    "東洋経済: 7件"
   ],
   "items": [
     {
-      "id": "hl-a5318aeee6c59590",
+      "id": "hl-31fc2ec7329ad5ac",
+      "date": "2026-12-09",
+      "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-09T17:46:01+00:00"
+    },
+    {
+      "id": "hl-de151c740a798e7e",
+      "date": "2026-12-09",
+      "title": "フランス、原子炉8基の増設計画を発表 欧州最大規模の原発回帰へ",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wX2lFSGFId2NJc3NIbE9kZVBUaWM0UlF4STR2bWcxaHVQZHFiOUxGRHZMUWJPV2s5Sl9fY2JscUgweFhpazZaaVQtY045cUZabUJ5VzNVb1lLLWMwRVRfdkhzc3VnN2dkZS1nX29Fam0yYkZhclk4?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-09T15:00:00+00:00"
+    },
+    {
+      "id": "hl-8dbb325d6bf84566",
+      "date": "2026-12-09",
+      "title": "Trump Media’s Nuclear Fusion Tie-Up Probed by Top House Democrat",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmF1cHdnLUVTUUJUWHZjSVdWRTJrbnJ2RVJhUWtxVllwZm5tMGRBdlpfSDd2NlowMWZrbDcweU9uYkJ5dV9mUGp2ZTg4aUp0VzNoLXFMcE5CeGNvaWRhd0szVl80cklZeUpyRl9KNVptckJxZWhYWk41ckxoaG5UU29PY1llOVY3Y0dsbngzRk5XbGM2WGNscF9xeVlxQjV3aVNhV1BDSnloMnFWUV95QTgyb29wZw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-09T11:00:00+00:00"
+    },
+    {
+      "id": "hl-6e9736ba2f59b329",
+      "date": "2026-12-09",
+      "title": "女川原発の核燃料貯蔵施設、4回目の延期 着工は27年2月 東北電力",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzV0x2SGRPbEIyRzZwZ1E5cElpTjEtLW1rUTQ2cjdpTEV3UWtYeWg3aUtxbWt1U21kVU1qblhMUUx3YUhRbkNJU3B3Q3VORWZndm1YZWZNUXotcDNDUmdxNWFMNmFKOHJUWXNZdQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-09T08:00:00+00:00"
+    },
+    {
+      "id": "hl-2c0b50525cc4e1c5",
+      "date": "2026-12-09",
+      "title": "Japan protests US demands to fund nuclear reactors, mineral projects, FT reports",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZUplUHlvakFqTjBKZkpWTk1yVUxYV09sWUUyc2Myb2I4SkpjQjhlTlpUeWFteXBnbEl2bld6TjlZZTlmMDJwb21fVkF4VUgtUi1oWkJJY3hMaXY3akZMc3d2TThzdXRaRmpPdnJkbDFwdEdoUFVVSll1N3hBSDZ5SDNvZ2tEWUZOWXdnQTc0Z3QxSUFwSlVLaFhTUzExQVpZR3lDZFJwQkw0U05ZYnVkUy1nVlJxVmVjYUFFdA?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-09T06:14:29+00:00"
+    },
+    {
+      "id": "hl-c1d8986156261c1a",
+      "date": "2026-12-09",
+      "title": "原子力規制委、浜岡原発不正で中部電に追加検査へ 再稼働審査を凍結",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DLWVNaUNxNVY4TVRRVTJNOFZtWFBKa2N4QUJWSEFqdTNuT2lVZS04ekE5RzRFTXZQNEdKNEJFdU9EMkFFNFU2U2VvUm5NZGh6OUxFRmZrYXRPZHI4R0dkbXZRNlhTbnp2VHJ5MA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-09T01:52:44+00:00"
+    },
+    {
+      "id": "hl-3c40f5da62477c68",
       "date": "2026-12-08",
-      "title": "小型原子炉「SMR」がAI需要で脚光、核拡散リスクへの対策に課題",
+      "title": "小型原子炉「SMR」、AI向け電力需要で脚光 核拡散リスク課題",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53UjI5WFJlWldIWVRjdnU0QnBVTlBfS3lCZUdTYURjUVFTbUVoVUl6MF9GWm5DNjQ1Q1ZrRXI2MXJKY09vSWJOVkRQS1lrVVZLX1ZxU0ZjZm5UNEpKN1RXUlNyd2pWNWV3RkptZw?oc=5",
       "source": "日経",
       "published_at": "2026-12-08T20:00:00+00:00"
@@ -36,6 +84,14 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVaaTU2QmJWR2xnYm1BNzNtc0xTWGladWhuRzZJV3ZEV0JyZ1FManFabzg0N1oxUzJzZEQzUUJkSHJOTU1zUlM1enh5WDVfWXJLZ2kzVTdxM2V3VWNCVEExeDJJNjFPeFpxblVBVlBRQU1KSnJqY3d1VWh0Z3JJckpEenJKSWtBOEFKUmRHTzJ0dWNZbFZFSVhMVVlRM0t5QmFQV196dDdhakVNbDRGNE9IaWxSdw?oc=5",
       "source": "Reuters",
       "published_at": "2026-12-08T17:57:26+00:00"
+    },
+    {
+      "id": "hl-8eb1e836df915511",
+      "date": "2026-12-08",
+      "title": "Dow to begin evaluating investment decision for Texas nuclear project next year, X-Energy says",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3NuQVVnRHBXSTZNaW95VEozYWdyRzBrT2NHa2xkS2FvTmJuanhSSjRFVVd4R3kwVFRvV3hUVnVFUkw1ekl3eDRsT3lZdkdDOFhUTmJLY1lxb1ZINVhDSEQwREpOMjBIU0VJdExQNnVkeGpuN2RqcGVGMExyUElnNUFzWm9xUXprSk42VFVnbmR0SVM0S0FFSW5xT19VcmpHTU5OWTd1MDN3amhhRk9OdVlFMFRIVUZmb1plM21jSWM2ZE82?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-08T17:28:56+00:00"
     },
     {
       "id": "hl-efcf183eba6aa42a",
@@ -52,14 +108,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcG1pWk5kX3AtOTlPZlYwSVpUdWI0bk1jbm5uRkdmbWJSR2s0ZE4tNjBHRDQzTENwcmpBWVFyaHNkTVQ0TGFVeDV0bzBGZHpuVWtHR2pxel9GaFlHMUk5cVAtN28yWVBJSmlLWFR6VkxoQUZ4M09PY3FJNDNJUlNMRXduX2s2M052XzBLMWZabEhyNkZxeEhBQzZqallUb0ZyT01kbHA5eE9RMHZHeXQ1NExXdmJzNklnX1hBSzZDR1lGWWFLaHlqSjVMaWo0WDA2S1BRUTh1Zw?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-12-08T15:52:54+00:00"
-    },
-    {
-      "id": "hl-7b73ab640444faa8",
-      "date": "2026-12-08",
-      "title": "France to Build Six Large Nuclear Reactors Thanks to EU State-Aid Nod, Plans More",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLVlDRmJNazlzanludkZRN2ctQU1SRDA5X1pwOXdVUFNiTDhVTXVUX1ZmZUp2dHVwUEcxT3VNOXV2NlNWSDlKN09hZlNGRmxkN3BzVG1UTkZzX3dEZUs0elV4SFcyd05XSzE4ak1DYUQxWTZDaEEzSzE3ckVLSGIxS0cxNjlpUXJyT3ZDODBidjVrRHUydW1BT1FjME5UdHhhdTdIQ2Y3VEZ4VmEwS2pQazFacERLeGpKZUJGVWxYLXMzUGVtOFhsd2xDNA?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-08T13:11:37+00:00"
     },
     {
       "id": "hl-fa151338e6fe600d",
@@ -198,6 +246,14 @@
       "published_at": "2026-12-03T21:16:00+00:00"
     },
     {
+      "id": "hl-bbd628eedb9f3909",
+      "date": "2026-12-03",
+      "title": "日本が原子力潜水艦の導入以前に問うべき根源的な問題､｢隠蔽体質｣色濃い防衛省･自衛隊に原潜を任せていいのか",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NYzZPRFUycEctTWxJM3BvU2tfUDNvMFdfOF82SDF1SThZTEd0NnVXWTNPQlI1b2JrejNDUWhXQmtaRkFTWWE4M1hjNjJ3RWJWUzV4SWl0WWhNM1lhbzE4?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-03T21:00:00+00:00"
+    },
+    {
       "id": "hl-a67f15d7e0b680b6",
       "date": "2026-12-03",
       "title": "日本が原子力潜水艦の導入以前に問うべき根源的な問題､｢隠蔽体質｣色濃い防衛省･自衛隊に原潜を任せていいのか",
@@ -206,10 +262,18 @@
       "published_at": "2026-12-03T21:00:00+00:00"
     },
     {
-      "id": "hl-24fd4fd03401676d",
+      "id": "hl-884d90cb14e16181",
       "date": "2026-12-03",
       "title": "日本が原子力潜水艦の導入以前に問うべき根源的な問題､｢隠蔽体質｣色濃い防衛省･自衛隊に原潜を任せていいのか",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWbkh2bG5nYmg2R08zNHF1WlYwbER6U3RlSTRnVXJ2SExhZWgtR1RReVJnVy1jR2xHUVBVQWtMUG1KSndnMG9idXg2YmZTSTFJNmFuaXN0YmZFVVk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoSDdmUVV1TjRMMWo0eWFQbUN0Mk9RSGc5Y09Qc2FKcG5XYnItQmFqVGI2SzNqbHAydnRZWDJDaFp6dVY2aUxIRENoaU9rZDE1ZlV3UlZ4OUVlRTg?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-03T21:00:00+00:00"
+    },
+    {
+      "id": "hl-302c28c5d2d827cb",
+      "date": "2026-12-03",
+      "title": "日本が原子力潜水艦の導入以前に問うべき根源的な問題､｢隠蔽体質｣色濃い防衛省･自衛隊に原潜を任せていいのか",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uZERtMDFJTzNxSUV0NXZ4R1QwT3JOTnZKODFJY3JhRzl6UzZ3STVPaklqcTVxbS0zLUNiaUMxM2JEeUJSd0lBQV9kZ3dYRzNPMGd5UVNPZXc5VjQ?oc=5",
       "source": "東洋経済",
       "published_at": "2026-12-03T21:00:00+00:00"
     },
@@ -276,46 +340,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByYlFtY3BNTDQyWUc1Y254allWQVV2dEg0WVN0SHp1ZEdDSENrNldtaXdtN29oWWhtMFc5cU1EN3VGWmFQVnpPMmRWS3E5ZXBOdFBLM2pJUlUzNmpIVW1RWFpHMDRhU18wREhMUQ?oc=5",
       "source": "日経",
       "published_at": "2026-12-03T02:00:00+00:00"
-    },
-    {
-      "id": "hl-d28044545a42a89f",
-      "date": "2026-12-03",
-      "title": "UK Backs Centrica, X-Energy Advanced Nuclear Reactors",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWC01VGQxcUlCTGc0cTRRSTlPbGNMNWpoYWRPSDRrbUZWMHhCbTk2X3hQdTB4R3RrS3diYUdZNnRicTlhTC1uRHYtN2QzMXUzTU1QTEpfUXhSWmZwVnRCakZFRHRJWDNFbExGWXdjVDlXOTJaNFpFZllWNF9aR2syWFNadUFZRm1BZ202RWdwTV82U3JEYzlDSXpIVmlEaWFUbXctTUZB?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-03T00:01:00+00:00"
-    },
-    {
-      "id": "hl-59ce9d2253828b59",
-      "date": "2026-12-02",
-      "title": "EXCLUSIVE: Duke moves to extend life of North Carolina nuclear power plant by 20 years",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYldOSmJKelVwWmo3aC13VE9nQjVqbHh0bk9vWEdRaHRDWFZSV04ybldEaG50bDlpSklva1I5MXVkNldweFM1UVViYzRrTEZVSzZPTDZ2dDktTW9HYUVEMUJjSlMyaUMyR3VNbE5yQ01fdjFxcHFrRkxkb1N0VTIwTGJHWl9abE1TVFlHbFlRR004bnBGLWd5cTJ3NjRURURFVmxfdTNzU1Y0MnNTalpfSUZBN1RHRUd0ZmlfSEJn?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-02T21:48:00+00:00"
-    },
-    {
-      "id": "hl-e829a7a9939ffd30",
-      "date": "2026-12-02",
-      "title": "EDF Sees Annual Investment Rising to €30 Billion Amid New French Nuclear Projects",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcW1ubFZhejFaVWQzMkxSbWhER1dVRWl0aVFuM3hGcW1naHhlVjA0UFdxbkNfMmdKM3M2NFhyUjJ1R3lzbmZkMEF3RzhOamZRMDNGNENDSUxTVjlpb25pVjdvTW9abTg4VTlsQWZjTEVZTDZHczdMWlI4TUVpOGhmemRuSnZycDAtSkxvc0dMUGJxSE02MTFKRERoS2tBMDlBbGE3SUVHb2x2MXdWX01qR0x2aTdBTDJFY191ZzR2TTgyZjRZdldaVA?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-02T17:00:03+00:00"
-    },
-    {
-      "id": "hl-c2ae5cbd32a9f5de",
-      "date": "2026-12-02",
-      "title": "新潟・柏崎市長、柏崎刈羽原発のテロ対策施設の期限延長を国に要望へ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1MTBSamg2c1pFYkNpYUYtbWJOeXhvV0U5dlFRUHgyeU5TR3VaQ1gtcmZBU2xNRGFsb1Ayam1DSENfQ0ptdjZyc0lUR3ZrdTlIQ1FmTUZodzFodkV0NnliYjZ0ZmQzWWJja3F5Ug?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-02T10:07:01+00:00"
-    },
-    {
-      "id": "hl-4ec4415566bc6bd3",
-      "date": "2026-12-02",
-      "title": "東京電力、柏崎刈羽原発の工事を再開 死亡事故で中断",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZWI5LTFFalNiaDIxUnlDRVhpNzdVbElVWC1GX1Y4TG5iSHBtdTgwb09najZrVkFyeUxsa1NkRVE1Z2ZNanpZTjh4THZxTWRYV21ocVZSUERCN2xwUnAybTMtcjllMk5GMVlRTg?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-02T09:29:33+00:00"
     }
   ]
 }
