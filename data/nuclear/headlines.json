@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-16T19:54:25.287676+00:00",
+  "fetched_at": "2026-12-17T16:39:36.970200+00:00",
   "theme": "nuclear",
   "sources": [
     "日経",
@@ -13,14 +13,62 @@
   ],
   "fetch_notes": [
     "日経: 10件",
-    "Bloomberg: 5件",
-    "Reuters: 16件",
-    "CNBC: 4件",
-    "WSJ: 6件",
+    "Bloomberg: 6件",
+    "Reuters: 9件",
+    "CNBC: 3件",
+    "WSJ: 4件",
     "日刊工業: 1件",
     "東洋経済: 7件"
   ],
   "items": [
+    {
+      "id": "hl-61e9ec12d2ae6e23",
+      "date": "2026-12-17",
+      "title": "Kremlin Polls Russians on Attitude to Nuclear Weapons Use",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1NCbGVZd0hValhBeFQwVXVjemU0WW1BRXplVEljODRxOVRVeTkwZUFmOGVkQzltS2Y3WklTSDV3SUY0YU1oUDI1U3FyQmlwMkJwaVFGR3E1bEMzTnpkUWduSVZKMk1qbDFDcmlrT3VCaFFQelFabWJZWTJBck51ZVFTbUxRaXJ0QXdJWGFKM1FMTlhKNWhIQmZTUlBkQ21ORDlJYXVldzhzLVE?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-17T15:13:33+00:00"
+    },
+    {
+      "id": "hl-3c9ede0cc0852ffe",
+      "date": "2026-12-17",
+      "title": "北海道電力の泊原発、審査会合終了へ 再稼働時期が焦点",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10MGxtQ1NGanc2UWZpdkktLTJ2c3lvQTZIVzc5eHpad0I3WV9rbDNJX0tnVDc3amN4Q2V6R1picmVYeU5URkJ3WTdDdTJfUWRTMWRtdDF5MXc3ekRGNHZrYk96V0hCVkoxZG9heQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-17T07:55:21+00:00"
+    },
+    {
+      "id": "hl-bfae8b0e5c5767ce",
+      "date": "2026-12-16",
+      "title": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2pyaDZqbWQ4OGpobUs0UlhVX1ZmZmtmM0FBQWZmZGpJQTM3d1dRSW5MMkxiaFBLS2tQX01lVnRhSVY2anN2Vi1NNlNKU1pEYi14ZXpxU1Babk9DdHFOMWZLMjIxeGRLci03aWlrTjhnckxYb1hKRnBmU2xxdFpLaUtaa3l4eThLTmU1LTFhTFdqYmpzbHBwdjBoV2tKbEp2OFVEcThhemNVSGRxRV9OMGhfczZBcjlVMEpxcDJHbkZWVTQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-16T22:44:15+00:00"
+    },
+    {
+      "id": "hl-8bd7a52289deaae5",
+      "date": "2026-12-16",
+      "title": "米地熱ファーボ、7000億円の政府融資獲得 原発1基分の大型拡張",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PbXllckZIWEdocHRreHh3WWZrbURyOTZBcnkyalJ6Q2xRSHB4eUxta056ZUZfcjAyMjVrUDJsTVAySDdKQ3JWdHJnQUgyTkU4TE55WDJxYlY0TlV0dHJKTlktWUREVEpKUGctRw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-16T21:24:17+00:00"
+    },
+    {
+      "id": "hl-874c926d97427d07",
+      "date": "2026-12-16",
+      "title": "ONE Nuclear Energy Inc. (ONEN) Stock Price Today - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wTGRiSmZ1dnV5R3NsRlVsQWg2NnBoLXFLZi1rRTBNYWF5LWhRNERtc2w4cEhNYm5KTm5VSF90b2prcnNnZTBkY0xKLUtwcjdoSjR5Wg?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-16T21:17:46+00:00"
+    },
+    {
+      "id": "hl-a4107044ef684e71",
+      "date": "2026-12-16",
+      "title": "Cost of Sentinel Nuclear-Armed Missile Has More Than Doubled, Air Force Says",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHI3MDE0RHgxVlpyUXh1Wld0TmZkSklCZkF5eHFqdFg4TWRlSnVOYUNWV1d5MXh2R1duaGNmcTh3ZWZTZEw3UmxndEhGd19qSm5GQzh4UGdBeDdmTXFPWUppbWZrVGc0VlhoQXhlVVRoMzJ3VUVhSHVabk51M2hqeFZ5VE5xMjFmdGViTEM3cFVvSzZKdk10eEQzZ2IzNVRTeWd6eHltZVB1bEJ2NWZyNjVGYmZzRXE3WXdLamw3ZEV2dXZrRzR2aURXaw?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-16T20:54:00+00:00"
+    },
     {
       "id": "hl-3e93ad6cc819dd74",
       "date": "2026-12-16",
@@ -28,22 +76,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN1RoYkZoMGRCbXJjWHBTaHdLN24xNzQ5NE5tNHNVdEFJYnpFOFY2dXNQY21GWmRJSDA0R2VWY0E3Z0NqbEpjWG04d2tSaDRtdjIwS0dfZkg5bzRpYVVEZkk1T2FhNXd6MXB6RFh3NXNjcnlreXktUk5xbHBiWWg3eXh0MmwzTFBrNjdWOVpxNVRrV05OVUtZVUVydlBJYm9GOW5xcjVKMzg0bWhlU2ZnZXl0cWRtMXlrSVJodk9SWlU?oc=5",
       "source": "Reuters",
       "published_at": "2026-12-16T14:57:59+00:00"
-    },
-    {
-      "id": "hl-2ee8588749f24e5c",
-      "date": "2026-12-16",
-      "title": "Energy, Oil, Gas, Nuclear & Renewables - Latest News and Analysis",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FdWRuN1NtU2djWl91NmdEeExzNUs3Sk1GREZ2eVEtTnM3UW0xQVV0UVlNT0lqVW1ybGlwclRZQmpqamlRdFpJRzc0LXVIY0Zt?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-16T14:38:21+00:00"
-    },
-    {
-      "id": "hl-874c926d97427d07",
-      "date": "2026-12-15",
-      "title": "ONE Nuclear Energy Inc. (ONEN) Stock Price Today - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wTGRiSmZ1dnV5R3NsRlVsQWg2NnBoLXFLZi1rRTBNYWF5LWhRNERtc2w4cEhNYm5KTm5VSF90b2prcnNnZTBkY0xKLUtwcjdoSjR5Wg?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-15T20:31:00+00:00"
     },
     {
       "id": "hl-09ba87f0e4258568",
@@ -76,14 +108,6 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRFZ0OFQwNTZlRGNjODE3TTYyYkxrSkRFSF84cTBTaW14dkZjVWczdkxQSXpsQzRiR1hfY01jSUU0LWNmX0p4V1VJS2padlFwMGtxcGZhZC1PeUhOZVpyV3hGNmJnQ1NpVjNhVkY2OWN3YzhDZXlrNUVob05JNlRSVGI5TG9obXdPZlVfNEFvcVNKd2xfckVqNk5neWZlNnFmcDBRZXBTU0VUNkkyTlVuWTJEcEFCcmpqeHprcEdwXzR1WFZ6emc?oc=5",
       "source": "Reuters",
       "published_at": "2026-12-15T15:39:03+00:00"
-    },
-    {
-      "id": "hl-04da8600738ae229",
-      "date": "2026-12-15",
-      "title": "French broker launches insurance to help nuclear suppliers fix faulty parts",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0VmWEI5WUJEbXFkT0VwZF9mWnZTX3Bib3NZRElDQnNpV050OGpVOVJIbThidDBsWExKeDNaTnRYTGRKZWRwaWpmQlg3WUs5SkZqZWo0SVBVT1kwZ2htNFRYT0ZPQzRMRm0weFhmbU9JZWFOVVAtNF83MkE4U3B5VW80QzZkSkxIeC1oT0lFYkRTd0g3VFlaUWZqYkhZSVZDelpUWlpjNGk5ZWxYWjNnTWluSTI5dENhWHZpMlRhRDJ0cFk?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-15T11:23:20+00:00"
     },
     {
       "id": "hl-fe1197b621c4b46b",
@@ -166,28 +190,12 @@
       "published_at": "2026-12-14T15:18:58+00:00"
     },
     {
-      "id": "hl-663f8d8ff8ba37d8",
+      "id": "hl-3f7d10d3423c0f28",
       "date": "2026-12-14",
       "title": "Exclusive | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGFfTVNIcXotYzQwVmJzRjR6eHdTYWJLTFhxN2ZkQjVIUWNibnZIRDFsTFJZNkJUWHBLV0k1cWtFWXpVZ3cwQ3pKRTU4akNQdzNtTVdDTHNFU2pkelpqTHp4XzJOWHZlcjctRlZQaVU2cnNMdkd0MUNDRHV4WWRLbndVeVN5T3E3R3dYWjhmZlRSbG5ZUE9Jb3ppMWNGUzBLbG9Ycm1nRGJ6SDI2WkVsTUhvYklGSEthdTc3MmY4Z0xvME9C?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41cFBVeHB4cWZ0UXQ2Yk9hZE41YXFjdm1sZmJnZGJwQVFLd25FOENCS0Z5UVBnV3U2X2FodElwb2V2UjRBWUstZXBvTDZ6dy1zcUF2LTJUSWJOcjNSX25vZWRrNlhsUTV2bFp0dFZMTlp4WVZfNkJOY1ZiV1UxUQ?oc=5",
       "source": "WSJ",
       "published_at": "2026-12-14T12:00:00+00:00"
-    },
-    {
-      "id": "hl-c39a921d3d50aa52",
-      "date": "2026-12-14",
-      "title": "Romania's Nuclearelectrica drops US NuScale from SMR nuclear power plant project",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeFl3WHliVlh0VTdSSmFhQmdRMHlFWEVtR2Z0OVJoZ2xiOGhMY2hlVWN4M0xBNXMySnNiME5DUWJKWFNGX2R6SUZwN2FmWTh2Rnpid3NXV2x6emVOSzBESXdQZVBFLU5TMl9LR0t3VHAtbVR4Yk1BMnBiVXpkMnlEaXQ2WGR3UzQ2MGZmdTk0blhJNWtvb1d2MUIwZU9ENXp6OFJUVmpZRi02dktxSF9xa2dMcVM0UUoxeWVnQ2NtVTV4ODdf?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-14T08:00:00+00:00"
-    },
-    {
-      "id": "hl-7a53208ea22e4456",
-      "date": "2026-12-14",
-      "title": "Macron announces eight more French nuclear reactors despite cost, climate concerns",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVaaTU2QmJWR2xnYm1BNzNtc0xTWGladWhuRzZJV3ZEV0JyZ1FManFabzg0N1oxUzJzZEQzUUJkSHJOTU1zUlM1enh5WDVfWXJLZ2kzVTdxM2V3VWNCVEExeDJJNjFPeFpxblVBVlBRQU1KSnJqY3d1VWh0Z3JJckpEenJKSWtBOEFKUmRHTzJ0dWNZbFZFSVhMVVlRM0t5QmFQV196dDdhakVNbDRGNE9IaWxSdw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-14T08:00:00+00:00"
     },
     {
       "id": "hl-7540b32c05fb72ef",
@@ -222,14 +230,6 @@
       "published_at": "2026-12-13T20:00:01+00:00"
     },
     {
-      "id": "hl-769265c15b556751",
-      "date": "2026-12-12",
-      "title": "Engie fails to clinch deal with Belgium over nuclear assets, talks to continue",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkRMRFVoTlZwMkdlS3E5VkNJeWtTZ0NUMklVZVQwY1YzaHM1c3pXYS11SUJ6WmQ1aC1QenJCY1RKN3VGdllua19BcDdlYkNCRmhYWXRjMjkteC1XVHRENjltSkZqeXIydDhWS0QteEZtYjl0amMxV3I0ZENYY2Y4ekg5R2lCN1ljLXlaTXNRcUM5OWtrQTVUSlJ0VEt2NFJwYkJ6c2d0NXNLTk9BQTlDYXFPWC1KXzN3U0NEOFU2SlM?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-12T19:10:51+00:00"
-    },
-    {
       "id": "hl-9ebe62edf0fec7a0",
       "date": "2026-12-12",
       "title": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says",
@@ -259,7 +259,7 @@
       "title": "Exclusive | Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3BVVVBHWjhUTVB6aFg4aVZaZ05wOHNsQ29DQWJKTUEyTVpmczVMdEpqSll0T2VObUNuZ0pvMjZPMVlTTktyWklHV0w2Sl9TNVFJRVRGWEo0emFfZkR5Sy01VmlGNXk3UG9WQ25RbWtJZVZvT3NqN2s5Qk02XzBhYlI1UXRwTjF2LWNxX0MzU0RGc0V1REVXNTVEeXZzRW9XTUhPdy1sVDZhdw?oc=5",
       "source": "WSJ",
-      "published_at": "2026-12-11T20:49:00+00:00"
+      "published_at": "2026-12-11T20:50:41+00:00"
     },
     {
       "id": "hl-be0440560505ddee",
@@ -286,76 +286,12 @@
       "published_at": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "hl-3889bb627892396d",
-      "date": "2026-12-10",
-      "title": "US, South Korea agree to restart nuclear fuel, submarine talks, Yonhap reports",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeVRoUkl3Vm1ZaTlnYWlDNEZNWnp6S0FINWJKSERZRVU1SksxZEtNdWdOcThGWEhHMzIzeWE0SXdoQzFPUnFTOVB1SFlPQzdWUWxEVnc3dENmN09ERllJTll4R0kzMnFNZ0pLMnVQYmJ4cnozTFlGZnA3M1NabnFuNVNVM1FkNVN0NnZVQ2NTOFZLckpiODV4ajNxOGFvTjJKNHAxbThMb0RpSVFUc0hlcTM3NFJwMWFHSWZEcVJjeFhzaU91bFphTXgyaVhZV2xLcXc?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-10T20:42:43+00:00"
-    },
-    {
-      "id": "hl-9c8705ab14f7f182",
-      "date": "2026-12-10",
-      "title": "NATO's Rutte and senior diplomats visit French nuclear base",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmdwYkFod09aLUVMV2VFRkNmQWQtSWZMbFdELXU3UEc0SjdQdVY2VVFZVHMtdjkxcDI5WTgzaEtoZkp4VWhNTE9TdnlaeDB4UFJ0OFU5d1Z5VVBfSU1iZC1SVzhWWnJhdEkxVlFJYVVxZGxydGdSR1B2LVdqbGxuLS1YcktuM2lzSG91a194dndibGlBTXJraFFIZ3lVUWdGV3dTY2FDaFpOVEUydExtc24yT3pCY2st?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-10T20:39:21+00:00"
-    },
-    {
       "id": "hl-9c54f107d5c421a0",
       "date": "2026-12-10",
       "title": "【ベースロード市場】原子力･地熱 固定価格で1年分取引",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uVk9OanduTF8xWl9MVjBDcFM1OGFhUjQ0MElwaU0wZHE4YWNFWnE2TnQ1X0VocldPUkZDRXFHVGFZZm54RE83SzZGNk12Q0V6Q0hGV1BqY1JpSV9SeElHczJUaG5RR21TSm9mZFRGb1h2ZjQwVkI4?oc=5",
       "source": "日経",
       "published_at": "2026-12-10T20:00:00+00:00"
-    },
-    {
-      "id": "hl-41bfa27ced590add",
-      "date": "2026-12-10",
-      "title": "Putin Says Russia Is Adding Weapons to NATO’s Border as He Rattles Nuclear Saber",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT0E3NGdLN3c2S00wU2FpdUwwdHR5bTRfdmwzM2VOX0Z3ZTZzMlViSTRGeXBSandIOVh6RER6ak1JX0Y1cS1ENk5nb1Fzc0RFM29jNXpuUXhzeHcwN2MyNUJPVnE3M0w1dzAwYXllaEQ2cGthX0d3QlQteUlSTjVibzc2NHQtUWM3OXRsdGNsSVBmeHAxdVdJWTJFTkIzdU5WT2JaeGtpVQ?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-10T16:38:00+00:00"
-    },
-    {
-      "id": "hl-d6bc5b83d0a2c60c",
-      "date": "2026-12-10",
-      "title": "AI Selloff Creates Opportunity in Uranium Stocks",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMUVFZHdEanpidWdoT1BCSTVqQW8xa2F1bTVaaTQ1WjY2YWJ4SlFhMUZMcDlKNGZwaEhMOWNWdjZVWG9rNXZWUmlxWHBSZzd6NlcweGdPYWlNSnNpQUwzM3BLVHZBaUFrMGU4WmZfT3NrSDdXdjRFS2FsSXFYcGl1WXJ1SWxLbW9CamYzaGNoOE13WldHMzhLMXpBUQ?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-10T10:30:00+00:00"
-    },
-    {
-      "id": "hl-8dd888c3b6c0d548",
-      "date": "2026-12-10",
-      "title": "浜岡原発、長期停止の公算 「背信」が招いた審査凍結で原子力政策に影",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBdUZBVDdiaG1PYUFkX1ZFdzF3U3hnbWlsRjkxR25yWHNWR2hVQWlJTU9SQ1Y3TGViMVRRUHFJbGVyU0pNV0J6MV8ycWJENDNTUXlPU3R0ZUNUVm0tOXRYb0IwM002QVl6SWlJaA?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-10T10:01:36+00:00"
-    },
-    {
-      "id": "hl-e69ef8b4d7339278",
-      "date": "2026-12-10",
-      "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-10T09:43:00+00:00"
-    },
-    {
-      "id": "hl-183f8290adc453a2",
-      "date": "2026-12-10",
-      "title": "South Korea, US reaffirm North Korea denuclearisation goal at talks",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGZqZGxHNkNxUkZ2S3dBbUFLTkswblRKa00wdHdKLVAwLW0xdlFvUnpCSGJfU3E4TVE0clQ2djUxTlFQbTlIYW16WTNCUHp2WllEeEsxcGRxa3RaZHotX3AyeEpzcGtkSXhIbjVqcTBlTjBVYWIzMl9EZjQxV2dfeGdOY0tZSkdfUnJFN2VGUjF1eW9qc2I1SUV1TW1SVVB0dHNZdURkR3hWRk9YaW8tVlA3ZURSeUFCSHc?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-10T05:10:45+00:00"
-    },
-    {
-      "id": "hl-3b209c98872311e9",
-      "date": "2026-12-10",
-      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zYnM3WDBNei1QcUVhc3g1QUlPOVFZcmc1UGxEN0hadFVTQlFBbWUzSkdNanpHVHpkSWczZG95T1YtS1gwX3hmZTRHZlc4VFZfaHpxUU5Yc3d3SGxraFkzYU5fbU9IQ3BqMUtpV21n0gFzQVVfeXFMT05jTE9TT1JmcTc0SWxOWEI5X05EajNVRXNDTUlTWEM1cGRteGQ0VU5xRWZSSWdqOEc1YUVmMW1DQ2FDbU41S2tCTC1hU0x5REJweVVRS09HbGFFZHJpMmEwUE5UaTB5Yk1OWTdTU05ZMGtWMA?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-10T03:21:00+00:00"
     }
   ]
 }
