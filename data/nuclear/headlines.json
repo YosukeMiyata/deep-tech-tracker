@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-17T16:39:36.970200+00:00",
+  "fetched_at": "2026-12-18T16:10:07.707992+00:00",
   "theme": "nuclear",
   "sources": [
     "日経",
@@ -13,14 +13,118 @@
   ],
   "fetch_notes": [
     "日経: 10件",
-    "Bloomberg: 6件",
-    "Reuters: 9件",
+    "Bloomberg: 7件",
+    "Reuters: 12件",
     "CNBC: 3件",
-    "WSJ: 4件",
-    "日刊工業: 1件",
-    "東洋経済: 7件"
+    "WSJ: 8件",
+    "日刊工業: 2件",
+    "東洋経済: 6件"
   ],
   "items": [
+    {
+      "id": "hl-2ee8588749f24e5c",
+      "date": "2026-12-18",
+      "title": "Energy, Oil, Gas, Nuclear & Renewables - Latest News and Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FdWRuN1NtU2djWl91NmdEeExzNUs3Sk1GREZ2eVEtTnM3UW0xQVV0UVlNT0lqVW1ybGlwclRZQmpqamlRdFpJRzc0LXVIY0Zt?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-18T14:46:02+00:00"
+    },
+    {
+      "id": "hl-e7476d6fc7ee3f88",
+      "date": "2026-12-18",
+      "title": "原子力年鑑2027",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSjFKZHBOZU5razIxT2xTbWo0UFhEZmF0M2lfTnlUaXc3UDhQS00yaWVGNHN3TVJHMTdnUnROWTRyd3RPRW5lUHZKdXZmTTgwb2xTZGFSMA?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-18T14:02:08+00:00"
+    },
+    {
+      "id": "hl-0ca7726a226d9d4c",
+      "date": "2026-12-18",
+      "title": "Nuclear Buildout to Slow as Projects Face Delays, BNEF Says",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZzdOUlVYMV9oRkZ0S3FJLXdXVGhGU1ladzQtNFVjSTRNMEZKdXZ4STNKcjM5NXpFOEV1azgzbGNPUm5VRlhoMGc2dUt4b1ZKb2pVQnFxaXplYjRtaUZkVzFHV29XSmZaS2s5dTF3aWo5V1FIS29Xem5NNWhDRzd4YjVVc2hnQzIxSVNIWUJNUld2MHE1ZkxJaE9ZMngzb2dWczFTVlI3OHA2WGVHclE?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "id": "hl-44cbbe7a1a184ea1",
+      "date": "2026-12-18",
+      "title": "Yellow Cake and SPUT in talks to create $10 billion uranium fund",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkwzRUF5SDEtN0Rrbnlselc2UVpqQWVlY042MUxLRDBfQkVqOGdmV040YkVpVXhXeTFZbjU4b3drc3VXLUwtb19WTlFmQnhIUk9WZVFSallRSVpxMGJMWkxFQnplTmJnQ2NnMFlHSFFKZjJacnRiWGpkeVdWdnhHVGdLN3VWOEllZVpYOUUxdGVTbXhidnk4LTZ1LUZKWHFTalRUdTdEZmdVeXYxbElfbFFYLTVPTVU?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-18T12:34:12+00:00"
+    },
+    {
+      "id": "hl-13f09757f1c8c32e",
+      "date": "2026-12-18",
+      "title": "Why U.S. Allies Want Nuclear-Powered Subs",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUHktbzdieURoOEVLZm9ldUVpcGkwQ0FNeWF1SUtWN3U3bFg4LUVGbExJYTBpX2I0czBVR3pHcFV6Vnc1bTNOWFFLMFBWSkZrcWpONUJtWGl3ZGNwa2EtTVdTaDNTUEptS3ZLMWlOem9Na3hkaWd6eXZxWkxuZzBJSUg2XzlULWM?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-18T12:28:43+00:00"
+    },
+    {
+      "id": "hl-f6e33523a84846d1",
+      "date": "2026-12-18",
+      "title": "Nuclear Stocks Go From AI Winner to Casualty After 90% Plunge",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFI5YzF3ZV9talRrZ1JodzFCd0didFhrbzRQX0lINEpOdlctdE1UdEJreDJiOFN2Q0VaUGdFeG5kMWZZZUI3bEdmWGhkMWJDZFR3OVVnSUVkUmljOFdRV1FYQjFSSDQ4dnVBUGZ1eE5EN3dHRWFzOENFSFdyUldkaGo2N1VzSElzTmh4YktQaW10YldUWWZUUGtFODgyLW5wR3FMX21Rbkd4bzVXUVBseA?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-18T10:00:00+00:00"
+    },
+    {
+      "id": "hl-96b4c1aa82717de4",
+      "date": "2026-12-18",
+      "title": "North Korea says Japan readying to become 'war state' with nuclear-powered subs",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIZUx5STljM0FCM3FWQngxbU9uWndaT0RDbGdnRUM3R21XTkNyMVZYSVBYb01qbWc4YTZrdi15aXNuV0Ywd0lKQWhFaEtnRjREejdVeG15RUltZjd0Vjlia3VIc3AyekJrbmhXVE5wU0VseVZRaG1YNDFyRWc3RG91MU1WWVV0ejg0TGxnZEJMc3hyQjRnTW56RHZzaVMyaVB3dnhvYjZrdXB4VXFpQ0NLMmFHOGI4cUxpUnIyMXd3a2pEUXRFdElsNmswUTh4TTlZ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-18T09:08:51+00:00"
+    },
+    {
+      "id": "hl-3699a155ece4bb07",
+      "date": "2026-12-18",
+      "title": "Japan Considers Nuclear-Powered Submarines in New Security Plans",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEJrdW1WRGJUWG5GY3VKZDZlbEdWWlBXYmlESW9Udjh6dG0zVXoxVjNrb1owc21Tc3RYQVB6TnBrb01UWjFoQWhlSW1yZ2NXYkYtanA3MnBLVXdOMTFZbEJWN196UGhHSkFlRUpia09MZGJmeXVRbHh2ZUw3QVlDdzlxbzRDRGo4VEw4SERmcGMtWW1oUUp4SnFMdDVydy1DMUhqNlRUWWtZMUR0Q3ZNZmdHVzc1dw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-18T09:07:26+00:00"
+    },
+    {
+      "id": "hl-b9f07720fda7817f",
+      "date": "2026-12-18",
+      "title": "関西電力、高浜原発1号機で20日から定期検査 原子炉内の設備交換",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XbzlVMjU5WHA2T0ZsOE9vU1lubGZhWVAzMWl6TDJIbWQtVVpkS1ZfZVRZNU1BdmV3U3pVWkhZVWtOOTlOUGFRRjdKUl9rWHdMYXJmSEFOT0Q1RUlaYTllSGhBY0YteElIQjFlVw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-18T08:15:24+00:00"
+    },
+    {
+      "id": "hl-2731b34654b02ebe",
+      "date": "2026-12-17",
+      "title": "Opinion | A New Era in American Nuclear Power",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Tc045X1Y1S1prZV9HUm5pLUdvWmQ1QXhpV2s0NFpFZVAySjA2TUQxdGNVZURZV09zSzBTaWkwcWdQQ3c1c0xuLVdPRUh1QmJrOFM1bTVXM2thV2ZQcnRmZGxZTXE4OVdrbkc1VUJTdVR3aEw3M19mTmlKeko?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-17T22:32:01+00:00"
+    },
+    {
+      "id": "hl-67d2787554c70aa0",
+      "date": "2026-12-17",
+      "title": "EXCLUSIVE: US Energy Dept proposes phasing out nuclear worker radiation protection rule",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWNMRG50LTZ1Tm1yRGgtZGJiOHNkbFZGUWlKZHViMGRPOUI3M2NtanNtdFhabVZ0bVNOaEFHRnJ4c3Y2bWE0LV9MZ3ppZHRocmZGcU1JeUFiYnZVUHNWR3RHOXlvZ2RMcHppTGxjN2lVaW5DelU1ZXZWTE94Q3NuWWZGOWg3MnprOHh4czVITEdTREg3N2tkR2RBZ2FvWDFjOExDeUNhM3UzY1FXNWhnek1qTGVnY05sVExYVWlB?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-17T21:56:55+00:00"
+    },
+    {
+      "id": "hl-b03ca9e24d4ba389",
+      "date": "2026-12-17",
+      "title": "ヘプバーンのブロマイド 原子力規制委員会委員長・山中伸介",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lSDItYVBnaGF3YzFlaEFYZkhlN2dULWdnYVdFUTdoeHZJUDJEWW82OHlzMUpXdDdqMHhSdl9iY1hkT3NOampLeUdIckVZRTdxbzVzNmU5Wno0akxHOTdJOGhITEFnLWtVTTVyVw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "hl-2c168fdff392cba0",
+      "date": "2026-12-17",
+      "title": "Eagle Nuclear Energy Corp. (NUCL) Historical Prices - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xdER1am95Sjd6aFk3Y0ZSWUFHYUZGM0VFNFZrd3ktSGdhSlMySWNCU0xib0toMTFWTkd2OWRnUGZsNmFXZllvS1dnSFNXV1RJQ2tsT3NQWHpVZC04SDhwZEhnMGJHRFVhVjFlTGNtRER1ZTZUdVpLZFFCMXJDRzA?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-17T15:35:00+00:00"
+    },
     {
       "id": "hl-61e9ec12d2ae6e23",
       "date": "2026-12-17",
@@ -52,14 +156,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PbXllckZIWEdocHRreHh3WWZrbURyOTZBcnkyalJ6Q2xRSHB4eUxta056ZUZfcjAyMjVrUDJsTVAySDdKQ3JWdHJnQUgyTkU4TE55WDJxYlY0TlV0dHJKTlktWUREVEpKUGctRw?oc=5",
       "source": "日経",
       "published_at": "2026-12-16T21:24:17+00:00"
-    },
-    {
-      "id": "hl-874c926d97427d07",
-      "date": "2026-12-16",
-      "title": "ONE Nuclear Energy Inc. (ONEN) Stock Price Today - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wTGRiSmZ1dnV5R3NsRlVsQWg2NnBoLXFLZi1rRTBNYWF5LWhRNERtc2w4cEhNYm5KTm5VSF90b2prcnNnZTBkY0xKLUtwcjdoSjR5Wg?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-16T21:17:46+00:00"
     },
     {
       "id": "hl-a4107044ef684e71",
@@ -123,7 +219,7 @@
       "title": "Norway to give $20 million for nuclear safety in Ukraine as risk of accident rises",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdSdUlPbTBEa3RrLW40TXZiS0tic0U0VUZxeTluSHdrTlpCbE1pRlE1b1pWd3BkYzYtTU5CMnVUX0FyZXZRMktCRjJLZ2ZVZEFLMVRQbUZjUE9FU05UTmdRem40VmFjSGc1S3dkSmZGZmRMNFl3V2NJMlJ4NzdhQTBXZG9pYnNJbnJqR2RPaHI2OGdPaEFZNjYtdW10SXk4MUFXRi1zTHRQY21RX2hRajNhRm5YMzEy?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-15T07:12:29+00:00"
+      "published_at": "2026-12-15T07:07:00+00:00"
     },
     {
       "id": "hl-74ea5e1b7242e397",
@@ -166,6 +262,14 @@
       "published_at": "2026-12-14T22:16:00+00:00"
     },
     {
+      "id": "hl-6dfd9959bfa47377",
+      "date": "2026-12-14",
+      "title": "Nano Nuclear Energy Inc. (NNE) Stock Price Today - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zUkZ1ZzhRMzNuSzZpeDZaZWw1Z1pZNFlDQ3kyWDRNb2pmQkVqMDNyZ0QyOXpEb21KQ00zUGh6ZGZDSDVVN1BjaWI5WFlSbGRVOS1Z?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-14T21:00:00+00:00"
+    },
+    {
       "id": "hl-d0fce0e430c4653d",
       "date": "2026-12-14",
       "title": "原発関連企業が新卒確保へ総力 営業部門も採用活動、文系を技術職に",
@@ -198,14 +302,6 @@
       "published_at": "2026-12-14T12:00:00+00:00"
     },
     {
-      "id": "hl-7540b32c05fb72ef",
-      "date": "2026-12-14",
-      "title": "France's EDF approves €100 billion plan to build six nuclear reactors",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzM5YnhJOTJ1SGplekxhazhna1NsX3pIZ3pJZDdPeGRZYVFmRHhCd3Ntb21QbmNzcHJqaVhCMFluVFMyLVE2b3VVcEZEVHFuams4aTI3UGE1bDFrVXBHbkNIVnprTlhtR2tFYXVyWVdVTXRpajdGRkZXdFRON2VQN2ZfSG01WE9tQ3FCdld1bF9wYXFiY2ZCU3ZyVXJuLXNfNkFTZndqM2h2VXdmU21ici1Gelk4Wnc?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-14T08:00:00+00:00"
-    },
-    {
       "id": "hl-b1968876a923e47d",
       "date": "2026-12-14",
       "title": "South Korea President Lee Jae Myung outlines nuclear energy plans to CNBC",
@@ -228,6 +324,14 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oNWt3WXhMSUZpTTNjQzdYLThDWWdORF9xUXFUTjNaSU5lYmVzSm5iYW9BaFc5QmJuelJRS2hMeHlFeE82RDFUMW44TVNhUU01NlZ4dDF1M1lTSWZ0b3RPcXp5UkdTY0dtbFJOanZmUk9FZGFUTzdaS3YwYjltQQ?oc=5",
       "source": "日経",
       "published_at": "2026-12-13T20:00:01+00:00"
+    },
+    {
+      "id": "hl-769265c15b556751",
+      "date": "2026-12-12",
+      "title": "Engie fails to clinch deal with Belgium over nuclear assets, talks to continue",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkRMRFVoTlZwMkdlS3E5VkNJeWtTZ0NUMklVZVQwY1YzaHM1c3pXYS11SUJ6WmQ1aC1QenJCY1RKN3VGdllua19BcDdlYkNCRmhYWXRjMjkteC1XVHRENjltSkZqeXIydDhWS0QteEZtYjl0amMxV3I0ZENYY2Y4ekg5R2lCN1ljLXlaTXNRcUM5OWtrQTVUSlJ0VEt2NFJwYkJ6c2d0NXNLTk9BQTlDYXFPWC1KXzN3U0NEOFU2SlM?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-12T19:10:51+00:00"
     },
     {
       "id": "hl-9ebe62edf0fec7a0",
@@ -259,39 +363,7 @@
       "title": "Exclusive | Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3BVVVBHWjhUTVB6aFg4aVZaZ05wOHNsQ29DQWJKTUEyTVpmczVMdEpqSll0T2VObUNuZ0pvMjZPMVlTTktyWklHV0w2Sl9TNVFJRVRGWEo0emFfZkR5Sy01VmlGNXk3UG9WQ25RbWtJZVZvT3NqN2s5Qk02XzBhYlI1UXRwTjF2LWNxX0MzU0RGc0V1REVXNTVEeXZzRW9XTUhPdy1sVDZhdw?oc=5",
       "source": "WSJ",
-      "published_at": "2026-12-11T20:50:41+00:00"
-    },
-    {
-      "id": "hl-be0440560505ddee",
-      "date": "2026-12-11",
-      "title": "原子力潜水艦、総合的に是非判断を 安保3文書有識者会議の提言全文",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIUHZ4dGFRSzdoZVZyMDBxbVV1NWhGd283VnR5RUNaYWtMNnJyUmJ2UG9Cd0x4SEh6UjBHbk9iSG5PMXJFeG9hVVRvc3FpOC1vMTRQMlVhVzBZcjBQUC1JVUloSlhjd3NLcmVkaA?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-11T13:35:00+00:00"
-    },
-    {
-      "id": "hl-a639e60ea2fd5879",
-      "date": "2026-12-11",
-      "title": "America’s Nuclear Future Rides on a Plant that Spews Radioactive Dust",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93V1U2Sl9GbHJtV0JXdU5FTzgzaDlpcjVkdlpINi1wenlvTU9TTTRNZ0l4WTRtcFhMa1Z0WUhGMDdfUDZOb1MzdmY4aVV1bm5BdEU5TVRuNVVSV3dDODhycGtONUcxOGE0NFY2VV9sTDFRSjFycDZN?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-11T12:00:00+00:00"
-    },
-    {
-      "id": "hl-97203c96dae408d1",
-      "date": "2026-12-11",
-      "title": "Watch Oklo CEO and Deep Isolation CEO on Nuclear Waste Partnership",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFNseDVYUnFNS0s2MXZTMUQwNDhNU2FRRGt1TnZxR3F3b19KM0tFbDZ5LXZBWDI3dndMQkVzYTJqZjVFMXZBMHVHRUlESlF5WE53NFYteXlwWTk2M1FVOGhYSU1NWFg4cENUamlCVlNMenZ1dGR5XzVFOEZPTWE4VHA4WFZkRUxRSGpDSzktQTVpOE1wT0VtZkloWklQUk90Z1hIM04tQWdfQW9hR2c?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "id": "hl-9c54f107d5c421a0",
-      "date": "2026-12-10",
-      "title": "【ベースロード市場】原子力･地熱 固定価格で1年分取引",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uVk9OanduTF8xWl9MVjBDcFM1OGFhUjQ0MElwaU0wZHE4YWNFWnE2TnQ1X0VocldPUkZDRXFHVGFZZm54RE83SzZGNk12Q0V6Q0hGV1BqY1JpSV9SeElHczJUaG5RR21TSm9mZFRGb1h2ZjQwVkI4?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-10T20:00:00+00:00"
+      "published_at": "2026-12-11T20:49:00+00:00"
     }
   ]
 }
