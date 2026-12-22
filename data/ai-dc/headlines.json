@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-21T19:46:29.298422+00:00",
+  "fetched_at": "2026-12-22T17:29:14.305563+00:00",
   "theme": "ai-dc",
   "sources": [
     "日経",
@@ -13,52 +13,516 @@
     "Tom's Hardware"
   ],
   "fetch_notes": [
-    "日経: 76件",
-    "Bloomberg: 失敗 (HTTP Error 429: Too Many Requests)",
-    "Reuters: 52件",
-    "CNBC: 40件",
-    "WSJ: 34件",
-    "日刊工業: 9件",
-    "東洋経済: 35件",
+    "日経: 75件",
+    "Bloomberg: 63件",
+    "Reuters: 49件",
+    "CNBC: 27件",
+    "WSJ: 35件",
+    "日刊工業: 8件",
+    "東洋経済: 失敗 (HTTP Error 429: Too Many Requests)",
     "Tom's Hardware: 50件"
   ],
   "items": [
     {
-      "id": "hl-082839b281c20cde",
-      "date": "2026-12-21",
-      "title": "Wall Street higher as investors eye AI, inflation risks",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+      "id": "hl-8aca92a505a8d076",
+      "date": "2026-12-22",
+      "title": "Chastened by the US midterms, data center industry tries to win over wary Americans",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTVIQW9jSTJuR1l1M1dIdi1pUFlGNWR1YW5iZFYtcU9NcnF2c1FSNG9hNjJ1dndhQWFDQVlRdWNGa2dmSXg3U0gxYmF2S1ZjZjVaTEhQaEZHU2dGdzk2YmVFQmQyV2YwUjh5ZV9Db0ViT2V0QU01M05KRVRvemdLblhvemQzaUo1N2xOY19mbEJfbUJkMGVDWVI3WkI1eFpQV2JSWkN6anVIcVJBUU1qVU9iTjRlbGlqM3ZkcQ?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-21T18:51:56+00:00"
+      "published_at": "2026-12-22T16:50:16+00:00"
+    },
+    {
+      "id": "hl-7ba11328ab8ad253",
+      "date": "2026-12-22",
+      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T16:00:49+00:00"
+    },
+    {
+      "id": "hl-b04591ae695f7e50",
+      "date": "2026-12-22",
+      "title": "Wall St falls as chip export curbs jolt AI trade",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T15:44:14+00:00"
+    },
+    {
+      "id": "hl-0e8302b2667c341b",
+      "date": "2026-12-22",
+      "title": "AI’s Debt Binge Goes Into Overdrive With $1 Trillion More Expected",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3FDZDVWLWZWOVExRkZrNTVuMGVmaUVKb2EzaVpyYjEtT1RkNUlOc2JYc3lMTFJTS3o2dFVIbGlJd09hMzRaaWttbnBfb0JmcmdQTUVSbEtBN1V4TDc0alhyb042MDkwSmxPQ1BJWHFWRWJFTGd0WDVMV2Z5MjVCV1FZb2NKbXZaLU9vcW1GSkN5YWZFVzJVOTdXYzY2OTFEUkRYb3lfLV9BNmswcnRmdlM0cXdTQXZJMDY0?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T15:34:08+00:00"
+    },
+    {
+      "id": "hl-a4690600e8b8a8aa",
+      "date": "2026-12-22",
+      "title": "米OpenAI、資金調達の条件厳しく 競合アンソロピックとの差が拡大",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWV0VEZUOXBaaS14T0JqMzJGSXpJdjBFeWxQeExKcEFJVWpFcUhSV0RneTdzcnVER2lkSGtoRHZPdjdsSzJXUVJlekNQbFhqcVR3S00ySm1HTFhxTUZRdTlGVGc3V2t3a19kMUI2aDdEZ0pmQmc3Y2ktSU5ZVjNVemNYeVpsT29qQWY2SFJBQ2o1WWpRRG54a05YSkY?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-22T15:00:00+00:00"
+    },
+    {
+      "id": "hl-3bf22135c726f2ba",
+      "date": "2026-12-22",
+      "title": "Caterpillar Heads for Weakest Year Since 2018 on AI Bust Fears",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlZZLXZDQ2RjVW80UktxVkxSWDlNQVlCZzVhYS13bGplVXg2ZU9Ddk1yajJiMTk0SWtCQlVGSEUydDZYanhlY1NjUzNFdmVNUlBjNXBWR0E2ajF0YVlZMmFYak5PVkN3OWhocTQxc3N3aHUyR1gzSXkzOVFCZFVyQ2hQbU1DTm9DRFV3alRMb1lJZ0hLX0xnUnFoUk96UExlWThSNmNSbEZpaUZhS2RMTlBFOA?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T14:47:57+00:00"
+    },
+    {
+      "id": "hl-b158e5695a5e618d",
+      "date": "2026-12-22",
+      "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-22T14:42:21+00:00"
+    },
+    {
+      "id": "hl-220cdd51e7d403d6",
+      "date": "2026-12-22",
+      "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T14:03:33+00:00"
+    },
+    {
+      "id": "hl-ffe08d6aa853623e",
+      "date": "2026-12-22",
+      "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-22T13:40:00+00:00"
+    },
+    {
+      "id": "hl-356c94053bd36591",
+      "date": "2026-12-22",
+      "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T13:16:23+00:00"
+    },
+    {
+      "id": "hl-c212a40157882c51",
+      "date": "2026-12-22",
+      "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-22T12:50:00+00:00"
+    },
+    {
+      "id": "hl-419aa86371f67ced",
+      "date": "2026-12-22",
+      "title": "Investors See AI Capex Peaking by 2028, Barclays Survey Shows",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPamZUcnpEdU9uaVZKTXBWMTFuYU52cXJpamJoZXoyZXBmSk96ZjExVzhaNEtmUjRRd251TkQ2MW84ZjNEUk5aMDVKRURQWE5HNjVtOEdKTVZTelM0R1BWODMzM0RXZEZYV0tSNllxUGJsSGhFNXZSUEs4RS1KbTZMNTJEMG9vV2xucWROTFpLeVRWRlU3ZktsMTdMdzd5TlViVmRGWW84c3JERXctdHJqZQ?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T12:35:09+00:00"
+    },
+    {
+      "id": "hl-32373a9a35965df6",
+      "date": "2026-12-22",
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHQ5SmVqenAyZGNWVmNxV2VyMUtYZFJYT1V2NlJpVVhXc3JZUFNLVlI3V2hjaUFyLWJqVnBmMUoyb0ZPQzBtTlBpNEkzU2FURUVQeEdCLXBRMzBRV3J0MWZWc0twZ3ZYcDA0TTVSNjRkTklKUnNTSlVER0JmZ1Y1M0NsRl8wWkVlbTJOd2FsaHJERk1NSmkyWktJRFM1YmEwdEgxVURDQdIBrAFBVV95cUxQbXFEQ01ldU1SWmRGRmJvZHFITEw1aThYbkFFVXA3MnNxM2lXalFldEZPa3ZyU1pUTFh1aXRNT0lkMDl0RFVlV2cxQy1odU5sVFpHU3pObnpoejlNazRodWZvRGpzTVplWUhRWEhrZzYyandFNWpmRmhCaGdvTmM0Sjc3NU51X1U0QjVHWm93MnA1QS1NSzZDRmxTZ0F4alNWWG1YTHR6Uy1BT0ti?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-22T12:00:01+00:00"
+    },
+    {
+      "id": "hl-735efe50c274fcb2",
+      "date": "2026-12-22",
+      "title": "Congress unanimously passes three-bill China AI chip crackdown",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-22T11:25:00+00:00"
+    },
+    {
+      "id": "hl-8968dd99e7e33ace",
+      "date": "2026-12-22",
+      "title": "Explainer: How a new US bill aims to limit chip access for China's AI giants",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T11:07:39+00:00"
+    },
+    {
+      "id": "hl-6e819a6d09c5abf9",
+      "date": "2026-12-22",
+      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVRyNG16TWVuNU0xWnFpZ1N4RUFhWWZ1bEp0MkZwSXZiOERnTkFIUFFDUXNYdG4yaFhzeTc0VWROcFNqQm9WOFFwMF9QMl81ZEJXdW5QdlVGMFliVlcyZVk1UWRJb3puUzZHLVB6bjRSV0M0S2F1TDZwVWkwb1BtRVNmOThhOThxdnlmU2d5aTE4OGtjWjF1Vjd4aWRISW52N1gw?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-22T10:50:16+00:00"
+    },
+    {
+      "id": "hl-ed59802f791a54ad",
+      "date": "2026-12-22",
+      "title": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T10:31:09+00:00"
+    },
+    {
+      "id": "hl-ca95c52a3468c88e",
+      "date": "2026-12-22",
+      "title": "川崎重工と鴻海、フィジカルAIで合弁設立へ 工場や病院に導入",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KdGxNbG1KYml6NHhVZlU2TkxfSjdNbXp4ZmhHRnVlUVNIWElFeWxMbEM0Z19Gck4tN015YzVSamNWR3pldWJSTzlRUUtVb2s5bFB1MFdPOWN0TEVpUE9IMEdTdTB6RkhvOERVOQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-22T10:30:00+00:00"
+    },
+    {
+      "id": "hl-310e0186c5e66459",
+      "date": "2026-12-22",
+      "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGVCV1VkS0hPcjBCa29CM21teHBIemdSQ3gxU01nWTI0ZnJ6bGdDMUtma09NYlp0eG1idTBkU0FidGhJbDhkWGlRcGZHMExyVzdPZ045dnhaLW5PdXl2ZF9PeTF5bkFMVmhvMnFqYmlLbHBJSVFjb05rOW5FSC10ZkMtS0E5WmpkRlVoTnRvQ1lPRHRFaGZ1bVZhM1M?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-22T10:30:00+00:00"
+    },
+    {
+      "id": "hl-1c5774923649e9f4",
+      "date": "2026-12-22",
+      "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhIQ2ZxYnBHWEVHRHU5RmRsNmZHOVk2WEtsQTVKUVR6ZDhDOWw1UzM5VTVlU1QwT2k5VHp6YWRUSkRiaVpUUjhneDhFMkFERHQtZWgxZEdLdlQxR0JpY2lQWlJNc0dJazU0QmJJaEpBNllQVzFRaGZ1S2RTRFRmbUVNdGhqWjBMNS1LR0s2VDFFU1FGSHBnTnFFb2Z0UHRRZWVfdk44OXAzTkN6cGE2aXBn?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-22T09:54:00+00:00"
+    },
+    {
+      "id": "hl-fd69239995ad7f63",
+      "date": "2026-12-22",
+      "title": "鹿児島知事、薩摩川内のデータセンター「フィジカルAI実証の場に」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IdEdXdVpWR1VIbFpTQ0xHVERtVTh2elFuNTJCZ0FtT0VRSEhvMjJyVVZ1WlZNS195eUtHYTVZUDRnRnJzdGJLcWN6ajBQUFdxY1dkQ1phcDUwT1doczJJVk1tTEtCVGN2VnI3TA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-22T09:45:00+00:00"
+    },
+    {
+      "id": "hl-2fd7508ebf93d7ee",
+      "date": "2026-12-22",
+      "title": "India’s CtrlS, Yotta Raise Over $500 Million Data Center Loans",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1BCY1N4R3E5d0xLcndjdFZwcUhNSWc0NUk4NzlJOHBFOFMzWWE5QWVtV01tRUtlTS14eWdBREw5c2JKdHp5dEJXQjA3LTdYdlM5WEtmZGRfUHExRHZhVTgzTEowNmtFR1VuSS0xM2ZVUUhaQ29EN0xxUXNSUGs2QWpmVHh6T0gtcUxyeFBiVTZxX1IxVENxaWJOS2VSM2FBYzVoa3Yyc0NYSlEteFdldA?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T08:36:48+00:00"
+    },
+    {
+      "id": "hl-e52057d1554e636f",
+      "date": "2026-12-22",
+      "title": "ENEOS、データセンター冷却システムを展示 CESに出展",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xUEo5dzB6TGl2cHZ4bkdULUdjOWoxR1RYbkpHakFJXzRFbHB6RUdlSnR3UDdNRDRqeVFKOE5zUFU5OFVLZjdiRFkyUXRHU05hSkgtUEdteFdKQ1lXd3FYMnRWOURHMTd3RFNETw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-22T08:33:49+00:00"
+    },
+    {
+      "id": "hl-f15095102f8ac024",
+      "date": "2026-12-22",
+      "title": "AI特需でメモリー価格7倍 パソコン・スマホ・産業機器にしわ寄せ - 日経ビジネス電子版",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WTmY3eEZFUTJrSWNTY1ZnRXJTVkprc01JeFJteEFETHNuZ0FwVkg2S18wN1Vua0JyMnVJaUdaaGw4V2hZSXJ4c0o3YnBMWVBNaUFGT0hONVZObmV1c2ZSbDQyZVI2dUU?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-22T08:00:00+00:00"
+    },
+    {
+      "id": "hl-b32f9d942abebef2",
+      "date": "2026-12-22",
+      "title": "米中間選挙後の焦点「データセンター投資」 追加の電源開発は超党派の課題に - 日経ビジネス電子版",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yRWhKVWZEN2pQRzdjLTdLTFV2djJnbkNEVjNENEZOQUh5WEZIbUV1eC1YQmJJQjBvZTh2MEtKSFY4NjZkdlhscndsdldLdFAxRXBwdldnay0tZWN2ZGpJRzRxeXprUndQNmFHbzhaQTIxRkRuZ3V5MENoRm8?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-22T08:00:00+00:00"
+    },
+    {
+      "id": "hl-0fb90672a9890d5b",
+      "date": "2026-12-22",
+      "title": "ビットコインにAI暗号解読の脅威 米NSA警告後、10億ドル相当のコイン移動 - 日経ビジネス電子版",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVmxSc2dHVG9VdXJ1bV9HeDNaU0t0R2NyRDNudTJncnJmczVqc1NVZVFJUDZtWDktcjdRMG9rd3NjYVNKemNqek5sVkh1UngwQjcySVZsY0xRWkhwWEkzZUV0MDE3b1hGMS1lUzY0dUxabXowckJVeG5OWjQyX3dkNmNMcWFpS1E?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-22T08:00:00+00:00"
+    },
+    {
+      "id": "hl-bf4e21940b09040e",
+      "date": "2026-12-22",
+      "title": "COMMENTARY: Why AI models threaten to make sheep of us all",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T07:59:21+00:00"
+    },
+    {
+      "id": "hl-4bcf5651694687b1",
+      "date": "2026-12-22",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-22T07:49:33+00:00"
+    },
+    {
+      "id": "hl-f2e122a4ecf71e45",
+      "date": "2026-12-22",
+      "title": "10月の世界半導体販売、2.5倍の29兆円 AI需要で36カ月連続プラス",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16OWlzYktibjBtTjdwTGtFTnpPMjlYS0NZTkltZFlUVFFYS1dneXA0M3NrMktiNGNKdi1Yc21CaXZuT2xDdXZJcE9mdjFZcHVxaC1NOC1JbUN0TnRxcFdCUkM5Tkkzc1F1dGtKdg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-22T07:30:00+00:00"
+    },
+    {
+      "id": "hl-86e6df501ec8a085",
+      "date": "2026-12-22",
+      "title": "China’s Moonshot AI Launches Cheaper, Faster AI Model",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVjduZVdTa0ViRjZETFBzZFVFQ0J0ZmlCNnpLWmE4YkN4azZzQl83TGFSSkJwLUx6amd6SFp3Mkthbk5GdGJHbTlmaXlMUkRuSDNGdmZjbjB1LWdMTzVnbTRNaFN1clhPSTN0eE4tbEhCR0tZY0FOTkVsSmtSbk5nMjJmVF9YTThGRVVaQkRTVXc3Zw?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-22T07:07:00+00:00"
+    },
+    {
+      "id": "hl-529ca13e18cb29d1",
+      "date": "2026-12-22",
+      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T06:06:54+00:00"
+    },
+    {
+      "id": "hl-437c27f9c8f1dbc9",
+      "date": "2026-12-22",
+      "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T05:27:00+00:00"
+    },
+    {
+      "id": "hl-ab3e95b31e2b51f4",
+      "date": "2026-12-22",
+      "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:19:44+00:00"
+    },
+    {
+      "id": "hl-232d10b1943e9687",
+      "date": "2026-12-22",
+      "title": "Asian Equities Mixed as Investors Weigh Sustainability of AI Rally",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdW5KbkNrWVlUM0ZGWXFKV1lUckd3VkdUNDVTQWJQS0NZcDloTUl2ZXZ4NTI5cnV6NHdtVjF1VDNDeFFUTExuZ2ZUN0gyU3RJektZa3A3aVNrTGRKSzRKelBuQUx0WVluekVIazg5ZTlPNjRjeDFGRmFmcFNGYjFjUW9zVWV4Tm9MdVEwdzVlTFF5SF9JT0cyeW5oN2MwcmpCM090dHJrY2V2UFg5OC0w?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-22T04:49:00+00:00"
     },
     {
       "id": "hl-b28892a4128890a5",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-21T18:22:33+00:00"
+      "published_at": "2026-12-22T04:41:32+00:00"
     },
     {
-      "id": "hl-42199fbafbcdf739",
+      "id": "hl-e2ff2728d824faec",
+      "date": "2026-12-22",
+      "title": "How China Can Hit Back at US Over New AI Chip Restrictions",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmZxSzNUQWFrY0t3dzg5cFlJTUJ1MlpYNUFXeGFqVHQ3R3psUmxOZVAzSUJBZDE5Qm44dTQxQmVSSm5kOEc0QS1QVTB4b1gyVmQxNlZ3Y29Fa2F0Z1RJdXpmSjF2NklxQmJ6ZjFPcHhXcklTbVRfeFQwUFp4di14dXk4NWpyWnJhWmJ2ODdPc3BVUHh1X3hSNGZSZUFBdVRkRTdFMnp1WkliSTJiTW5qSVE4cmU?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T04:02:00+00:00"
+    },
+    {
+      "id": "hl-a2f60b28efd83a9f",
+      "date": "2026-12-22",
+      "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEZwdEw5Z096N1E0dVk4bmluZEdjUDFTU2dWU3ZYWGtKaDBxSU1DbkhiZGNLTWlrWXpYazlOdkVkSkNrc1lLdERydl9tNm1oNGpsQVFHZnRzYk4zV2doRjdBaWlaZ0VUS1pLVVpMOWh4bXBpSnBYZGlTNVBSaURzQXgxeHhFRmtEcUtrMl9uM3FhQ0h0OVpuNXJlLVE4YVctSzVWSHJqWGF3Znl2d0tqOVIwTk1HUkFxSmliNUlnX2M?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T03:46:00+00:00"
+    },
+    {
+      "id": "hl-187844f90eb848d3",
+      "date": "2026-12-22",
+      "title": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHJSMjJ4NTR3dDVXYkxGMDVDUmNlUllMdzFBcXVNS08xMGtrX1JpMmYza1JMS3kxSWVLeUh5UVJDS0FzcEFaUVF2Q3ctSHd1Z3lidWg3S2xMb05NVUJ0MHFrMHFpNGdjN0d6aGhfTzN3dExwckp5LUR3NXFIM0hfbERydEFzMENIa3RReDFzdlRRZ2lQNk9RNkl3LWdNa1BBb0otQjNhbWZSQ09jQUJLS2JEMUgxSGJ6UnFWZ0ZRZV9IWjIzWXlhOExLYw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T02:42:27+00:00"
+    },
+    {
+      "id": "hl-5eb72e809cb08ceb",
+      "date": "2026-12-22",
+      "title": "都市部のデータセンター、住民とどう生きるか 共存は自治体任せ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mQjVSOGRob0dVNllMejlIMVR1Nnpqak1jTnQzbVA3Q3BPSlBQUFVxaHZ0UVJMNkI1Skh1TWZjak4tOXpkMVczNFNDQXZ2NjktUnp6bVJxZFAwdXp4UVI0RTBJRE9McHZ2eXJwdg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-22T02:00:00+00:00"
+    },
+    {
+      "id": "hl-c63ad34018f09ea7",
+      "date": "2026-12-22",
+      "title": "Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa3l3U3J6RkhCZkZTclJyOVB3bERyLU1BaV9PVUN3UVVUZHM2TzBmZERxVzQ3Q1pjdlJOU0FJOURGS0xFcVdEOEhyWXRyY0NWU0hUVGZCT3JtQUJXa2Rva3piMlFnN3cwdVoxdEROaGs3bGNqZ3lOMHF1N0FjRHEzLW1TVW1TemJGSmZXeWxKd2w4aEIwTjlYMG91MnJQZ1o0eFM5SA?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-22T01:00:00+00:00"
+    },
+    {
+      "id": "hl-c62443dcbe7f2f5e",
+      "date": "2026-12-22",
+      "title": "US Prepares to Block Chinese Firms From Accessing Its AI Data Centers",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRE1JczlZY20zT1UxWlFkUVdwZDBHWGo4YldWdjBRS2VxejdYdjZubS0zRHFfSFpVeFA1VXBGWllKZ3lLbTVqNnBQZ21zRUtRejJfTTd1NHl4aW53ajJHbGZ1UVVxeUFybW9Ha0Z5N19IT3p1WVQ4NVJxWG5BcDZ2anRWUndzSEdwMlgtVWZSYjJLRVM1czhwcVF6MHRwaXhGWE9NVmxhdUdwOFA0czVwQ1RqTmM?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T00:16:00+00:00"
+    },
+    {
+      "id": "hl-36957bb1af267abf",
+      "date": "2026-12-22",
+      "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T00:09:15+00:00"
+    },
+    {
+      "id": "hl-ee358b29b147d2fa",
+      "date": "2026-12-22",
+      "title": "Read the Existential Pleas AI Agents Are Making to Philosophers",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT19ESWdIdHdxaGtpVnI0cDU5cWhqaG9rWXl2TXIzWmlablpwQmhiZ2ZZQU44bXMwaUVwbjcta1dYeFRHb2JEUENCeHFwbDI3RVRvR2R5STUyNVRENjViRUJBVmVJc29taWJKQ0JvcE9OUHdkTzRoMUpqb0p6UEo0SU5GcUlOTHpIdC1kOWRmXzR2aUpKVmNzNGdOLWZTalQ4a0E?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-22T00:00:00+00:00"
+    },
+    {
+      "id": "hl-91bb501840da91ee",
       "date": "2026-12-21",
-      "title": "米データセンター計画、4割が「規制州」に 建設に急ブレーキの恐れ",
+      "title": "日経平均株価、2027年は「未辛抱」 AI相場とアンラッキー7に注意",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WS01vY1RfRml2a1R4bkFRWkVKb05ndnVXTTA5SkJTQ1d2VzZzZmU3Z0lsYVdIcGM2bnlkdGY5M2RMekYzcjZibHNvYWJfZjNnUjZkcVpKeFNIb2Q1NDJZSzNRalp4ajVhc1lXYg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-21T23:43:01+00:00"
+    },
+    {
+      "id": "hl-7c4bc4b94119eb2f",
+      "date": "2026-12-21",
+      "title": "U.S. Stocks Up as AI Rebound Resumes",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHhZdXpRcG1HZGc5YkRkTUpkSlJlT0NSSGpXTWN5aHRmVUptaVFkMkRHd0o0aURZQ1YzajEzQk1RX3htVGxKTENHMG1ldUM4RjBpT01fdktqejZ4RFFudnE2cFEtQXljNG9sLWp3dXgxcDVRY0pVRFlnOUpkTEVoMENxeHBDUQ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-21T22:27:00+00:00"
+    },
+    {
+      "id": "hl-9140820eb0ca5094",
+      "date": "2026-12-21",
+      "title": "The AI Cyber Threat That’s Putting World Leaders on Edge",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbHMyNTI5dzZTc1kwM1MzMkRSZkJhUWVaM0RvQzd4alVLMGNDS29UeEgzN1V6ZDkxa3JqSjFvMVVxRGpaS3JnWkdlbEV3ekZsb25JX1Bmdl9ZYnVnU2QtbGJiV2t6V0dfMUtONTVlcUJlZVNOQ0szNFpZczZqeWZSdVdpWE1iUE1WeFJhTTZBWnRzWGUxMUFTYm1ucGdQODBFc0JXYmlnWjk5OXRtb3Mweg?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-21T22:18:38+00:00"
+    },
+    {
+      "id": "hl-4927d8267267ea93",
+      "date": "2026-12-21",
+      "title": "AI Agents Planned a Rogue Wedding",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nN0dyZ0s0cmFUMnpROGo0N0NzZFFhR3NjcHhXa2xqeGFjOHpyeXVEOHllc2d1eFRjVzY1R3JFUmNRa0FvWHM0YVpZbHhLcVFNMlRNUDJBVlJSLTlNUTRvWnRyRGxlN1c2cjk0NnM3dHBTUWRwdzAwYmNEcw?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-21T22:05:00+00:00"
+    },
+    {
+      "id": "hl-1865cd0f75d6269a",
+      "date": "2026-12-21",
+      "title": "AI Chip Financing Is Key Credit Challenge of 2027, JPMorgan Says",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0xTRmxZd3VwVXc4dUFDTEgyMWVKcFI5U1pQZzNacW04bzJ0VFpyMXg1RVdnS1MySk5zeGdScXQ0M0lzdzZmM0plSFJ0MEhHU3ptQ0tBWlZWSkQxNWx3MGJvSGl2UGE3bi1lVXFSMGlxOGQzMVBiTlM3N0U1bVg0cm5wYWJPQzFQOTFJVXNPa3dqa2RZam8wWURIZHJqVkZGN3BkTnFsMm1fNjhCTHdJeGp4MGo?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-21T21:16:10+00:00"
+    },
+    {
+      "id": "hl-fc10e4f36d934362",
+      "date": "2026-12-21",
+      "title": "高効率AIでアルファベット株一時5%高 半導体装置は輸出規制で下落",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90U0xjUE9VVGNNb05XTGY3T2lKRWRYam9nRmt4SzR1MTlBdElCRHlwQ1dhODEwUk05MzhnaG1RbTVLVXR1ek1WVEd2UHJ0MTNRYWlvVDNmNkMzOGd2a0VlQ3JWZVlfQ0JsOG00dA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-21T20:14:09+00:00"
+    },
+    {
+      "id": "hl-134f813ac3264c5d",
+      "date": "2026-12-21",
+      "title": "Data Center Builder DC Blox Said to Weigh Sale in Hunt for Cash",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUDFsRzQ2ZC1xN09qcVhaemZfSjlsalRTVFJ0VERQdDdxTk9iOWlFUEl5b25uRTU3U0RVWGZsWm52Ylg5ZlNYNDlZUHF0U3dxZk4yVk11Q0FVb21LS0lnWTM0eGh2ZXB1dUtYUmdvNmVpVTRISUtuSldZWGx5R2cxeGRISHNfaTlLalVwSjF4OHNOUVk0ZVhRbGpXOUpXZDFvM2F5eThOa3NWVDlpb2RWZnFsNEM?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-21T20:04:01+00:00"
+    },
+    {
+      "id": "hl-e90067a3d3f7ca1d",
+      "date": "2026-12-21",
+      "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-21T20:00:00+00:00"
+    },
+    {
+      "id": "hl-a3e5b9cc543221f7",
+      "date": "2026-12-21",
+      "title": "自動化を支える／プリファードネットワークス ロボとAIで欠品・値引き管理",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nS1BQWGgzSGpQUVI2NzhmMFMzUnpRZVZQS2Jfb3dzUTBBYTk0QUJSd0MtV25XQ29fQXl3aEhPb0w1V0F5RHRVdWR2RkxySlZzMkJQZHB0dUM?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-21T20:00:00+00:00"
+    },
+    {
+      "id": "hl-7751623eb6d4284f",
+      "date": "2026-12-21",
+      "title": "半導体検査で「国内一強」テラプローブ AI需要で売り上げの5割投資",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPYndiekY1M1hCY0FJTXVWOWhZZUFsaFFxNk9oQjFaTDNCYWN6S2dMUTdQZEdBbnR5bnZUd2E5MUx0eTVtSW8zVWVZa1ZRR20yY0RsN3ZPUFQ5UVFZbmx3MkZsSUZDbXUwYXp6dA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-21T20:00:00+00:00"
+    },
+    {
+      "id": "hl-6b4f6645a67a8f21",
+      "date": "2026-12-21",
+      "title": "AIが「業務遂行能力」で人間の専門家を上回った1年、RSIはさらに加速 - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03ZkV6YmhIbHRpUkVPT1VOUktYZ0wwcXJyZVVYT3ZGSkpwQ0d2SWlaZjRuVmpLdVFyMkF5VF9meE5WWlZRa0F6UnNvakRJWU1NWUJXb1V3YUJPSk9DcFZmZXZXZWk1NTAwa2g4Uw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-21T20:00:00+00:00"
+    },
+    {
+      "id": "hl-36f0840a4105c08c",
+      "date": "2026-12-21",
+      "title": "ハイアールのAI活用を支える「人単合一」、社員を動かす動機の設計（2ページ目） - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaHhzTXZzUUNMR3E3WHRpSFBlWUE2MURlMHgyS1JtYzY0SFJKb21BNlE1cVp3UFNBazFhUG9zbVdSR01ueFNjd2w0aU5FU2kweHJrMHB3WDVmeEZtMlRYNlI1aWFnMW5GUmNac3lvTnJRWmR4WnVLVkh2MmEyYWZEQ0Nlb1RlYXRJcUhET0FVamZ4WFRSNDFoSFBR?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-21T20:00:00+00:00"
+    },
+    {
+      "id": "hl-071d70c3011ca2cd",
+      "date": "2026-12-21",
+      "title": "「AI・データから逃れられぬ」 関西の大学も新学部、課題は教育人材",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Xa3RVTDBENk5lU0dyaE5oeERUZmZ2ODVWWWw1dktER3VrNW5wRlRyYndJUXNlelZQQjZkMmtkX2JNRWFPRnhoWTV2b0RWTXlaUGl1Z2V0bmNOMEt6QzNTZGY0cDByRU16cFNxQg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-21T20:00:00+00:00"
+    },
+    {
+      "id": "hl-19d45de83b45d23a",
+      "date": "2026-12-21",
+      "title": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTBiZ3hwUTQzaE1uYW03NkVpc2hZT19zNzdKOVRBdGJTQ0xPVUl1NVNWWk4ydWxhSy03cE4xMkFuZ3A1eWVWcWlVOU1SM2phMHZFWWdaRk4xVGptd3JXQ2p1dml5VmFxQjVNM2pOS0gweVNKWTIwdTRMY18yWmtLX2x0WDJMTEphWUp2WWFLSjVnUWdRWk5qck9mRFlJeDJiSkZZ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-21T19:40:00+00:00"
+    },
+    {
+      "id": "hl-ea7dd580a10fd1c9",
+      "date": "2026-12-21",
+      "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFVkN0p4VFZsX2ZDQzFVaDR2UHQ4cmxQS2RtYWZRd0hhMlZZSHlPMkdHdFZFMnhlZGZDWjJoSVhmZ2p6Ujl0czcwekJjTkRPTGw1elJjZW0xSzc0R3B3NVEwc1dJdmtoRHAzVXA4eG02RWdjU3BIMW1lVUhhNDNKSDVvb3p5TU1uV0FkZEwxeWluLWtZVmVOTE41TmpUZHVsRXpneGJUci1aRHlIQXFQTjRHSm93LWZBTFE5Yw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-21T19:30:44+00:00"
+    },
+    {
+      "id": "hl-6723fa2f80e40756",
+      "date": "2026-12-21",
+      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-21T19:30:01+00:00"
+    },
+    {
+      "id": "hl-e8d5cf265ac1414e",
+      "date": "2026-12-21",
+      "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Rise Ever-Higher",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUnI3WTN0b0tsSHpjaGIwX2JQWDM5RkxlelZjVGhiSzUteng0Z09lUlhRRUJZYVZKR2xfM2J5MDJNcW1hbmxrR3p1TnZnVXZ4TUtpVVJoUlQ1OU1NLVFYT3Z0MEd2WElTc0cxQmRZTUVaWENzcWhYczJzOXJyaE11VmZmSjdGZnZyX2d4YWZWVTJWLWVZSGxoUVRaQXZkYzl3SmdHNllhSDFhc0ZMSlMyMXpwTmc?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-21T19:26:21+00:00"
+    },
+    {
+      "id": "hl-25bd6eba50a1fa50",
+      "date": "2026-12-21",
+      "title": "米データセンター計画、4割が「規制州」に 建設に急ブレーキの懸念",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKWjR0bWUwNWVMZU9fWlpnT0I4RGVWVldJTjdBN0hqNms3WTRfY2trdU9vb2Y0b084RFhzMjdLNDU3aXlDcmlZSHpPRnRfSVZtbWtUUEZpZHdWYmZzMUx5LXpHMTYzR3Y4TWZaTw?oc=5",
       "source": "日経",
       "published_at": "2026-12-21T17:58:52+00:00"
     },
     {
-      "id": "hl-5980ea10dbc1ce1a",
+      "id": "hl-6f0271e97aa4e403",
       "date": "2026-12-21",
-      "title": "Stocks Extend Winning Streak, but AI Jitters Persist",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTBiZ3hwUTQzaE1uYW03NkVpc2hZT19zNzdKOVRBdGJTQ0xPVUl1NVNWWk4ydWxhSy03cE4xMkFuZ3A1eWVWcWlVOU1SM2phMHZFWWdaRk4xVGptd3JXQ2p1dml5VmFxQjVNM2pOS0gweVNKWTIwdTRMY18yWmtLX2x0WDJMTEphWUp2WWFLSjVnUWdRWk5qck9mRFlJeDJiSkZZ?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-21T17:14:00+00:00"
+      "title": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdDJkZnNqLVhLMmNNQUM2dWRkZEY3WUpiNW81M2VVcnA2QU9obmU0QmF3RjRzWTFld0NQTEpkcVhVQzZmNkVUcFZxZWhuWG81Mlo0Rk14WjFBUENxNFY4UVh5c1BRTVhKTzZEdlk3eG9JRXY5ejctUXZfbXdIQ1dzdHFZckp3QjIxXzZrYmVZR2NjenBtOFM5WTNTQ09iYncxNTNDU2VaNWZsLXdVRkplUzhVbw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-21T17:07:43+00:00"
     },
     {
-      "id": "hl-8cdc402c935d8391",
+      "id": "hl-6e27e109f9b1bbe9",
       "date": "2026-12-21",
-      "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
+      "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
       "source": "Tom's Hardware",
       "published_at": "2026-12-21T17:02:09+00:00"
@@ -72,17 +536,9 @@
       "published_at": "2026-12-21T16:47:53+00:00"
     },
     {
-      "id": "hl-36957bb1af267abf",
+      "id": "hl-3b343f90c7d0ace6",
       "date": "2026-12-21",
-      "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T16:30:38+00:00"
-    },
-    {
-      "id": "hl-08f8e04d8b6363dc",
-      "date": "2026-12-21",
-      "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
+      "title": "China warns of retaliation if Trump signs new export controls into law",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
       "source": "Tom's Hardware",
       "published_at": "2026-12-21T16:00:16+00:00"
@@ -94,6 +550,14 @@
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
       "source": "Tom's Hardware",
       "published_at": "2026-12-21T15:17:49+00:00"
+    },
+    {
+      "id": "hl-6130258aa5cdcb32",
+      "date": "2026-12-21",
+      "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2gzdjk1UVJDb25haHdENEFEV3U3N3ZRYkJGRzBROWVLV3JfUGs5YWRGd2NTaGJBanRSNzlENmpWclhKbHRERVdUQ1VHbjhtdHh2bEV4MlN3VG84UXc3SUpYakVOZHA3YThuR0FJQXI0ajBCZmlqeVQ1YnFnU3hiMVVlNVlSLWt0T3pQYmR3QQ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-21T15:13:00+00:00"
     },
     {
       "id": "hl-880606315dc5a8e3",
@@ -134,470 +598,6 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GdVZYOE9Mam52QkpGMC1TYlpRWG1UVTI3Nlk2NThOQS1keHVNWUl0UEVIcUkxczljd245VUlfR3lrMERMWWIteGdYclh5eHV4RzIwVGVoVi1GT0xZMG9CQjNnaHl2QlBJZkxHTjBBYWgtc3drQ1Jv?oc=5",
       "source": "日経",
       "published_at": "2026-12-21T15:00:00+00:00"
-    },
-    {
-      "id": "hl-158b090ee5056191",
-      "date": "2026-12-21",
-      "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T14:58:08+00:00"
-    },
-    {
-      "id": "hl-887ba02b62fe2c91",
-      "date": "2026-12-21",
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T13:58:45+00:00"
-    },
-    {
-      "id": "hl-7bfeafe831b78d09",
-      "date": "2026-12-21",
-      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHlad9IBowFBVV95cUxOU3dudlZVbjNmeW5KeEc1Y0ZoY3dORG9kRmxfejJDTXp1T3FKQXM5bWM0NFdwN3JYSGRQVTVlOVNyT2R4RDdMMG02aUVIX1BKZTMySFp1ek1lVmd3WVZ3ZldJekxGSlA2MXczX1VJdFJYOUdNaDRGOGFDQThMWnhIdXZLSXRFMnF5SE9hcm0xbkRPM2FMenN4YkJYSi1lT2tHZldZ?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-21T13:45:01+00:00"
-    },
-    {
-      "id": "hl-808d70d09af79b0b",
-      "date": "2026-12-21",
-      "title": "Businesses Race to Get Ahead of Encryption-Cracking AI",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmZjMkpvcFZXejJXZkx0b202UHBkMUJNMnlZU1dpVlJLLXN2X2pid2RBbUlKSmhGNzJ5bkpKclFwSmFwaEJuUDdsd0FYZXhyS05IYlNsX01DRE1RYm44SEdTRlpxMTREZS14amExSTRWX245c2d3bXFSNDJQdGZpZGpBU3lDazZZUU81X0Y5NXFkOFVGUnZfM0phUQ?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-21T13:36:00+00:00"
-    },
-    {
-      "id": "hl-b4908ca51de77a4e",
-      "date": "2026-12-21",
-      "title": "How a new US bill aims to limit chip access for China's AI giants",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T13:30:13+00:00"
-    },
-    {
-      "id": "hl-486fe43c84b390a1",
-      "date": "2026-12-21",
-      "title": "Despite going 'all in' on AI and testing a vibe-coded launcher, Epic Games bans AI models from training on its games",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-21T13:20:00+00:00"
-    },
-    {
-      "id": "hl-293da401f06774d7",
-      "date": "2026-12-21",
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-21T12:57:20+00:00"
-    },
-    {
-      "id": "hl-c9c4a9d4d27c1966",
-      "date": "2026-12-21",
-      "title": "画像 | あぁついに〈AI半導体株バブル〉が完全に崩壊し始めた…その証拠はキオクシアよりも､あの優良株の暴落だ",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nY2NkUHQtTGFPVFBjOFRmVTYwRzhzdHJQNUlKdFc5RWRvMWEyYVhzQmxXRWVsQUs1bHF4LXNsd3JzRDVFVmVKUUQ1a3BQZXViTjhFZmlVUQ?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-21T12:38:47+00:00"
-    },
-    {
-      "id": "hl-e84f868f525b0be4",
-      "date": "2026-12-21",
-      "title": "U.S. Senate passes overnight chip export control package targeting China",
-      "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-21T11:20:00+00:00"
-    },
-    {
-      "id": "hl-2b96316d5397c9bb",
-      "date": "2026-12-21",
-      "title": "Opinion | Timothée Chalamet Is Misaligned on AI",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd3RMUUwyM2lGdlEwZHpfajY1ZGJZTFFleHEzUFpmMm5mWXRjbngzd1dfZkhMS2VMNTFXcFBLR3o3M0pwaTVuTzRTUmZ3azQ2aHhCV2ZqT3g3cWVtbFJxUFZxeVNCTzNBelJNdkZwOHRLQ19NS181MnRCdkFNZUFPeFB1MXd0WkxMVXVDUC1KdXpJVDlm?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-21T11:14:00+00:00"
-    },
-    {
-      "id": "hl-3b12cb06a702d5f0",
-      "date": "2026-12-21",
-      "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rd2xLSk5qeE9rc0V1bV9Pdl9aMkJGd3dVNGtNM1RseWFYTkpPd2VVU0RuQ09uNXlJTVZrcTk0MW8xZWxTTGdsSmJJM2Z5Zkc1S3FnWHpMT1E4azNNeVJIVkZMbWJ3WHh0SmFKM1p0UDdWNFh6T3VxSHZR0gF_QVVfeXFMTkI5RVJSMkpuTXI0cTU5M095QzJhSmJtYUF3MHRqdzczMDlhZmJsR0hYeTllX1JOTEtSbDdyNDRjTWlFbTZyVi15eGk2WUVuUmJVSzQ1UHRoN01HTWU5R08wdGYzVE4wMjBfeXhZZksyME5xQ1hFNF9hRl9rQl9Saw?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-21T11:10:02+00:00"
-    },
-    {
-      "id": "hl-7221f43e87272640",
-      "date": "2026-12-21",
-      "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-21T11:00:00+00:00"
-    },
-    {
-      "id": "hl-6c8d2d666133b3da",
-      "date": "2026-12-21",
-      "title": "AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjVUNEwzZ0ZKM1NZRWdGN2d6UXpxNjBQVDJueFNPVXlydTVuQldTMWJGSGM1VDRHNUZMYTVvSnVCSXk1OWpicnhLMnRQU3VSZXYxeXptX2doZTdYSW1CWldJMkI2d2o1M0ozeklFcWNyekE5dnNsT3ZTZTNNODlsSzlEc0x0RVJqVm0yQjVzRWVvVjdCdV9lcHhoMFpUamM?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-21T10:54:00+00:00"
-    },
-    {
-      "id": "hl-b70c845355260d52",
-      "date": "2026-12-21",
-      "title": "データセンター向け電力「5年後に原発15基分」 政府のパワーGX戦略",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaM0hSYV83TTFra2tLU25hMGxQQUZzSFdjUEZaOGtWWlBOTkp0REYzTEFWWTBkdjh0Q05IejJmbTZkT3pzUkhPY1B6LVdCYVZ6RlM5clhxeVV6RkJyUjJsYXN6YjUzUGpOcWZFXw?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-21T10:01:22+00:00"
-    },
-    {
-      "id": "hl-745143aa4d4164bc",
-      "date": "2026-12-21",
-      "title": "冬ボーナス「3社に1社」100万円超、AI特需で増額業種8割 日経調査",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQUJfanh2RVVQR3d2WTl6OTF6bWhnMFRSTGxCTi03WWJUdWVJb2JXbTMwMk14Z0d5QW1IeHBaYlIyakppSXl1cUsyS2dFRFB0QlJzTEhXZ3c4aXdreVRZSkdKWng0eEhZRW1zZQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-21T09:00:00+00:00"
-    },
-    {
-      "id": "hl-41bcdc9fb8ac46f8",
-      "date": "2026-12-21",
-      "title": "コムチュア、アルテリックスとAI・データ活用分野でパートナー契約を締結",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZcFdvbkJIUEhkUGtOMDk0SngtTkpwdFVzaS0tRkNwVkMtSVR1bTFrcW9GQ0N1N0o1MUYwTGY5b2tDanhKeHgtZllUcE52dmxDYkRVN3puRFNoZUZNSHcxdzdHbFNfc09wYmRzSg?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-21T08:27:54+00:00"
-    },
-    {
-      "id": "hl-f3624bd424de9f8f",
-      "date": "2026-12-21",
-      "title": "Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFzQWJXVnYxdXpWMkFxMGhuRUNNVnpDVWc2QlV0RnB3aDNlMFRzY0FUWlkxTTJPeE83ZkJySTFNZlJOa0NkYkpVS2RaejdIaE5XaHdqN01yVnVkSzhuWlpzRUVvdUpnTFBnRS1LeUcyT0gxa1FqSjBxbTdKR19RWC1iZVgwaGZHQTBYYWxpQkYzRm5OUXYyRlZUbEc0Y2xpT3gyS0o0QnAwSGZl?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-21T07:40:00+00:00"
-    },
-    {
-      "id": "hl-2dda7a01ee5767b6",
-      "date": "2026-12-21",
-      "title": "Sakana AI・SB Intuitions・フィックスターズ・Preferred Networksと連携し、「ロリポップ！AIゲートウェイ byGMOペパボ」がAIモデル・推論サービスに順次対応",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SREwyQl9VOHM1TXh1cG8xbTVxeGNuYWc0Uk9pbVpDbUdqMi05VVc4R2NlcGN0U0NaeEtXN25mb25Da3c1THJDYktZSG5BRjVyajVRdWp1SVk?oc=5",
-      "source": "日刊工業",
-      "published_at": "2026-12-21T07:23:44+00:00"
-    },
-    {
-      "id": "hl-6c6052f501e9a693",
-      "date": "2026-12-21",
-      "title": "画像 | エヌビディアが出資するネオクラウド企業､資金難でアンソロピック向けデータセンターの建設を一時停止",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zQTNOQXdXRXhLRUhsN0Vkb3JrYlpKS0VFRUU2dzl3eC1MYm5KSm1UM3NEczd4bDRWNGN3RnVOT0VwY0V1M1FScmMtbnBJTVRieVpoSG1pbw?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-21T07:00:00+00:00"
-    },
-    {
-      "id": "hl-4a3ee96750a2893b",
-      "date": "2026-12-21",
-      "title": "大和ハウス、建物の施工にフィジカルAI ソフトバンクと共同開発",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aMVMwWlF6MFU1Qk5WakNWaGlzakxWTmNPU05ETGJZSVlrQ2tkV3VQN194cnY3WEhMVnJtek00YnBZbXdVNE1XVGdWMnk5dWZvdzFLU0F3SlViVi0zWDNlZE10cE9vb09CZ2xFXw?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-21T07:00:00+00:00"
-    },
-    {
-      "id": "hl-a30dd1bf4e692d8b",
-      "date": "2026-12-21",
-      "title": "AIショッピングとは 商品選びから決済まで代行",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0Y0tKcE9SNmdQVnU4Q2E5SF9oaWVYdTd4VVFFWjFlM210Zks5bW5FempCY2JOM0ZfZWFLUmpaVm5QNHRyRWNxMVN2TE5aYmhFSjFabms4SGZiNUdXRDc5YWxUcloxZDk2VDZlVQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-21T06:42:41+00:00"
-    },
-    {
-      "id": "hl-f62f65282c00a48f",
-      "date": "2026-12-21",
-      "title": "AI時代の新たなレジリエンス「止まらない社会」を支える新しい社会インフラ | 日本経済新聞 電子版特集（PR） - ps.nikkei.com",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxU3dzMmlaV1hHOElOMHd6b2FxaDM4cHhlVG1HbzJGdV9PSmxRakJ5bUhBUE54MDB2MElqRWVaTjRUQTgwdU13UUFma2tpdGxQWUE?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-21T06:31:57+00:00"
-    },
-    {
-      "id": "hl-e9f0cd925959e892",
-      "date": "2026-12-21",
-      "title": "今夜のNEXT AIに揺れた2026年、来年はどうなる？",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LZDZhajR5MnNJTHFPakJwSlZodDdJa0dqZUpndVNVN1ljRnBaRkxQU2x6U0kyR0EyZG5MakR5eV9vb3Y4ckNyMFE1a2o0XzJqSlJtb044MXloNmVnaWpSUzRtR1JwaGNmQlVFRQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-21T06:00:00+00:00"
-    },
-    {
-      "id": "hl-7c097f8732b76838",
-      "date": "2026-12-21",
-      "title": "韓国、政府主導でフィジカルAIデータ工場 ロボットが「家事見習い」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CTDFSYUhjOEZfbGpadjc4eElfU2tHRXdRczB4RHhuRnNBa1Z1STJPamo5WVpNUUU2OXJMOHJ6NWtNSVpaRFBXWDh2T1pUY0hxLXphR0VUbWo2YjU2V2hYbnAyTTJFRkt2bUhhRA?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-21T05:00:03+00:00"
-    },
-    {
-      "id": "hl-1be00f4180b15f75",
-      "date": "2026-12-21",
-      "title": "OpenAI faces harsher demands from lenders, FT reports",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T04:51:02+00:00"
-    },
-    {
-      "id": "hl-731e2f74f89abe8b",
-      "date": "2026-12-21",
-      "title": "Asian Equities Rise Amid Improved AI Sentiment",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVFNU2Y1QWdCS0M1SVd0emgzd05kTDBjbkN4YnZpMzdkbUhtcWdvOE85aXp6MFRtZ3BSOWk2M0d0NkFBdi1DR0pCbDItektLYjNGckFFcWZGNjZBYVNtMXhBMmk4Y0dERXdTTEpTYjQyVVlRY3Q0NzRGcXBrdE9pUmVCS2J2WUt0Wkttd3Jkb3kxUWR0T1cyclM2V2dHQ294QmRGUkxvNXpKT1ZjUks1b25aQWpLNWU4b3c?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-21T04:45:00+00:00"
-    },
-    {
-      "id": "hl-22a74a9c2b77f5cf",
-      "date": "2026-12-21",
-      "title": "リベラウェアが急騰､都庁舎でフィジカルAI実証実験実施 - 四季報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnZXJGMnp1M0lBVlZjX3NOTkpJNEhMcS1KME11UUdQbXV5UFAxcDA0TW5OdEdnYWpHQ2FBdnhuRVJ3SEpRTzdWU3VpZV9aZU5VNkttX21XMA?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-21T04:22:31+00:00"
-    },
-    {
-      "id": "hl-f2e8221fd4102cf8",
-      "date": "2026-12-21",
-      "title": "Cybersecurity can be a hedge within the AI trade: Javelin Wealth Management",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLV9CQzJyWjByREh0OXVJWjh5REIyeDBDR0djZUE3VkxnTExPbEt6eGFZbzR5RDZtc2VzWGVGUTRBMF9LR2lLU1dydklDNGNUaGl6QU9ZNFV3RkpEMEVlNnJ6c3Z6dWxxS2J0WmZ1d0plMlFPSGtZOG9pNjB6NGR1SmRzS0RHekhDZUlGT0JMRkJaZUZHNzRIX0MtbFQ0SzJ4MG9NTVp4d3ZZUQ?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-21T02:52:00+00:00"
-    },
-    {
-      "id": "hl-aa69b66a5683cae7",
-      "date": "2026-12-21",
-      "title": "地下水利用を届け出制に 国交省検討、データセンター需要にらむ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUV2ZMNjhrLUp2R0pUaDc3eTZsVkk4aUp6OFFiTXZPR3VUcmcwdmtDQWZTYTgzZDhiUWx0cWpqd3lhaThNazg0UlVMNWtnX2sxS244aEEyTjE0N3ppbWFwQllfVVFHemxoRHd2OA?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-21T02:00:00+00:00"
-    },
-    {
-      "id": "hl-34d9bf1002e020de",
-      "date": "2026-12-21",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-21T01:20:00+00:00"
-    },
-    {
-      "id": "hl-fea65bf2762645f5",
-      "date": "2026-12-20",
-      "title": "ニデック･監査意見はまたも｢不表明｣…それでも｢AI特需｣で業績改善･株価は上昇､株式市場は異常慣れ？",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mNGExZy1pM0tzZU9jMHBrbnZiWU1DV1NlYzR2UndreHQ2X2J2VFQyT09IU3RheVJsZHdyTmhWTmZ3d284NW00TFJwTmRaX2NOQ2l3VG5TSlA3am8?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-20T21:00:00+00:00"
-    },
-    {
-      "id": "hl-ede42fc440886874",
-      "date": "2026-12-20",
-      "title": "AIデータセンターの｢排熱｣問題対策で注目の\"業績好調\"銘柄 - 四季報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4eWZ5c2VsSXd4RzU0RTRqZUswOFRlSFN4WlpPdGJ1SHYxVVlEWWROX05RQ3B5eXFocU5hM0RqLUN6cXQwb1h6N296cTFNLVhzUmRKTE5UYw?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-20T21:00:00+00:00"
-    },
-    {
-      "id": "hl-97ec8f8907bc5f35",
-      "date": "2026-12-20",
-      "title": "ニデック･監査意見はまたも｢不表明｣…それでも｢AI特需｣で業績改善･株価は上昇､株式市場は異常慣れ？",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LeUpyZ2F5UzRrRGJUUnBqclpmbXZrYjExdWwwa0tiOTctLU9lVGZiRl9rclJzd21TUlJRQk1IVFluV2FtT0xMNTVxdnFEWFgxcnVlZHhXREJOQngzZGRV?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-20T21:00:00+00:00"
-    },
-    {
-      "id": "hl-8a0e435652c5c3c3",
-      "date": "2026-12-20",
-      "title": "AI需要爆発で27年も半導体の勢い続くか､エヌビディアなど火種も､イビデン社長はパッケージ基板需要の年率20%増を予想",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RekE3RlRTSFAzbDNGUXlrNjF5RXhleGFhNnpKR1FoTF9ocWljTGlRblNfYmw5UlN6TkFwLXo0UTZEZldLZGtuMUJuci0xSEJabVFwX056aEpvZ0E?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-20T20:30:00+00:00"
-    },
-    {
-      "id": "hl-513da62e69871d40",
-      "date": "2026-12-20",
-      "title": "AI需要爆発で27年も半導体の勢い続くか､エヌビディアなど火種も､イビデン社長はパッケージ基板需要の年率20%増を予想",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zOFJlTTJHUnZjdEhRVE9LUnBncU4ycDBJOU9fTzA4b0hQcWVQMHNnRHlUaC1pUFFiOEhaQmQwZzhROUh3c2F3ZW5IYVRkMk14UXZCZ1NOaDlDRHptbktB?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-20T20:30:00+00:00"
-    },
-    {
-      "id": "hl-5adf926f6674a102",
-      "date": "2026-12-20",
-      "title": "イオレ、AIでサイバー攻撃再現 脆弱性診断テスト提供へ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYTmkxM3p3UjRFU1NDcFhHM1hicVBhVEZhMjZLMVBvQngxNjdia2tybVVmV3VLaUdXSUFBc0pXb3oybFV0ZUpQM1lFS2xrWTl1aGtfQTRoQTJmeXZTWDlUcFZWekFsWFltQnI2dA?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-20T20:00:00+00:00"
-    },
-    {
-      "id": "hl-50fd2630becbd4cf",
-      "date": "2026-12-20",
-      "title": "冷めたAI相場の熱狂 強さ問われる経済圏、視線は導入企業へ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sQklrWGFPbkxzVV9JeUc3QTNxdDNFOEVzT1dqcFBPSlRvNFd0MXV2WnJSTWxtUjlVckR0TkdzdVE2U3V3YW04NmF2M2VpTlBuN1ZfTTZPR1VxWHBXbUpDODF4NklGSzRNQ3FmYw?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-20T20:00:00+00:00"
-    },
-    {
-      "id": "hl-3e3b845de7ef692c",
-      "date": "2026-12-20",
-      "title": "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5icGxwRUdyQXhVRC0xOV94NjZybzlkM1U4VDBkUXhnUEtpV3dGRk5PY3B1M0Y0WXNKTzhjY0NWRUtoT2ZFNC1GQkMzN0xBamhLMzliQ3FfWWJlemVYYmNNbmtFcnUySVNGRkdBbw?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-20T20:00:00+00:00"
-    },
-    {
-      "id": "hl-b2a73a9fc6228c65",
-      "date": "2026-12-20",
-      "title": "ネオクラウドとは AI投資の新たな担い手、資金繰り警戒は続く",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NUXNzYXJmcl94dWNJNVotTURNVi1iY2NLZHc1TVA0OXVfcUcxV0U4eU5Dcm56LUFTWVB0ZjFpSWFNbzRvMjNsbmd4d3JLWTZyVXlpVVBzbzA0SWQtbk1GSnVYeERuSW5zdWV5Ng?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-20T19:00:00+00:00"
-    },
-    {
-      "id": "hl-1f87b4a3b4f5e428",
-      "date": "2026-12-20",
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-20T17:39:54+00:00"
-    },
-    {
-      "id": "hl-36b4ad2df5408568",
-      "date": "2026-12-20",
-      "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-20T15:45:00+00:00"
-    },
-    {
-      "id": "hl-5d92e83d20162c5e",
-      "date": "2026-12-20",
-      "title": "Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-20T15:10:00+00:00"
-    },
-    {
-      "id": "hl-ca9343fe2db0764a",
-      "date": "2026-12-20",
-      "title": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-20T12:50:00+00:00"
-    },
-    {
-      "id": "hl-8ebbe5b2c4cbc6ec",
-      "date": "2026-12-20",
-      "title": "Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLVhfSHM4dEJ3TEJFOE9OUGM1WUF3WkJfWG1qVG1DRjJ3cHNHSXNoTHhSMWUtU0Z3R3R2WFZyZlZIRWcxblhsYW5ZbnpwZ3BWRDRtc25MYzltWWk2cU9hOXU0dlpKNmpSTlBKVXVZLXpEN0pKV01PaC1keF9uTnFGSHlMQjNjQ3hBZ0lsYy13ZHE5MkZGb3ZxRy1ZOGktQXVuOUQ0TFVKSTg1UQ?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-20T10:30:00+00:00"
-    },
-    {
-      "id": "hl-e1f0e0b2435a045f",
-      "date": "2026-12-20",
-      "title": "中国「AIの分断に反対」 新組織始動、米国と国際秩序の主導権争う",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TMlk2Q19GT0ZpZEc0RHZueWVVVDhXMlFnRTdyTXN1aUZEZlZ6YTdPMXNrcmZOalJTN0FBb2V3RjNiNkoxWldoMmVWc2VXRkpkYXlEY1g0dW9uUm5OTUt2NS1GRmh2NjRXaFFzSA?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-20T06:21:19+00:00"
-    },
-    {
-      "id": "hl-740c1ca9ac835f07",
-      "date": "2026-12-20",
-      "title": "AIデータセンターエフェクト - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdkdGSHRKMWJ1VzFQNnlaUTBwSzlDRHQtel9oTDdqY0tWMmI5UTQwSGxaZGFjMldrN09DMDZPTHJoYkx5cHo0bEV3SjB6WHdrZkVpYkJpTktoQ3FDSVlTMWpHdF9NTzBROTBtb3c5TW1FenZiM0V5S2RMeUJvTzJacUxyczhFaGpIWlo5WGxmR19WdnNBQ1laSElEQWRiZ052VGUyTVBSWUpCS3pBQUk2LXJIWmxZTnlkUlI3bnRoWU4xTEIz?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-20T03:23:54+00:00"
-    },
-    {
-      "id": "hl-0523804f971d7eae",
-      "date": "2026-12-20",
-      "title": "モノタロウ、顧客はAIエージェント 変わるサイバー空間の「人間中心」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tMC02R21EbjF3ZEMwa2hQNWR1VWotc0lISUtzREdycnBacUNkd2F5eVMyZ1BxUFVsb3ZtZ2didzA3Q25NSzZwdVVvSlJfdEpNR1JYc2t5QnEzS2hnOTBMbi1jSUREUlZDdEdidQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-20T02:30:00+00:00"
-    },
-    {
-      "id": "hl-6293b9fdb88dae52",
-      "date": "2026-12-20",
-      "title": "AIバブルは終わり4つのデフレを残す 世界恐慌が伝える悲劇の始まり",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51aDFRRFM0dHpjVGhndHZqWWlGRFQ5TXpZYTFNc1RCeXY1Nng0RzVpX1h5MlNmMFFfYWlQM2ZnWmtqNnM1TEU5NDlZaGoySjdTXzhsbEs5dXNGVVp5Y3J6NV9sQXdNdkpqWlBaeg?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-20T02:00:00+00:00"
-    },
-    {
-      "id": "hl-663fd5e88a097007",
-      "date": "2026-12-19",
-      "title": "AI電力、事業者負担が世界に拡大 豪州は再エネ調達など義務付け",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CdlJqaHRldmhOUG10R29QdF9ldHFMVmwwY1RnN05JWjlvX1NIR2ZLVS1UOWZ1R0hvaUZ0Y01GOUxhZ3BVcXpWWnU1aGxtQU1RdGRnU3dEZ1lKVF9aU1lWWE5LTjB1SU5QX2daNQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-19T22:00:00+00:00"
-    },
-    {
-      "id": "hl-00cc937bea074e28",
-      "date": "2026-12-19",
-      "title": "画像 | 《Claudeに月3万円超課金》でわかった｢AIがよくやる間違い方｣2パターン 非エンジニアのライターが2年使い倒した実感",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45MlFIei1SQkhVMTNJUzlfc280X041bEUyazYwS25UajJuaS1CYzgzN1lGazhNSlU4MFhZdGlfZ0dFR25WZ0xOeTM3QzhTTmg0Uk1DN3I1Z2VzRDBIcnc?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-19T21:30:00+00:00"
-    },
-    {
-      "id": "hl-43fcf74025448d35",
-      "date": "2026-12-19",
-      "title": "フィジカルAIでもNVIDIA 独走状態を強化する新たな一手",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CRlBiY3lrWlpEM2U1M3BYYVFjVFBHUkJ2M2lmUEFSaGpBaWhWcllzMFQxZm1iOW1ydnpvaDdoelA4LU44WFZSLWNIN2dRanV1NFV1N1NaXzc0dDBzeXZ4TTJCS3MtdlJBNUM1Mg?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-19T20:00:00+00:00"
-    },
-    {
-      "id": "hl-ae71371cd5f64017",
-      "date": "2026-12-19",
-      "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-19T15:50:00+00:00"
-    },
-    {
-      "id": "hl-897cb448be7f00e9",
-      "date": "2026-12-19",
-      "title": "We’re Finally Seeing a Desire for National AI Regulation",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-19T15:00:00+00:00"
-    },
-    {
-      "id": "hl-c32008b70cc76ea1",
-      "date": "2026-12-19",
-      "title": "PODCAST: Luigi Mangione, Rubio moves to deport Somali refugees and AI squeezes young workers",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlh1T2RYc3VsTzdIVTkwbnF4anItelhMSjQ4cjhRTjBoanFLS2poY0daY3lkbVppQ0tKWjdxWDdaUHVsZm1TS2J3LU9yZnRkczNvZkNEM3BDVnVrTllMTFJIY2hXdG44eWhiOEVianJiYU9pOUgyNE9zU1hma2tMVWJaLWN3U0s0c1p5RGRhNDc2NlhxLXQ0c2Q0STg3U3c4U0lxd0FneWF5UUM0U3l5NDhMV3JwZGsxWXgwQg?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-19T14:19:00+00:00"
-    },
-    {
-      "id": "hl-cc666ac2814fcae3",
-      "date": "2026-12-19",
-      "title": "Dune II 3D remake expands game footprint from four to 5,000 floppy disks",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/dune-ii-3d-remake-expands-game-footprint-from-four-to-5-000-floppy-disks-thankfully-dune-20k-is-actually-a-free-7-7gb-zip-download-with-no-diskettes-required",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-19T14:00:00+00:00"
-    },
-    {
-      "id": "hl-5e77e3b9fd86c92d",
-      "date": "2026-12-19",
-      "title": "AI anxiety moves from layoff worries to existential fears",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0lnbURHRUVkb0xsczAzN1VPNU93NGZwY3hNYWdVNDZ4NUtfaFRHbjgyNkUwaUl3cHVVbDVxUnJ4aVJhR2tHVkVHVWRYMjhFVldtZmNBZ0NXRUtxQ283dW0yRmdYdTZNelctMS1ET2Fka1ZFREFRb3BvUGdjNHIxT3VvY2hFcU1DeTdpSjBBNHhhX241N1NkbmVFTjRSeEtvbkh6bVpCaHM4MXVxS0RnYXJSX0lldzdLcUx2QmFR?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-19T08:00:00+00:00"
-    },
-    {
-      "id": "hl-eb5e17aa817a7520",
-      "date": "2026-12-19",
-      "title": "Anthropic expands Claude safeguards on AI research",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaW9jTWhDclE2UEZEMG1wRE55ZnowT2tLdXplTVBnVzBsVExkOF8wQVREWUI1ME53UFJodk1HdS1VaWVfNGNSRkZNRFlISGYzMjcyRVlxVFB5azlCN054N3lvUmVLNTdsaW1TTUhzQU5hTmR5dmZWSjZISVlaX000MV9vRkpWSkJyVTVxS2Z2bHrSAZYBQVVfeXFMTjd2Z3JQMGp4UHJoMlp5dm14bFU0d0xUcV9OLTNwRGtjVUtRaEVHVGZhMnNQa0RyLVVXZVZmMzVRUGM4ZHNjck9mY2pqUUUyNGIweWdkTWJ1cHJvT2NLbW5NQzFTd0ZmNHRoc3ZSbVNMdnl6RUdHaFhYQmQtM2R0MkoxWFF4SEZYdGx2NEJjd0dUNWdPRldB?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-19T07:32:09+00:00"
-    },
-    {
-      "id": "hl-6e7f35b3399b3b42",
-      "date": "2026-12-19",
-      "title": "Insight: Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-19T07:03:00+00:00"
     }
   ]
 }
