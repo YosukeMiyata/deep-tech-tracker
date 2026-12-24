@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-23T17:08:07.545016+00:00",
+  "fetched_at": "2026-12-24T17:06:39.639666+00:00",
   "theme": "nuclear",
   "sources": [
     "日経",
@@ -12,15 +12,39 @@
     "東洋経済"
   ],
   "fetch_notes": [
-    "日経: 15件",
+    "日経: 14件",
     "Bloomberg: 5件",
-    "Reuters: 9件",
+    "Reuters: 10件",
     "CNBC: 2件",
-    "WSJ: 11件",
-    "日刊工業: 3件",
-    "東洋経済: 3件"
+    "WSJ: 8件",
+    "日刊工業: 4件",
+    "東洋経済: 1件"
   ],
   "items": [
+    {
+      "id": "hl-d55f8fa88f7829e7",
+      "date": "2026-12-24",
+      "title": "東京電力、柏崎刈羽原発7号機の再稼働に必要な施設の工事再開",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YWElnUXd3WWxQMF83Rzh5QmdQM2IzT3BwR2twaEhvcXJaczVhczNQNThOWFBXUmw0UGI0SHdRZ294ZS0zczVGT3Y1U1BGYUZLR1NUSlo2ZjVfSVdmOWx2eW1hMWNfYzVQMGRSeQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-24T06:00:00+00:00"
+    },
+    {
+      "id": "hl-943700a5a6db4bbe",
+      "date": "2026-12-23",
+      "title": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGxUQVNnNUZqU1BoVHd4Z1k0d0JpOExLbzBkZmF0VWU2Wmp0MTRFeE51MVBuN0ZpbzVwMVkxbWlxQ0Y4WHYxYW5NQVdOLWt5RDFOSm54aXdCYm4wNkF4T2wxMG5vQWZweTl4RlZWbFhZbURhbjgyS1ExNGlZQVc1UXo4ejVQVUk2MlNQa2NrR04tQ3M0ZXJma0VRZk05N2V6YnkyeVVFZlp0Q19SdEhwS0tmOE9VQ1I2eU5yNklaRVF5TktyZEE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-23T23:38:08+00:00"
+    },
+    {
+      "id": "hl-2498e9307e38790c",
+      "date": "2026-12-23",
+      "title": "検証2026／原発再稼働見通せず 中部電、不正再発防止へ",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jMG93V2o2RFcxTm4zemJPdlhVZVoxd0RwUWxyb04yNi1CcDA0NVBJN245eXlGcGZPdUxLWjd2dWJlNlJpQ1dnM0NDOWd6enVMRW90T2NuMGc?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-23T20:00:00+00:00"
+    },
     {
       "id": "hl-b67e8a506f5f23e2",
       "date": "2026-12-23",
@@ -30,12 +54,28 @@
       "published_at": "2026-12-23T12:09:00+00:00"
     },
     {
+      "id": "hl-e013ad4f3b73a252",
+      "date": "2026-12-23",
+      "title": "ONE Nuclear Energy Inc. (ONEN) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55SXNjckNjbms4SEhQR2Ytb3YtaGN0NHg3R2w1eGxnVnM3VUtfU2RqTUFYY2hPOXoyNFJ6QXFsa3RBV2FnT1MyaWVKaUQ2eURRaFQ3cEN4MWlVaVhyMWVzTjI2akE5TTFRQkxnMGdjb3AxVWdOUVdNRUNFR1I5V1U?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-23T11:51:00+00:00"
+    },
+    {
       "id": "hl-99d5506ef66f3675",
       "date": "2026-12-23",
       "title": "東北電力とフランス電力公社、原子力分野で協定 発電所保守などで連携",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UcFB4OENrY0lESGRyZElWQVFkV2U4QUZFT09KeTQ5NzFhZkFib1M3U2ZsRWdiT1N0TUxQcnYxRjBEUUJwV3JjN2Q0WDlsSDRQMjVYY1liS2lrbEFxUzNIWXVEekZjZEwwalBVYQ?oc=5",
       "source": "日経",
       "published_at": "2026-12-23T07:45:23+00:00"
+    },
+    {
+      "id": "hl-9db5babb38f1f79f",
+      "date": "2026-12-23",
+      "title": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXVFVzFZOXJMUEt6VnFoaUVMVHB6UEQ5a2UyVXFPNnNyZjNSUFNPdVJkdzhTVFhtQkVOR1VKeHJKQ1MzSjhteDFxZUNrTkY4YThqTUZUZE1WYW9PVjZsa1FVQzlqOHY1R3Fxc1NRQjlvOHhuS2VrUF9HWkViVHRacGplOFA3ZDF3NDBYOFZveDJncWJxd1dYYktWaEJRd3U4UVM3cUN0WmNmV0pwbXgw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-23T04:47:00+00:00"
     },
     {
       "id": "hl-98c62725cb22d08a",
@@ -52,14 +92,6 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TVFZ4QTFDWUNrSmN6VFJxLTI0M3oyY3RNbE5Mdk9NVmxYdWd6TUlrbkstSTNxRUNtc3dpUXBPb1ppT3Q1X2F1SzFlSkQ4UWlFWE1JeFpZa19sd2I4TG9mbnpjdmd3ZFNwYVE?oc=5",
       "source": "日経",
       "published_at": "2026-12-23T02:00:00+00:00"
-    },
-    {
-      "id": "hl-5499d971a1860d64",
-      "date": "2026-12-23",
-      "title": "Eagle Nuclear Energy Corp. (NUCL) Financials - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YY2wwSjBKTGJFMkJFdVZvNXF6QzRWaF9UMi04Qk1QeFY1RnplbFkwT2tLMHprY0ZJUW1YaGhVc2pIaUdYb1RfUTVEc3NZcVBpWmsyN3V4aWNhRUx0ZUp1d0FQWWR5YjhLLXNqVnpoY2tXcm9jWTZidmVTMlNIMEk?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-23T00:30:00+00:00"
     },
     {
       "id": "hl-904169f51dd63d9a",
@@ -142,14 +174,6 @@
       "published_at": "2026-12-21T20:00:00+00:00"
     },
     {
-      "id": "hl-0cd8e0f4542ef90b",
-      "date": "2026-12-21",
-      "title": "ONE Nuclear Energy Inc. (ONEN) Financials - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYNF9vRDJlNzc4VDZOR3dsaUJNcXZvbnNmaDc1MFUtT2xzT1FOVm1fVnFsbTRVRmhnSXZ3N25NcjJnVlFzSWpVSmVhTkZ1V25Hc1hlR2xobloyUTgtMjlmVlZHRk0yUVZzempWbTVnalRZejFTYThINklB?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-21T17:27:00+00:00"
-    },
-    {
       "id": "hl-55fbfcd1cfe563d4",
       "date": "2026-12-21",
       "title": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
@@ -214,6 +238,14 @@
       "published_at": "2026-12-20T01:00:00+00:00"
     },
     {
+      "id": "hl-f218730e1e88efed",
+      "date": "2026-12-19",
+      "title": "Eagle Nuclear Energy Corp. (NUCL) Historical Prices - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1Nkh2cjNPckVQMVM0VHMyQ0Nsd2ptYURKa3pUbnBzVS1sUmk1NVpFTXNncVJtaHlaSC1qNzdMR2JaTzdvSl9WYU5PUDU1YUhlY0FBZXdrTC1PTmRGM3ZsaFJIS1JmcUUwODBBZQ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-19T22:59:48+00:00"
+    },
+    {
       "id": "hl-af3fd8d1d6e25f10",
       "date": "2026-12-19",
       "title": "Uranium crunch to hit nuclear boom 'no matter what' | The Exchange",
@@ -236,14 +268,6 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1M1SXYwQkx3RmlhY3gwYXMzY2g0ZXR2TjRhbWxxVkpnSlZpUW5LTlhBSjc3UmRwSEZCc1VtQVRZeFQxSGh0VC11Z05rNmNtRjM5b05fTzFRZHBCM0ZCY3o1RG1iTkZjS2JDdUtsSG96cl9FNnZUal9VT1dZcXZxck1zd0JGcGhBc3E3UW5GZ0o1emRoNGR6QmI5bWtnQWR4LXFUaDkwa2hnM2Y4UXpB?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-12-19T02:29:00+00:00"
-    },
-    {
-      "id": "hl-9a0a45f2e8cdb54f",
-      "date": "2026-12-18",
-      "title": "NuScale Power Corp. (SMR) Stock Price Today - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYUzNXQktmRzVMM1RNRy1PcXNmVHQ0MHlNS1pZZ3RBa1NIN2hmQnNQaG5XOUR4TWxmZ01haWhpUGxvazh5cTJXcUJRdmdHQlNDeG5j?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-18T21:05:00+00:00"
     },
     {
       "id": "hl-874c926d97427d07",
@@ -340,46 +364,6 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Tc045X1Y1S1prZV9HUm5pLUdvWmQ1QXhpV2s0NFpFZVAySjA2TUQxdGNVZURZV09zSzBTaWkwcWdQQ3c1c0xuLVdPRUh1QmJrOFM1bTVXM2thV2ZQcnRmZGxZTXE4OVdrbkc1VUJTdVR3aEw3M19mTmlKeko?oc=5",
       "source": "WSJ",
       "published_at": "2026-12-17T22:30:00+00:00"
-    },
-    {
-      "id": "hl-b03ca9e24d4ba389",
-      "date": "2026-12-17",
-      "title": "ヘプバーンのブロマイド 原子力規制委員会委員長・山中伸介",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lSDItYVBnaGF3YzFlaEFYZkhlN2dULWdnYVdFUTdoeHZJUDJEWW82OHlzMUpXdDdqMHhSdl9iY1hkT3NOampLeUdIckVZRTdxbzVzNmU5Wno0akxHOTdJOGhITEFnLWtVTTVyVw?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "id": "hl-2c168fdff392cba0",
-      "date": "2026-12-17",
-      "title": "Eagle Nuclear Energy Corp. (NUCL) Historical Prices - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xdER1am95Sjd6aFk3Y0ZSWUFHYUZGM0VFNFZrd3ktSGdhSlMySWNCU0xib0toMTFWTkd2OWRnUGZsNmFXZllvS1dnSFNXV1RJQ2tsT3NQWHpVZC04SDhwZEhnMGJHRFVhVjFlTGNtRER1ZTZUdVpLZFFCMXJDRzA?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-17T15:35:00+00:00"
-    },
-    {
-      "id": "hl-61e9ec12d2ae6e23",
-      "date": "2026-12-17",
-      "title": "Kremlin Polls Russians on Attitude to Nuclear Weapons Use",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1NCbGVZd0hValhBeFQwVXVjemU0WW1BRXplVEljODRxOVRVeTkwZUFmOGVkQzltS2Y3WklTSDV3SUY0YU1oUDI1U3FyQmlwMkJwaVFGR3E1bEMzTnpkUWduSVZKMk1qbDFDcmlrT3VCaFFQelFabWJZWTJBck51ZVFTbUxRaXJ0QXdJWGFKM1FMTlhKNWhIQmZTUlBkQ21ORDlJYXVldzhzLVE?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-17T15:13:33+00:00"
-    },
-    {
-      "id": "hl-3c9ede0cc0852ffe",
-      "date": "2026-12-17",
-      "title": "北海道電力の泊原発、審査会合終了へ 再稼働時期が焦点",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10MGxtQ1NGanc2UWZpdkktLTJ2c3lvQTZIVzc5eHpad0I3WV9rbDNJX0tnVDc3amN4Q2V6R1picmVYeU5URkJ3WTdDdTJfUWRTMWRtdDF5MXc3ekRGNHZrYk96V0hCVkoxZG9heQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-17T07:55:21+00:00"
-    },
-    {
-      "id": "hl-a4107044ef684e71",
-      "date": "2026-12-16",
-      "title": "Cost of Sentinel Nuclear-Armed Missile Has More Than Doubled, Air Force Says",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHI3MDE0RHgxVlpyUXh1Wld0TmZkSklCZkF5eHFqdFg4TWRlSnVOYUNWV1d5MXh2R1duaGNmcTh3ZWZTZEw3UmxndEhGd19qSm5GQzh4UGdBeDdmTXFPWUppbWZrVGc0VlhoQXhlVVRoMzJ3VUVhSHVabk51M2hqeFZ5VE5xMjFmdGViTEM3cFVvSzZKdk10eEQzZ2IzNVRTeWd6eHltZVB1bEJ2NWZyNjVGYmZzRXE3WXdLamw3ZEV2dXZrRzR2aURXaw?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-16T20:54:00+00:00"
     }
   ]
 }
