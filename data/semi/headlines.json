@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-28T20:37:50.285568+00:00",
+  "fetched_at": "2026-12-29T17:48:12.109549+00:00",
   "theme": "semi",
   "sources": [
     "日経",
@@ -18,25 +18,361 @@
     "Tom's Hardware"
   ],
   "fetch_notes": [
-    "日経: 70件",
-    "Bloomberg: 44件",
-    "Reuters: 24件",
-    "CNBC: 24件",
-    "WSJ: 47件",
+    "日経: 71件",
+    "Bloomberg: 36件",
+    "Reuters: 16件",
+    "CNBC: 18件",
+    "WSJ: 38件",
     "日刊工業: 3件",
-    "東洋経済: 16件",
+    "東洋経済: 18件",
     "日経xTECH: 7件",
     "ITmedia: 15件",
     "EE Times Japan: 20件",
-    "DigiTimes: 22件",
+    "DigiTimes: 16件",
     "SemiEngineering: 10件",
     "Tom's Hardware: 50件"
   ],
   "items": [
     {
-      "id": "hl-181df0924ded2865",
+      "id": "hl-0bd3e4df12d71f7a",
+      "date": "2026-12-29",
+      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T17:14:07+00:00"
+    },
+    {
+      "id": "hl-f65a011788a14034",
+      "date": "2026-12-29",
+      "title": "Options Action: Bullish action in memory, chips",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3dCRlpxSnNLUWJDV0ljVVlqTzhBLUkxbUZBMDdCZXFLYm8xNVVSbF9HSW5YWDRLTlM3ME4yMlVkZm9seWNLNU5WX2Q1bFJ2YnBobkdqYVJYSEZJaVMyZzY3VW5PT21YQVBWRjBFd1FucVFWSWVWbmNDV0tVdXBSN3h3QVhTUEVGM0JndzNSbFgzdw?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-29T16:16:40+00:00"
+    },
+    {
+      "id": "hl-474c81e1c0883960",
+      "date": "2026-12-29",
+      "title": "ｉシェアーズ 日本株 半導体メーカー トップ １０ ＥＴＦ （ＭＳＣＩ）[690A] : 株価 : スマートチャートプラス : 日経電子版",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iSDkzM0JFV3gzakVtZVBjbHRIRWJ1Y2c2dUd0REFMcG93dnVEOVd0eVNUTjNYaXM2aUs5d3ZidVVRRXNjMEhaaDI0VjI0cHVYSVhEbnAzUQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T10:20:05+00:00"
+    },
+    {
+      "id": "hl-7053130e07fcb815",
+      "date": "2026-12-29",
+      "title": "Moore Threads estimates US-China AI compute gap at 7x, unveils new GPUs",
+      "url": "https://www.digitimes.com/news/a20261229PD229/moore-threads-gpu-2026.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T09:08:51+00:00"
+    },
+    {
+      "id": "hl-baa333eaafe34995",
+      "date": "2026-12-29",
+      "title": "Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks",
+      "url": "https://www.digitimes.com/news/a20261229PD218/donald-trump-ic-taiwan-2026-equipment.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T08:59:00+00:00"
+    },
+    {
+      "id": "hl-7583d06cfdddefc4",
+      "date": "2026-12-29",
+      "title": "Semiconductor Engineering’s Top Tech Videos",
+      "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
+      "source": "SemiEngineering",
+      "published_at": "2026-12-29T08:01:00+00:00"
+    },
+    {
+      "id": "hl-fc778e6aa40300a4",
+      "date": "2026-12-29",
+      "title": "上海株大引け 3日ぶり反発 「国家隊」の買いに期待 半導体や銀行が高い",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJckpzODM4UnBOUXVCWW5wX2FtcnpyeHJHYWRLWXUtbS1aYk8tMUJkQ3daZmJjbnNLWFhaRU9oNklqQ093NkJwRHZNdzlFUGRYZ1BiVXcxZnhrem9KVDFFVVZSLTJnOVZ2RW1vRg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T07:20:09+00:00"
+    },
+    {
+      "id": "hl-91d73359a82d8cbc",
+      "date": "2026-12-29",
+      "title": "Moore Threads unveils S6000 GPU and 100,000-GPU cluster design, with new products yet to bring in revenue",
+      "url": "https://www.digitimes.com/news/a20261229VL218/moore-threads-design-gpu-revenue-training.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T07:12:46+00:00"
+    },
+    {
+      "id": "hl-4bdbb817c4d25e68",
+      "date": "2026-12-29",
+      "title": "Shanghai's 10-trillion-parameter AI dream runs into China's chip crunch",
+      "url": "https://www.digitimes.com/news/a20261229VL217/shanghai-2028-training-chips-2025.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T06:55:00+00:00"
+    },
+    {
+      "id": "hl-c57f1e64e42acfb8",
+      "date": "2026-12-29",
+      "title": "韓国株29日 反発 米半導体株高が波及 機関投資家と海外勢は売り",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DLWMwdGVDWG1xYktmV0NFdEx5cW0yUG9BTGpNZ3VhODFlNEc5eFg1YndlbVBEVGZfVVVHTUFNNU9mbXROTHFIRUVNbTY1THpfQXdsT083aWt3b3lFSVFxaVlVT05hY3ZsSFdsZQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T06:49:12+00:00"
+    },
+    {
+      "id": "hl-de267ce50650dc04",
+      "date": "2026-12-29",
+      "title": "Nvidia to launch 2T-parameter Nemotron model in 2027",
+      "url": "https://www.digitimes.com/news/a20261229PD224/2027-launch-flagship-efficiency.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T06:32:36+00:00"
+    },
+    {
+      "id": "hl-1bf3da925bf42e6c",
+      "date": "2026-12-29",
+      "title": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlrcmhyTXVzdHV5cWRiQm5jaFR1NThtdFl2M20tdjBPRFJHbThUN0R3bFFGU2g2allGSjl2MTI0RkpXODhGUmRPNFplTTQzbkdCNzVOZm9wcy1mLVFSV2c1LXlUTVBYWUFSZWhQTDlaeWVDems2NngzbVBZWFZxeHI1VWg4UGlkcjNqVWEyamdMOFFaZkF2QURZOTBGWlBrVU9MTTFsajRSOWtmRjFyTUFFazNlZkM3?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T05:48:05+00:00"
+    },
+    {
+      "id": "hl-7481e0819b1475a8",
+      "date": "2026-12-29",
+      "title": "台湾株29日 反発 米半導体株高が波及 TSMCが高い",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OMlhxYTFsZXc1NDRieURZSUlmemkyY2pCX0pQOXl5WEV3SXk5dk1sRmNiWjlKd24xTkdNSklzUFl2U0NPM2pIdG0ydzc3SGpOdmxJeDZXNUd3Z0VWNzVfdDRqS3BjbGlrV0FPTA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T05:46:33+00:00"
+    },
+    {
+      "id": "hl-08661403dbcadd9a",
+      "date": "2026-12-29",
+      "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
+      "url": "https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T03:55:00+00:00"
+    },
+    {
+      "id": "hl-61c52a606015877e",
+      "date": "2026-12-29",
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-29T03:53:00+00:00"
+    },
+    {
+      "id": "hl-516c3253aacd58b7",
+      "date": "2026-12-29",
+      "title": "上海株前引け 反発 キューバ攻撃で防衛株に買い 半導体も上昇",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uZFJMTXdNTzdUc2ZmcGlrYlNRN1dZZmdaTUhHTlNBaS1DaGNfU19PM2hfMzVaVjhhOVljOE9tVENmOGJ4aWx5M09xcFFPWThDSlcxUk91aVYxWGtnTUFsdGxmbFBtTkV6eE1lZA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T03:45:38+00:00"
+    },
+    {
+      "id": "hl-eabd7e8ddb76bb18",
+      "date": "2026-12-29",
+      "title": "Soaring memory prices fuel chip theft in South Korea",
+      "url": "https://www.digitimes.com/news/a20261229VL212/equipment-loss-sk-hynix-2026-production.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T03:20:00+00:00"
+    },
+    {
+      "id": "hl-5fce38cfd0dda9ed",
+      "date": "2026-12-29",
+      "title": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
+      "url": "https://www.digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T02:58:52+00:00"
+    },
+    {
+      "id": "hl-cf8eba6bdf2265ef",
+      "date": "2026-12-29",
+      "title": "東証前引け 日経平均は反発 米キューバ攻撃も半導体に買い",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xUWRNclJGaUFmMEtOWG9CNXZKYzl2Q2FRc2JaR2VESDFKUThUTjNpbmN5Nk9zYlNZckk2akN4WjBidEN3SFhUWjJTUnFQVVluM0NlMENLNm1lb0NYNUJfWmJsY09KUmVIR1lUQQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T02:46:52+00:00"
+    },
+    {
+      "id": "hl-25e62a2ed29fe9d1",
+      "date": "2026-12-29",
+      "title": "China's answer to HBM shortage&mdash;chip that stacks its own memory",
+      "url": "https://www.digitimes.com/news/a20261229VL204/tsinghua-unigroup-hbm-bandwidth-manufacturing-ai-chip.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T02:10:55+00:00"
+    },
+    {
+      "id": "hl-8b7497345e1ae8d1",
+      "date": "2026-12-29",
+      "title": "ローツェ株が続伸、半導体株高が追い風 インド子会社設立を発表",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpZ3ZwUjNHOTVucndMcEhUOEJ0dlJBdkdGbnpqV2t2cXBja0RCR0pSOGpUZWhLMVBhQWJDa0pUcVdPNHhiZEY5WGtJVWVhX2U3Vk91WWZxeWdhQ2xETHFhcGJ1SnJHWGNzSHlvNw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T01:52:52+00:00"
+    },
+    {
+      "id": "hl-31241cd421fb5032",
+      "date": "2026-12-29",
+      "title": "卓越―現代の名工（４）半導体チップ製造工・石飛弘志氏 自動車部品組立工・栄田俊幸氏 - コンテンツマーケット「TREK!」",
+      "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPMVlpUVRGellFRkw5a0hhUTFvMWRxaVRKZWwzWHVRUVpRd3FmM2pEZ1piZ1hWcVpmV21RUEQ5NUVpc29PX1ozUGVsM0xlLWdaMGJTRlJ5TTR4RE9CaUY0NjFGQ25VT0xpVWdvT2R5bVF2Q3RIdl9UQl90em1fYUFNeUt3MXA5dUUtSEpIZ3NHTFFiRW5GbEZ3MmpfSG5ZdVdlSlF1Tnl4Sk5RUTRlR0Njd2RnWFFuUTJRbWR2ZTFJczZpUnlvUDlwVzVsSGtOc3dJUENIZ0dJdEtNT0pkYnUtX1gxb2phSVdaRTJQS2tOOUIwR2tEWUszb3hERXFvYjdXMkdub2ZuT0ZUNXlIWnhtYWlxR000MlN0eXY3WjBNMmR6dGNGTlZFN3pTVlBOOFBic25wQWlDREF6WjFQWmcyM0JpNkR4SjVMZFotZDQ4NTExbmdpT3BFVDZzUlBKZGd5U3p5Qmk2cHhDLTlrWGdqSjlRdjNZR3ZVaTl4Z2x3Wjg4a1QtYkp5Wkh4dTNtWTBaU2dDTGwtOGxGMVRIUGJMbGZBU0dCR09tRXhIN29jLTZTa09oZjkxdENlOW9WWkhtaHVIN2ViSXFFaVc2dU1PQ190WG1HWjN5QUpqenFsWWNTbVJPR2ZuQlJXSmMtQVlWS25KRWFB?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-29T01:52:24+00:00"
+    },
+    {
+      "id": "hl-671830857e468db1",
+      "date": "2026-12-29",
+      "title": "ｉシェアーズ 日本株 半導体メーカー トップ １０ ＥＴＦ （ＭＳＣＩ）[690A]の市場価格は「日経会社情報DIGITAL」。",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WUTlOUkhYY2E1aGM5elkyMEFzZWtkSWozTW5FeWJKZjZzODVvbEF0YlNYb2tiMXJQYzBBWGlEV1hJRWZ0UVRuSHRKNTZKcXpJNmN0d2hKTXZzRDZFa3RUajFhUGU5U0k1SUE?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T01:30:00+00:00"
+    },
+    {
+      "id": "hl-6d00284f4aa345cd",
+      "date": "2026-12-29",
+      "title": "Tencent seeks AI chip deal with Enflame through 2028",
+      "url": "https://www.digitimes.com/news/a20261228VL220/tencent-2028-2027-nvidia-chips.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T00:18:12+00:00"
+    },
+    {
+      "id": "hl-c430e47eb9eb9ce5",
+      "date": "2026-12-29",
+      "title": "Analysis: China needs its own ASML, but US chip curbs won't wait",
+      "url": "https://www.digitimes.com/news/a20261228VL213/donald-trump-asml-taiwan-equipment-beijing.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T00:17:57+00:00"
+    },
+    {
+      "id": "hl-32f441e7995579a0",
+      "date": "2026-12-29",
+      "title": "Taiwanese IPC makers eye continued growth in 2027 on semiconductors, defense and physical AI",
+      "url": "https://www.digitimes.com/news/a20261228PD222/ipc-growth-2027-revenue-expansion.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T00:17:42+00:00"
+    },
+    {
+      "id": "hl-2ae8583bf1729a87",
+      "date": "2026-12-29",
+      "title": "Nvidia's share of HBM demand set to fall below 50% in 2027",
+      "url": "https://www.digitimes.com/news/a20261228VL224/hbm-nvidia-2027-demand-samsung.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T00:16:56+00:00"
+    },
+    {
+      "id": "hl-4266b4e57be370ba",
+      "date": "2026-12-29",
+      "title": "CXMT wins a Pentagon reprieve, but US chip tool curbs threaten its DRAM expansion",
+      "url": "https://www.digitimes.com/news/a20261229VL203/cxmt-dram-chips-military-hesai.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T00:16:51+00:00"
+    },
+    {
+      "id": "hl-9abb2fc517fc70c7",
+      "date": "2026-12-29",
+      "title": "2026 review: China's AI supernodes can take on Nvidia &mdash; if Huawei can find enough memory",
+      "url": "https://www.digitimes.com/news/a20261222VL223/huawei-nvidia-chips-2026-chipmakers.html",
+      "source": "DigiTimes",
+      "published_at": "2026-12-29T00:16:43+00:00"
+    },
+    {
+      "id": "hl-3da2e258f20d04a5",
+      "date": "2026-12-29",
+      "title": "マイクロン株が軟調、米時間外取引で 半導体の対中規制強化が重荷",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfYmVqLVV6R1RETkZnTXBoNWgxY084N3NDVUQ2cjlvTExZdG5pMHR2dDdCRllpOGEtempieTdOOWplcWtILU5Sc1pNQUs4YjFlemRGcWZuNWF0dGU3NE05eDhMeFpzVVZxQ0luSg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T00:12:52+00:00"
+    },
+    {
+      "id": "hl-c511abb75b1c0b19",
+      "date": "2026-12-29",
+      "title": "日経平均株価、一時500円高 米半導体株高や先物買いが支え",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TdXNDbzB3SEh3aDFGWTlaMUlYY1dQWlFmd3ViWS16WGR2S3dWUlFKRXFzYkFpVkdSSGpwQUZkNnJtaXJiRUstZmFIb1RzSUxvUzlCNzhpbHM4bWZrVnF0cURYZ2Vxc1JHLUJN?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T00:03:50+00:00"
+    },
+    {
+      "id": "hl-0b035ac0b7bb826a",
       "date": "2026-12-28",
-      "title": "半導体後工程のアムコー・テクノロジー株、AI需要鈍化が影、割安感も",
+      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+      "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+      "source": "SemiEngineering",
+      "published_at": "2026-12-28T22:41:38+00:00"
+    },
+    {
+      "id": "hl-f5aab07088b813e7",
+      "date": "2026-12-28",
+      "title": "『会社四季報プロ500』注目テーマ⑥:｢AI／半導体｣ - 四季報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oa1QyRE9YZndBQXg2eDluRktQT3ZQTWd5NEhPNUZpOUtFZC1nWjMwUGp6WDc4RThZZ3MxRi1jNUcyR2F3dzhLbUN0bk55UFRCTGN0ZFZ3Yw?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-28T22:35:00+00:00"
+    },
+    {
+      "id": "hl-e83a8eada0390aec",
+      "date": "2026-12-28",
+      "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+      "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+      "source": "SemiEngineering",
+      "published_at": "2026-12-28T22:32:18+00:00"
+    },
+    {
+      "id": "hl-96691e0479db6216",
+      "date": "2026-12-28",
+      "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+      "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+      "source": "SemiEngineering",
+      "published_at": "2026-12-28T22:22:59+00:00"
+    },
+    {
+      "id": "hl-69a98bf0e207a8a3",
+      "date": "2026-12-28",
+      "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+      "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+      "source": "SemiEngineering",
+      "published_at": "2026-12-28T22:16:42+00:00"
+    },
+    {
+      "id": "hl-103828311e8ebe73",
+      "date": "2026-12-28",
+      "title": "PHLX Semiconductor Index (SOX) Index Price Today - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JbHZyclB4aUNFcGdSY1YwdzdJZGhRZm1KLVRXVTJkRF9tZWVMZ1pUNS1fM1N4dlN0VmNWalUwV2xzR0JjRVhxd0ExSUdWVDhmWmU4?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T22:15:00+00:00"
+    },
+    {
+      "id": "hl-6d8f82991dde853d",
+      "date": "2026-12-28",
+      "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+      "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
+      "source": "SemiEngineering",
+      "published_at": "2026-12-28T22:08:54+00:00"
+    },
+    {
+      "id": "hl-1c5708dde5f04e06",
+      "date": "2026-12-28",
+      "title": "AI半導体､蓄電池､ナトリウムイオン…2027年も上値狙いへ - 四季報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oUjRwaFZGbWVUbHBpWjdWUjBYdFNjVzFPNWstcEpzSDlQOTZUdU11NW8zajhCRVdrSVBWRHdRckc5VXhYeVdJYm9kWVl3Q2VKdm1EVjlnVQ?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-28T22:00:00+00:00"
+    },
+    {
+      "id": "hl-0ae40a9c4bf6baaa",
+      "date": "2026-12-28",
+      "title": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
+      "url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/",
+      "source": "SemiEngineering",
+      "published_at": "2026-12-28T21:56:34+00:00"
+    },
+    {
+      "id": "hl-607ead4916bc3004",
+      "date": "2026-12-28",
+      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+      "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+      "source": "SemiEngineering",
+      "published_at": "2026-12-28T21:46:35+00:00"
+    },
+    {
+      "id": "hl-56da83c32bc33784",
+      "date": "2026-12-28",
+      "title": "BE Semiconductor Industries N.V. ADR (BESIY) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0dFozaTFFSGNZeUF1QmQzZkM2bDJtVmZDQlUyd2VCWmY5ZWZpOGJ2cTlONk1xZUhkYlJhcFVSMF9KQVlCS1Y0YW9rTFh6bmxLaXZLUmZiNjVKSDRKbkZvMlIxY2VkME1UQ1EydTJYVWtrbUxua21RdWxaNA?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T20:59:00+00:00"
+    },
+    {
+      "id": "hl-96dcdf96149b397c",
+      "date": "2026-12-28",
+      "title": "半導体後工程のアムコー・テクノロジー株、AI需要鈍化が影、割安感も - 日経ヴェリタス",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fVE95amFMRjJqVl9Ddzcxa2xsYWtaVzlBU0JWeXhMSzV1eGFqOVhlQUgyNHJjZTk2bFA0WkgyaUFjMW96X2tUWDE4LXYweHotdFVDeTBsZEgtWWZYNGt3RjFJNkt3d3dFdWw5OUo5d1gyMnJZaXR4NGRadEVNZw?oc=5",
       "source": "日経",
       "published_at": "2026-12-28T20:00:00+00:00"
@@ -50,12 +386,20 @@
       "published_at": "2026-12-28T19:49:00+00:00"
     },
     {
-      "id": "hl-9c7c18a012a44e70",
+      "id": "hl-fc5e3b4e617bc7af",
       "date": "2026-12-28",
-      "title": "Wall Street dips as China chip curbs, Cuba attack dampen risk appetite",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-28T19:35:06+00:00"
+      "title": "How China Can Hit Back at US Over New AI Chip Curbs",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTG9RWk10TldDcEhLU1hzeWVQbFdBNVhxMU9IT25zeEI5ZnB4TVNTbW1LZldWOER5NW9nMy1JT1pGSUdORlY1ZVdTWFNFQTdjR01NTGJCeXdaZnR6SVlYd0hpLXFNVDFKQ0JBYmY5WGM2V2cxYVFzUlB5ZmtQckhyMko3ZHpCLTczZk5UM3VIX2dFZE15QVJlTW40S1FJdG9VUjFLOA?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-28T18:44:05+00:00"
+    },
+    {
+      "id": "hl-f93b34f10e9451e4",
+      "date": "2026-12-28",
+      "title": "Magnachip Semiconductor Corp. (MX) Historical Prices - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzUUFQc1FBMm5FcGJaNGVDZzZpVVZtM2xHdjQ0VE00Ym1kRzZZQWV5a3NVNUVtWFVMSlN3TVN1STRBR1Q2R1BibzRuTG16R1ZFQXBOZk5vNE5EVGx3aHlvUUFPYVRmaFkxeWc?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T18:16:00+00:00"
     },
     {
       "id": "hl-dc90b36676a2b684",
@@ -71,15 +415,7 @@
       "title": "Trump will not sign China AI chip bill but will let it become law",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-28T16:41:14+00:00"
-    },
-    {
-      "id": "hl-8c4df2412904429a",
-      "date": "2026-12-28",
-      "title": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-28T16:28:17+00:00"
+      "published_at": "2026-12-28T16:35:10+00:00"
     },
     {
       "id": "hl-bb2f76ece7855702",
@@ -111,15 +447,7 @@
       "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGEtcERZd1FEX2ZvckttN2FyNDBUcEF0cXNkNnJ2RXNTWDJUWWRJOUs5eEt5ZldsYU9UamIzbVY5YjIwY1hxSEZPU0pwSFRfSVowQTI1WE1lbmxzdjZPQTFNWjlEMjNuSUlLblRhRllYSWlLMEhpdWtpWUlleV91SC1FOXJzUnRnTUtYQXRfQjliVllWLTZuSno2Njl1RFpwT1gtVG9JLTk4dWZ6OHRj?oc=5",
       "source": "WSJ",
-      "published_at": "2026-12-28T12:35:12+00:00"
-    },
-    {
-      "id": "hl-64d69ff9b140426e",
-      "date": "2026-12-28",
-      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-28T10:56:26+00:00"
+      "published_at": "2026-12-28T12:33:00+00:00"
     },
     {
       "id": "hl-ef2550165dea3902",
@@ -127,7 +455,7 @@
       "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZVRZUlZQaTg0NTZEbldPRG9INDNuTHY2LWt1YloyY0s3Sk9pMDRXN0NsWHQ1clFJOVlxOHYzaWhlWmd5N0dqRGJqZEtFcnFHeXVDS1JBblRTLTExTTFwVE1MRm5Kb0VzamJsbTQ0VXdGMmptS0ExRFBkMThIUXVJNTkybmxELTVRMVJkTFZvQ3pKdW8?oc=5",
       "source": "WSJ",
-      "published_at": "2026-12-28T10:30:43+00:00"
+      "published_at": "2026-12-28T10:30:00+00:00"
     },
     {
       "id": "hl-51e2f80620ce33e1",
@@ -162,20 +490,12 @@
       "published_at": "2026-12-28T06:52:53+00:00"
     },
     {
-      "id": "hl-f5274c7259147120",
+      "id": "hl-3d5ca722163be640",
       "date": "2026-12-28",
-      "title": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
-      "url": "https://www.digitimes.com/news/a20261228VL217/sk-hynix-taiwan-tsmc-hbm-development.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T06:20:08+00:00"
-    },
-    {
-      "id": "hl-57abe4de96c27f34",
-      "date": "2026-12-28",
-      "title": "Trump warns new chip control law could lead to war; Acer founder criticizes US 'winner-take-all' mindset",
-      "url": "https://www.digitimes.com/news/a20261228PD224/war-taiwan-donald-trump-stan-shih-chips.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T06:01:03+00:00"
+      "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T05:43:00+00:00"
     },
     {
       "id": "hl-53ba43741534f647",
@@ -202,36 +522,12 @@
       "published_at": "2026-12-28T04:30:00+00:00"
     },
     {
-      "id": "hl-cb30e8bdf6009579",
-      "date": "2026-12-28",
-      "title": "Samsung revamps 2nm design kit to boost mobile chips",
-      "url": "https://www.digitimes.com/news/a20261228PD211/samsung-design-2nm-mobile-development.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T04:29:20+00:00"
-    },
-    {
-      "id": "hl-b8a32f4f00293b4f",
-      "date": "2026-12-28",
-      "title": "Asian chip stocks slide as Trump clears way for US export curbs",
-      "url": "https://www.digitimes.com/news/a20261228VL214/equipment-taiwan-sk-hynix-tsmc.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T04:03:01+00:00"
-    },
-    {
       "id": "hl-0a9080d310d9bce2",
       "date": "2026-12-28",
       "title": "東証後場寄り 日経平均は6万円近辺で推移 半導体売りと先物買いの攻防",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zUWtxNmctTmo4TnBmRlNXdHBfLTlSSVB1S3pSUUYxaVBkYnQ1cDhZZVd0QURGcENXWF9UT1pzazl1YlBXMDdDUXFnaGhRUXY3RnZlU2FuajJzck9tWkp4cFhsck1wTkx4ZGNJaA?oc=5",
       "source": "日経",
       "published_at": "2026-12-28T03:57:15+00:00"
-    },
-    {
-      "id": "hl-c003fb9e22a99283",
-      "date": "2026-12-28",
-      "title": "Singapore charges Megaspeed over transfer of Dell, Asus servers with Nvidia chips",
-      "url": "https://www.digitimes.com/news/a20261228VL212/nvidia-asia-chips-asus-digitimes.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T03:55:43+00:00"
     },
     {
       "id": "hl-0fdbffe3d9f92e3c",
@@ -242,52 +538,12 @@
       "published_at": "2026-12-28T03:49:49+00:00"
     },
     {
-      "id": "hl-dedf80a338cdb012",
-      "date": "2026-12-28",
-      "title": "DIGITIMES Insight: Arm's AGI CPU turns Nvidia, Qualcomm from licensees into server chip rivals",
-      "url": "https://www.digitimes.com/news/a20261228PD214/arm-cpu-agi-qualcomm-nvidia.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T03:35:35+00:00"
-    },
-    {
       "id": "hl-c7cbcca3d661e65b",
       "date": "2026-12-28",
       "title": "数年後に「半導体氷河期」到来？ テラファブは装置・材料メーカーの救世主となるのか",
       "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news037.html",
       "source": "EE Times Japan",
       "published_at": "2026-12-28T03:30:00+00:00"
-    },
-    {
-      "id": "hl-73427e7b8948acfc",
-      "date": "2026-12-28",
-      "title": "China's new silicon photonics foundry gives itself six months to match global leaders",
-      "url": "https://www.digitimes.com/news/a20261228VL207/photonics-silicon-90nm-materials-manufacturing.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T03:21:58+00:00"
-    },
-    {
-      "id": "hl-3d5ca722163be640",
-      "date": "2026-12-28",
-      "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-28T03:21:13+00:00"
-    },
-    {
-      "id": "hl-b93816f2f97a1838",
-      "date": "2026-12-28",
-      "title": "Cerebras sued over AI chip lifespan, depreciation estimates",
-      "url": "https://www.digitimes.com/news/a20261228VL211/cerebras-ipo-hardware-equipment-2026.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T03:07:19+00:00"
-    },
-    {
-      "id": "hl-fb3dfd5d65a855ab",
-      "date": "2026-12-28",
-      "title": "Renesas and Atom to explore chip development for humanoid robots",
-      "url": "https://www.digitimes.com/news/a20261228VL204/renesas-atom-development-startup-mou.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T02:55:00+00:00"
     },
     {
       "id": "hl-87f2279cccfa2490",
@@ -298,28 +554,12 @@
       "published_at": "2026-12-28T02:50:01+00:00"
     },
     {
-      "id": "hl-07de6d64f7c4e477",
+      "id": "hl-64d69ff9b140426e",
       "date": "2026-12-28",
-      "title": "SK Hynix starts HBM4E production early as Samsung gains ground",
-      "url": "https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T02:50:00+00:00"
-    },
-    {
-      "id": "hl-d511203ccf940175",
-      "date": "2026-12-28",
-      "title": "DeepSeek leans on Huawei chips ahead of planned US$250 billion IPO",
-      "url": "https://www.digitimes.com/news/a20261228VL209/deepseek-huawei-chips-ipo-training.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T02:35:00+00:00"
-    },
-    {
-      "id": "hl-ad7152920fd41a8b",
-      "date": "2026-12-28",
-      "title": "Japan sets aside nearly JPY2 trillion for AI, chips in fiscal 2027 budget proposal",
-      "url": "https://www.digitimes.com/news/a20261228PD210/2027-government-budget-chips-rapidus.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T02:14:31+00:00"
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-28T02:12:00+00:00"
     },
     {
       "id": "hl-ffd8573a4ecc5dbe",
@@ -330,22 +570,6 @@
       "published_at": "2026-12-28T02:00:00+00:00"
     },
     {
-      "id": "hl-c9d5b2c1d84893f8",
-      "date": "2026-12-28",
-      "title": "Samsung chip division data leaked after supplier hack",
-      "url": "https://www.digitimes.com/news/a20261228VL202/samsung-data-supplier-investigation-business.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T01:52:39+00:00"
-    },
-    {
-      "id": "hl-819774e50a1fd5cb",
-      "date": "2026-12-28",
-      "title": "Commentary: China's chip boom faces 2027 reckoning over memory prices, AI orders, tools",
-      "url": "https://www.digitimes.com/news/a20261228PD206/2027-chipmakers-capacity-market-expansion.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T01:45:58+00:00"
-    },
-    {
       "id": "hl-c4469e213f8f42bb",
       "date": "2026-12-28",
       "title": "上海株寄り付き 続落で始まる 米中対立懸念で半導体に売り",
@@ -354,44 +578,12 @@
       "published_at": "2026-12-28T01:43:34+00:00"
     },
     {
-      "id": "hl-06609ff2b50c632b",
-      "date": "2026-12-28",
-      "title": "Google, Amazon put AI ASICs on course to outship GPUs in 2027",
-      "url": "https://www.digitimes.com/news/a20261228PD203/google-2027-chips-amazon-hbm.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T01:35:02+00:00"
-    },
-    {
       "id": "hl-24147877ce6829c0",
       "date": "2026-12-28",
       "title": "隠れた回路記号を探せ！ ～統合電子版 2026年の表紙を一挙公開",
       "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news017.html",
       "source": "EE Times Japan",
       "published_at": "2026-12-28T01:30:00+00:00"
-    },
-    {
-      "id": "hl-ea67762ef94108ce",
-      "date": "2026-12-28",
-      "title": "Samsung reportedly targets US$435 billion operating profit in 2027 on HBM contracts, rising DRAM prices",
-      "url": "https://www.digitimes.com/news/a20261228PD204/samsung-2027-operating-profit-hbm-dram.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T01:21:00+00:00"
-    },
-    {
-      "id": "hl-e8a8cb6188fb0cba",
-      "date": "2026-12-28",
-      "title": "Trump drops pledge to sign chip export bill but will let it become law",
-      "url": "https://www.digitimes.com/news/a20261228VL201/sales-chips-president-donald-trump.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T00:56:41+00:00"
-    },
-    {
-      "id": "hl-5571a18d3d3f799e",
-      "date": "2026-12-28",
-      "title": "Nvidia expands Singapore office as it shifts to hardware leasing",
-      "url": "https://www.digitimes.com/news/a20261228PD200/nvidia-hardware-sales-equipment-government.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T00:39:11+00:00"
     },
     {
       "id": "hl-ebe2350f2457ef03",
@@ -410,204 +602,12 @@
       "published_at": "2026-12-28T00:30:00+00:00"
     },
     {
-      "id": "hl-72104b2fd6434323",
+      "id": "hl-9697ea9d0d0f30c7",
       "date": "2026-12-28",
-      "title": "Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC",
-      "url": "https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-28T00:16:54+00:00"
-    },
-    {
-      "id": "hl-735745266be6e233",
-      "date": "2026-12-27",
-      "title": "レスターが東芝デバイス買収へ、27年6月に合弁会社化",
-      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news049.html",
-      "source": "EE Times Japan",
-      "published_at": "2026-12-27T23:55:00+00:00"
-    },
-    {
-      "id": "hl-61291b15472d9ed9",
-      "date": "2026-12-27",
-      "title": "Japanese researchers develop TSV-free memory stacking to cut AI chip costs",
-      "url": "https://www.digitimes.com/news/a20261224VL220/ai-chip-hbm-dram-technology-capacity.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-27T23:42:29+00:00"
-    },
-    {
-      "id": "hl-003d89d15965e4b9",
-      "date": "2026-12-27",
-      "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-27T23:20:28+00:00"
-    },
-    {
-      "id": "hl-72651c21b0b70289",
-      "date": "2026-12-27",
-      "title": "トランプ氏、半導体の中国輸出規制に「署名しない」 法案成立は容認",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNGQtbTd6dFFJcWxZOGtoa0o5c0RYT0tER3pGc1FZanVnVkI5c25UYktUSEtqVmQ5Ti1WLWE3UlpvMml2RDNTOUY1RnhpVFVzZEk3eEp3Sl9XWnZ6eVZIZ1hXMUE0Z3ZkQzY2VA?oc=5",
+      "title": "日経平均、続落で始まる 半導体に売り先行 一時6万円割れ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4dV9EVmx0S2lKcWN1Y0ppb09TZExvSTBRS1RIQTFCYml3R1IzQTRlSXNDTVM2RXBjajUzWXJIQV9MNUs3VjNQTUpjQUZsZWtnZDFaX0phdjJXeFBueXQ1cjVJTjRBV01XU1V6Vw?oc=5",
       "source": "日経",
-      "published_at": "2026-12-27T21:57:59+00:00"
-    },
-    {
-      "id": "hl-97c89c1d62513cff",
-      "date": "2026-12-27",
-      "title": "John Crowe, Nhanced Semiconductors Inc: Profile and Biography",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVb3RwRnhGb01NMWpiclFVN3ZDYzBmVTB0YWZScW93b2xib3lCLUYtWV8zRzAzNGRfTENQZlViNXBENEFMS1V6dElWbzIwUC1XQjh4UDhSSUw5WE1EQnc?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-27T21:45:45+00:00"
-    },
-    {
-      "id": "hl-c5a15e0ab6d0d0fb",
-      "date": "2026-12-27",
-      "title": "画像 | 粗利益率87%の半導体大手マイクロン･テクノロジー､逆風下でも｢2028年まで需要逼迫｣ 新工場も貢献へ",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZUVBraFBhc3ExclZtemJuU0I4UlBmY1Brb0g4VWRuclRnYXJrWlgtRnlldFZvUWRWN0VjMFBOSnZ4bklhcC1xV3F1RHlLdWJ5VlhOVkdZZ2NjZnJtNlE?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-27T18:25:00+00:00"
-    },
-    {
-      "id": "hl-d44e1ed73ce7a715",
-      "date": "2026-12-27",
-      "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
-      "url": "https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-27T16:05:00+00:00"
-    },
-    {
-      "id": "hl-850d789fd8ff252a",
-      "date": "2026-12-27",
-      "title": "Arnold J Gustin, Semiconductor Process Equipment Corp: Profile and Biography",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lNy1XTlgtTDlBMmFxUlBtYUNoMmRWUDd6bWNXaG1UajNVclF6MHdDUUhfLU10bURVVkFxUGlYQTQwQ2JtSXJNN09Tc1M0TVhiVldCdEZQSUJpU3hSX1RrZ3pSZnBOZE9FLWxOQ0Y4bDcxSGxi?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-27T15:27:57+00:00"
-    },
-    {
-      "id": "hl-960d6805403748a3",
-      "date": "2026-12-27",
-      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd3FPZFJtX3g4LS1QZ1p1SmlKb0QwZjM0UDNjTzlzYjFTSjBWclUyckxPbFZuVXhhR0NMbG5CMjN3ZmdZb252ZDRnd0FsVmJNMTM5Y1Q3U3NPb1hfa3ZUVVdCUVY4QTFGc0h6Q3A3VWM2SFVCYXV4ZkMtZ1o5UFUwLWxWTFlpejg1SkgzeUlDckNfRlVMVW5aUjlUNzZjc2dTX0hudHZ4OUdRQ29uYlJ6Ri1taHhRTV9yakdjRkNhRVRRZFZLYVpTa0hlUWRQU2pDOHBmMFZjUDZ5dmM?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-27T14:17:41+00:00"
-    },
-    {
-      "id": "hl-fa08751685d8b253",
-      "date": "2026-12-27",
-      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-27T12:40:00+00:00"
-    },
-    {
-      "id": "hl-c57e51dcd391d35d",
-      "date": "2026-12-27",
-      "title": "【どうなる半導体業界】2027年も爆発的な成長が続く？／大注目の「後工程」とは？ イビデン、レゾナックなど日本勢にも勝機／市場を揺さぶる3つの“リスク”／「国策」ラピダスの量産は始まる？",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vam41N05tQzdheE05MkVRUUhWS204YWZkVzFMT0duWEVORXZYdHNQLWtDOFJXSFJMTUVIWE54RVlvZXQxbHlrU2V5TTNnbUVaZUYxRzZONVJSdk1yeTJR?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-27T10:00:00+00:00"
-    },
-    {
-      "id": "hl-008f47c1e013e92f",
-      "date": "2026-12-27",
-      "title": "画像 | 【どうなる半導体業界】2027年も爆発的な成長が続く？／大注目の「後工程」とは？ イビデン、レゾナックなど日本勢にも勝機／市場を揺さぶる3つの“リスク”／「国策」ラピダスの量産は始まる？",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BZTNLRDd4VXJNY1E1N0stMEZVaHZLUnR0RWpTUU1OY25fR01CSWxUSHZFajBsSm1rb3VNV256Nk1PWjdrZUtHS0tPOFMzdkMwcjRlQnZmTQ?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-27T10:00:00+00:00"
-    },
-    {
-      "id": "hl-914a0f94c9b6e538",
-      "date": "2026-12-27",
-      "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR3FFYlFQRmxvY1ZIODIwb0UtZW95eTZGck1LWlkxWXZsQzZtTk40N08wc0JxbW1leHFuU29hb21vdkVmNnl6b1BXNHZtWVBGZjRHbmZvMmd1MU5qRXR4WU1wTkdPbFRtTUNLS09ubXliTzJnWVBNOXZVX0I2WmJRVFlTWVhhcmsxWDdfQ1otbl9LRWk0VHZENGJjblItR1JwQ2pjVk1Bd0p4LXd0S2JHY2hn?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-27T09:13:02+00:00"
-    },
-    {
-      "id": "hl-75258eba14ced19f",
-      "date": "2026-12-27",
-      "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnozbmtRTkRKZ1I4YXE2bTVtNlU4Yi1xal9mV2drSFpqYkhxSVdud1BDb3dFQnFhQjN3ejR6OUo2OTRnNmtKRjZQaEt2WE9rRnN3a2JDNmkzS0RQZVdSbW9BbGFFYk9qSThDSDJ4cjVMSVZLQmg1TTFUSDdtLWRfT1ZpZVpDTXkydlFvd2gxSTdMUDUyckhLS2wzVzdCazVzT0ZPa3lMcXh4aTRxSVR0TDJZU28?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-27T02:16:00+00:00"
-    },
-    {
-      "id": "hl-83ff71531d26137b",
-      "date": "2026-12-27",
-      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-27T00:12:00+00:00"
-    },
-    {
-      "id": "hl-4a9f33f9b8400ca9",
-      "date": "2026-12-26",
-      "title": "イーロン･マスクがジェンスン･フアンを露骨に擁護した背景 スペースXは40兆円分のエヌビディア製半導体を購入へ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4SmoxUDVZMTJzNEJrbXFTck5aaTNLNGRWX0c4Y0xKdmZ6Qmtha1FpdjMyaW1URDdHSjNJbExhU2VWQkVwRGRDLXM5MFlES0llb0tyQlJXS0xsQ3M?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-26T21:00:00+00:00"
-    },
-    {
-      "id": "hl-df22bd1d1a1bf78e",
-      "date": "2026-12-26",
-      "title": "半導体は63種類もある！工場労働は汗だく！ 駆け出し記者の取材記",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzREJTRGd0a3piUGVJYzN1VGw5MnY1WFIzcllTaE52YUs5N2x2S2JiUFplTEdDNlg5MEc0Skw3SkZ6LVZqRFlCcHhZcFpFU3dCaGM3T3pETnFPRjRfNzg1d1h4Z0VldGYtbVJFaQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-26T20:00:00+00:00"
-    },
-    {
-      "id": "hl-af0969c9664fa7ba",
-      "date": "2026-12-26",
-      "title": "Walter S. Radgowski, Central Semiconductor Corp: Profile and Biography",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02aVZKZkZna0lDX1VoS0t5WFhWMnAyWHBVWjVvcTNaRnBDQ0VMSkFZT0g3dlpCYzFpTTZPUlE4a21iYkpYbUMwVjZJeC1wSVZvcXJrbnBPcmEzMmRZMFhPdVo5RnlucV8tczNDckJGMjVYbFB5Z3VnY213?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-26T18:11:37+00:00"
-    },
-    {
-      "id": "hl-bba0d0378acb4d78",
-      "date": "2026-12-26",
-      "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-26T13:30:00+00:00"
-    },
-    {
-      "id": "hl-87da951d8719644d",
-      "date": "2026-12-26",
-      "title": "AI半導体関連で注目 業績2倍！背景は？【四季報新春号を編集長が解説】",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SZHhSV05wRHowVVRzakFXS0xucHZ3eXR1cUx0MmpvRkgwcEJicHBIWU5IRU82SWZRZHZwOURtZTRpeHBXWG1yT1JQcWp0WDdEQ0tWNFdtZmhKMVZlamNz?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-26T11:00:00+00:00"
-    },
-    {
-      "id": "hl-c4d1a4bdb157c08c",
-      "date": "2026-12-26",
-      "title": "【NISAで何を買う？】プロが選んだ2027年の相場テーマ＆注目銘柄／まだまだ伸びる「半導体・AI」銘柄は？／電力設備投資＆生活防衛関連に脚光／大型株ではトヨタ・ソニー・武田薬品に期待",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZTlMM2pBWUdEaU1VWHFtamhfNUVTcklrOFdoUUVBek0wQXF1dG9xREEyVWRVbGgxVkpQcElCUUJMb1VaU2xrZXRDY1l4SlRMRmpjZjVEYkRzMlhaTG9v?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-26T10:08:06+00:00"
-    },
-    {
-      "id": "hl-4779f3c4f4edcc4f",
-      "date": "2026-12-26",
-      "title": "画像 | 【NISAで何を買う？】プロが選んだ2027年の相場テーマ＆注目銘柄／まだまだ伸びる「半導体・AI」銘柄は？／電力設備投資＆生活防衛関連に脚光／大型株ではトヨタ・ソニー・武田薬品に期待",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1LXFNQmNOWDM4eXpCNDBXcFN4SWpHbDh2SHllUUpSbHZQeG5DV0xiQ3NGQjd5ZDluSXJOOUk5NUREWGI5UUFiT3hFNk1BVTR3XzI0cDBLZw?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "id": "hl-6ee052d43305e610",
-      "date": "2026-12-26",
-      "title": "Kapil Mohan Mehta, Naina Semiconductor Ltd: Profile and Biography",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQSlZqTjdGSFZGOXpPRjJmbHRTUVVkazRCUVpiTkdyWjd1TDNtdFdyZ0FzUTU3T1lLNWg3NVROSUJvNWVrRW1FYkMxVjF2ZFRYbDl5TXR4aEE0SUl6M0YxbUhMNWdqSVY3VjNXWXNvZUVEQnNDb3ZB?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-26T01:59:13+00:00"
-    },
-    {
-      "id": "hl-a0fd3c9651a4bbb6",
-      "date": "2026-12-25",
-      "title": "エヌビディア事件の波紋が拡大…AI半導体｢密輸容疑｣でアメリカ司法省に起訴された中国企業トップが突如辞任",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OMjN6TG5QTExBZHc0di05aWZVeEJmbm5SZGx6ZkNQSGpoX1VpMHhWaWh6TXhCMjlnVFBIODh3RGxYWnd0WDMxYzgtUmlWMi0wNlV0dFVlMGx4VjR4TzJF?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-25T21:00:00+00:00"
+      "published_at": "2026-12-28T00:09:21+00:00"
     }
   ]
 }
