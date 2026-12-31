@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-30T17:34:53.631019+00:00",
+  "fetched_at": "2026-12-31T17:46:04.930950+00:00",
   "theme": "defense",
   "sources": [
     "日経",
@@ -13,79 +13,591 @@
     "SpaceNews"
   ],
   "fetch_notes": [
-    "日経: 失敗 (HTTP Error 503: Service Unavailable)",
-    "Bloomberg: 失敗 (HTTP Error 503: Service Unavailable)",
-    "Reuters: 失敗 (HTTP Error 503: Service Unavailable)",
-    "CNBC: 失敗 (HTTP Error 503: Service Unavailable)",
-    "WSJ: 失敗 (HTTP Error 503: Service Unavailable)",
-    "日刊工業: 失敗 (HTTP Error 503: Service Unavailable)",
-    "東洋経済: 失敗 (HTTP Error 503: Service Unavailable)",
-    "SpaceNews: 9件"
+    "日経: 25件",
+    "Bloomberg: 10件",
+    "Reuters: 21件",
+    "CNBC: 4件",
+    "WSJ: 21件",
+    "日刊工業: 0件",
+    "東洋経済: 21件",
+    "SpaceNews: 8件"
   ],
   "items": [
     {
-      "id": "hl-18b2980f4895abdd",
-      "date": "2026-12-22",
-      "title": "Italian startup Space Industries maps growth plans for new factory",
-      "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-22T17:24:28+00:00"
+      "id": "hl-9097e1fb6d0cb487",
+      "date": "2026-12-31",
+      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-31T17:35:20+00:00"
     },
     {
-      "id": "hl-fe3b1f47318a879b",
-      "date": "2026-12-22",
-      "title": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
-      "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-22T15:00:00+00:00"
+      "id": "hl-23b9d6cdc0e8c3f8",
+      "date": "2026-12-31",
+      "title": "将棋・広瀬章人王座 AI時代に順応の手応え、27年は防衛第一",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rYkpwOGxiLVZpaVlIR3RpcHFkWlVwdGd5WE55TDBFLVdxY3ozOWM2VHo3ekNTM2dSbUNHcVhEZ0swX3FFUV9Gd2pIWWUyMEVkemwxQlRoWElnZld2MzdtYnJZRVBRQ2FTMTQ0eQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-31T17:00:00+00:00"
     },
     {
-      "id": "hl-b56165fd23ad95cc",
-      "date": "2026-12-17",
-      "title": "Using space to fix the weather forecast with Rei Goffer",
-      "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-17T18:31:12+00:00"
+      "id": "hl-25c19efb2a286d33",
+      "date": "2026-12-31",
+      "title": "In Defense of Dabbling",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnZ01McXBJc1ozOGxENEUtQ2FiaV9BVmpKeTkzS3JpVk4yS3ZQenA5SDBnekhHdUtCMUZRQWx6bFUxRDhWOVhtYTl2czAxNXBlWkRDSDZXVlhjcExEOEhQazFubHRQUXJheF9RYm13Q3dvd3p0MFhNVWFB?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-31T16:39:00+00:00"
     },
     {
-      "id": "hl-04b0804d30e65b95",
-      "date": "2026-12-17",
-      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
-      "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-17T16:00:00+00:00"
+      "id": "hl-94f08fd2254d66fd",
+      "date": "2026-12-31",
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-31T16:18:46+00:00"
     },
     {
-      "id": "hl-9195378c02694352",
-      "date": "2026-12-17",
-      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
-      "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-17T15:52:56+00:00"
+      "id": "hl-a0de0bae63fb6a43",
+      "date": "2026-12-31",
+      "title": "画像 | 【防衛の最前線でAIは何に使われる？】防衛省が打ち出した「Defense AI Vision」とは？／AIが間違えたときの責任は？／海外製AIへの依存リスクは？／ディフェンスAI（防衛AI）を解説",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zX0tZZS1mMVl4RXZwTFlMVmhwN3hUZV9Ba0dXWE1fTXV1ME9GUnVibGM3OVdGWjFLS0JiVXZGLUdnRjFsWGxqMTlSOHV1X1BIenI3RFhFWQ?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-31T16:14:27+00:00"
     },
     {
-      "id": "hl-83d5f415ad94ad79",
-      "date": "2026-12-16",
-      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-      "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-16T19:02:39+00:00"
+      "id": "hl-a381047b43e08296",
+      "date": "2026-12-31",
+      "title": "Kratos Defense & Security Solutions Inc. (KTOS) Historical Prices - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5reUhKY3E3bnN1cFk4OXRZZVNKTlNVSVZxSjlWX2FydlRTZlBQMVZpQnc0UTd3R3FxTVo5OWxTM3FFSUZPbTBFRUpXa0pINlh3UjBjczdMOXZPU04xWXFQWmZQaEZiVFpoTzRna3NrQUo2ZUdnWG9RQjBocm10UWM?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-31T14:41:55+00:00"
     },
     {
-      "id": "hl-cbeb620c2c0849ee",
-      "date": "2026-12-16",
-      "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-      "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-16T15:00:00+00:00"
+      "id": "hl-78183ddc1d68e71c",
+      "date": "2026-12-31",
+      "title": "防衛省",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SYUxOZWFYMmQyXzdYVWp3UWpXUW1aZFhCall3TWVIU0N1eFZIMmZqYUR5TjVSaF9sV1FrWnRvNDhfRHd6NFVnR3l6Y0JFeTBtVzE4d0tlWGJCenltYXNSRjR2cVNCVWRVTWs4dzFiM2E2c0pXMFE?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-31T12:00:56+00:00"
     },
     {
-      "id": "hl-8e031c9f2a91ecb8",
-      "date": "2026-12-16",
-      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-      "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-16T15:00:00+00:00"
+      "id": "hl-f786f53aba614612",
+      "date": "2026-12-31",
+      "title": "Taiwan’s Lai Urges Military to Better Prepare to Counter China",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEJERFR1SEkzYi1KcFlUeFF6TENyVkY3cnZwb0FBWm5mT1Zpd0NISE5WSnFycTVBU2J5TjBtQlZ6dWVXcnJTcEJDLWVfU2RjaFJONzBYSk5EVDczLS1lYWI3N3htRjM0bUVSMm1sS1o3dm1jVG5aQTlhUnppbGI2WVRhUjRYR2JSMEs3RjJvcFJCSFZUQ3VSYUVMY0w5NkZoNDA5MW1Ma3FvNHA0UFpjZmM2MA?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-31T06:40:00+00:00"
+    },
+    {
+      "id": "hl-4d40bc5ec1ab9371",
+      "date": "2026-12-30",
+      "title": "Some cargo, charter flights return to Havana after US military strikes",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-30T23:57:08+00:00"
+    },
+    {
+      "id": "hl-1bc83a039f12969a",
+      "date": "2026-12-30",
+      "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-30T21:52:00+00:00"
+    },
+    {
+      "id": "hl-7a67781d55c8fc47",
+      "date": "2026-12-30",
+      "title": "実機の比較試験すらせずに練習機を選定する航空自衛隊､66兆円超の防衛費増額で問われる空自の｢官製談合疑惑｣",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Rk1MSmVNNHR5bV9hVjl4T3kxYTh5Z3dhNlpCZENuS0V5NE5QYnFMelJsMGJQWlg3dDNuVjEzZ1laQmhGbzh2WnNINWdWcW5lbElVaEg4MlpzQmM?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-30T21:00:00+00:00"
+    },
+    {
+      "id": "hl-205302984b51bfbe",
+      "date": "2026-12-30",
+      "title": "実機の比較試験すらせずに練習機を選定する航空自衛隊､66兆円超の防衛費増額で問われる空自の｢官製談合疑惑｣",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sbW1hV3l0LTNpX0gxQi1NeFhMb2tkODg0TVV1S1AzTkRETExOSkFHd0lPbWpvckVhaVFldGtBVENkNW5XN01ESHFpak9SR2VTQnR0THc2bFNCWXM?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-30T21:00:00+00:00"
+    },
+    {
+      "id": "hl-108a7956338a84cb",
+      "date": "2026-12-30",
+      "title": "実機の比較試験すらせずに練習機を選定する航空自衛隊､66兆円超の防衛費増額で問われる空自の｢官製談合疑惑｣",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93S0JvUll0bkFLZUQtSzI4bS1GWkJSRmdDODdaWlNCeHBhZGRlUGRhdUFKamRKcFJxVV84cWJvYVhwaUhFYi1RU1J0MkxBLXhmM1I2djRhSnRtUUJ6cXFB?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-30T21:00:00+00:00"
+    },
+    {
+      "id": "hl-54762192b944ef71",
+      "date": "2026-12-30",
+      "title": "画像 | 防衛省による国民の目を欺く前例なき160超の事項要求､｢事項要求｣で10兆円に膨らむ防衛費と文民統制への重大な疑問",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SODl3MXR2Tk51REthM0FXVXgwYjZyZm5uNDMxbzNkQzUzVFFuU2NySjVRTmlNUVJMaFZNR1U0V2I3VXlmUTBwWGppd29oSF85RXVTbjRoSQ?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-30T17:50:46+00:00"
+    },
+    {
+      "id": "hl-cfcc08baedba2e17",
+      "date": "2026-12-30",
+      "title": "‘In Defense of Dabbling’ and ‘The Well-Rounded Life’: Well, at Least You Tried",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU0VDVG0xZ3dkWWpsb3g1NURpOTA3cnhCOFBvNFhUd2FkUW1KdFJKbUFLdXRQd1hzblAyVVdEQzVfT0JZMnRfMW9PSHRhVzk2RmdKaXRQazU3LVpxOWpuZ3hFdXJlQVZNT0o1MTZaLVJlWHlCVUo5SURQMmI0VFJ6X1Rvczg1ZGRaWUlLb0N2d0FYVVJ5QlJteG9kSTVlR05TUHVOdXdQaTQ0cjZ6T0hicEhHRXJ5QWZ4R2ZmaQ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-30T15:46:00+00:00"
+    },
+    {
+      "id": "hl-5ec888d1f7bd8d8f",
+      "date": "2026-12-30",
+      "title": "UN experts condemn US military strikes on Cuba",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanluZFhKcFF1WU5QRXQtNWJWV2lKeXVsRlhLcTZFQXVfUm1lUEhmdkZpZ2NERmFfalMzYTgwWEExTndKWW1mY2RIQ2tTRXVUR2E2cHlyXy1xOFBUWTRwS0czeEZyaElOZVhHWVRpc005algySHV4VkFNdmkwenNRWFcyX1dfTVhaTWhKUDBTYTd4dXVvVkR4YnhB?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-30T12:03:14+00:00"
+    },
+    {
+      "id": "hl-ed9bc7d6522d2f4c",
+      "date": "2026-12-30",
+      "title": "Turkey says its Russian S-400 defence systems have left the country",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-30T11:19:29+00:00"
+    },
+    {
+      "id": "hl-74f44cdf8732e7eb",
+      "date": "2026-12-30",
+      "title": "How Turkey's disposal of its Russian S-400 defence systems can reshape ties with the US",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTE9zS1lzeHgzUk9kNjNjRnAzT0VRNGFDRjlNSWZxcWFtaXBMbkhBTkwxSG9LODRocnF5T1BLWXRFaUxoYkU5LWtvNG1HajJBM1VGSUNGeUMxR2k3U0FOYkxUa2dndzJONFBiTEZDNVNIMmlIdmNpMlpKbkl4RXI0dTZHWEQzQURDRkozYVdwYWF3ZXNKaEJydmNHdFZsekIzX2QxTHFObEc0Nm0zYlVSZWNPVDN0b0NFYWcyV2Nfdms3Q0c3cXNlR2pWazNURHhhX1UyaC1rRFpnUQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-30T11:14:25+00:00"
+    },
+    {
+      "id": "hl-b1ea545154d59bfa",
+      "date": "2026-12-30",
+      "title": "防衛・航空宇宙 欧州株（ネットリターン）ＥＴＮ[498A]：上場ETNに係る信託財産状況報告書の開示について 2026年12月30日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ycEg2bEYtbU9BVTVjZmQycHlvRnlxY2RkV0RFazBmV3VRNkRGODdtOEhOcVpUNVRCOHBSbG05UWNYNVZhTU5VU3luWWZ0U1RhTUt5OV9VWGVpYi11RjhMLVJXNnpPM0g3MEE?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-30T06:30:00+00:00"
+    },
+    {
+      "id": "hl-6c252d9bea0f38e5",
+      "date": "2026-12-30",
+      "title": "防衛フォーカス 日本株（ネットリターン）ＥＴＮ[644A]：上場ETNに係る信託財産状況報告書の開示について 2026年12月30日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oTzRTTzZYaHQ2UTRMcDhlZzFGX2NMd3pqbkt2U0p5Z2FtRU5MM3R0Q3BJckppSlludDVxT2lRRmFFZ01NUElrZTVkMEpuc1U4dWJGX3JLN09vRmptLVR2YllDd1BMTHotTHc?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-30T06:30:00+00:00"
+    },
+    {
+      "id": "hl-9132a7877a3950b4",
+      "date": "2026-12-30",
+      "title": "画像 | 膨張する防衛費の背後で進む｢日本経済の軍事化｣がもたらす国家の帰結､軍事費負担が国家を貧しくさせる歴史の教訓",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxbEVqd3RrR0h6WElRQzVHMXl5UmtHS1RKclV6d2JTV0hzWDJtZDA3Tm1SLVROZDkzcC12SkoxeWs4dmF1UnNaZmhwSmlmQ0VFTDAzdllsbDU4WHJIOHc?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-30T06:03:09+00:00"
+    },
+    {
+      "id": "hl-5a75baed8b326694",
+      "date": "2026-12-30",
+      "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEtYVUNiSW9FaGlhdDVGN2NHZmg3UVpDQVhIYTdjeUh5aHY2ek8tSXlENXBCYjdyZi1fOVI5b05ENEtMZ2pGdE43UHdlSUZrTVF1endkcUNNeVBYT1EtNVlaSXhMM2tpajRMd1VhSXpqRG4xTTdNZldDUG9Lc1BwZTJPaVo2amxHXzRjdFo0Z2piQTR1ellwZmdqOUxjYlRBUUVWZ2xXRHp3OXVjZnBYdE8zWDliWHBL?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-30T03:00:00+00:00"
+    },
+    {
+      "id": "hl-a83833c7e53def0a",
+      "date": "2026-12-30",
+      "title": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDhwMmhIel91WEN0emFWX0tESHA3XzVKQVl4OGRsZFZrb0JnVmI2OWQ4dXFUb01xZ3RwNjVjeTVjSXNNNGszY1BqT2pxQUhoRXE0bVNmVlp3YUQtaFJKWVNXS0xROVg0ZGxSdURRd21iQ3plNFgtMXFYTklHRVItXzY3X004aE9ELUx1eHIzVTZjejJwY1Z6bUl0NG1uZ2xUVTRtaFFsZXlKM0ctbUhEck5RTHM?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-30T01:16:00+00:00"
+    },
+    {
+      "id": "hl-89c81d619b261672",
+      "date": "2026-12-29",
+      "title": "Trump was briefed on Israeli intelligence indicating Iran delivered drones to Cuba: Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnlnOHBRY0kyRTBFM1B5czQ1ZThNanBNWU0tSlc2Sm16UUZ6LVl1V1JiUEFBZjVNNXZqdUhtNlQ0NDZESk5JZ0JFcHVkbE1QMDZtVVJ6cS11a1Nza2hfTHhyVENCcFNTTi1ZWFlBdXE0aWhZampSOVEwbDR6c25UN2M1X1hiQ3dhWVBJMU55Y2xyNnFwYXJHSEFpX0NpV2hvWlZxX3hZWXp5cm0wcTFacDlCZEtIVXgtVnVGVXhieERjdkwyV0hhTEQ0NjU0QQ?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-29T22:25:00+00:00"
+    },
+    {
+      "id": "hl-ffcbbd96ced20489",
+      "date": "2026-12-29",
+      "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T21:23:00+00:00"
+    },
+    {
+      "id": "hl-93ea088b1506616e",
+      "date": "2026-12-29",
+      "title": "画像 | 1位｢小泉防衛相｣､訪日1300万円消費の中国富裕層も話題に､2026年読まれた《政治･経済･投資》の記事TOP20",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5MDF6ajZwaWRaQlp4VExPNElSTm9SWG5QcHJEVTlNTTNxdzdhQ0dMUVZNSTFlT1h5WjFwdlliTDNLYi1TNnlXUlJ4SWt0MGt3X1hvcmMwODl3RjZaTkE?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-29T21:20:40+00:00"
+    },
+    {
+      "id": "hl-ca75045bd18c0a4f",
+      "date": "2026-12-29",
+      "title": "〈防衛費拡大〉パワポ職人が得をする構図とは…｢早く､ゴミを入れてどうする｣防衛省の新調達制度に専門家が抱く懸念",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lV01pak96ZnJMRjh1anBqMEthN0xvTjNoSEptdlZlOWxTUWNORFNLdVVERUNPNjJQVTFUdGlXVkVDeVk3blFCS1JfU1l0WTJtaTZrYk1keE9wZVE?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-29T21:00:00+00:00"
+    },
+    {
+      "id": "hl-4a3ad304ebeaa4f0",
+      "date": "2026-12-29",
+      "title": "〈防衛費拡大〉パワポ職人が得をする構図とは…｢早く､ゴミを入れてどうする｣防衛省の新調達制度に専門家が抱く懸念",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wUjdzbWZwM0xSZkk0WlE3S1JQQXVnX0J4NVBSaGpsME15RXczN0xSSVVtdkJnRGZOT1Z3dElmektvZkhIbVVYbGEtTkt2RzFIdTlWYkFuUy11R01VNHZZ?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-29T21:00:00+00:00"
+    },
+    {
+      "id": "hl-b16c382a12e49e9a",
+      "date": "2026-12-29",
+      "title": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T18:59:06+00:00"
+    },
+    {
+      "id": "hl-6e2359ad148e50a1",
+      "date": "2026-12-29",
+      "title": "Ukrainian foreign minister says agreement reached to secure new air defence interceptors",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeVVQQmpsUDRUSnRWZUppZXp1WmZ4NWFXYkNILUNGWEo2NVQ5TjZQLVYwTWoxN19yNVFHVGljbjFwNlYwb3F0X3BBOXNvLXBhS2hnTS1qQjl6bUtCcnExRDdzZGNuQzdudnZjZGJZejd3aVVzcGR5Nl9GaTJQVVVlLXBiYlhNN0VtT1FHTzBRMjNWYTNlekpNNnd6d3FjTGJpQmM2eW9FczhlSF9DNjg0bGNnVjNnbnBRRzRiYzJqb1VRaTNJZXlLRnVhT1poVXVY?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T18:13:01+00:00"
+    },
+    {
+      "id": "hl-6754f2b83b4c65e5",
+      "date": "2026-12-29",
+      "title": "Former Defense Secretary on U.S. strikes on Cuba: Trump admin. has to ‘justify’ this to Congress",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVkQ2ZUJEUVNIdWxtLTN3OGhweW1SQlJ4czljZkhEazVzalpqR25xZ0NuVUNrenhhTENrRzRJa1lmM0JVVXRPcGtHaVlrVm41aFFrODhadm5nUzFxcGl0a05PQXcyZFU0ZDc1aHZ6a1dlY0w5Zm9aYWpuY1FJN1MyVWx0ZmdhT3VJR09GWFJ1UGlxN0l4VzN0a0NuVW1UeUlFTl9ZUlAwSXF5NWFNaXF3d3NOdHJVTFJBWVFqdUNra3RRbWNuLUxRbHVkTHNGQQ?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-29T17:27:00+00:00"
+    },
+    {
+      "id": "hl-15b66182b8288afe",
+      "date": "2026-12-29",
+      "title": "Ukraine’s Drone Chief Is Getting Worried About AI Use in Warfare",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYjd3VzFYTHpvUlJ0WFY5TWEyTHRkU0lQbVlzQ3hjRFNCRmlhc05lbXJxTE5CNmdOYXNRbkpIbzJTVF84Q3VlTzZVbHdLc0VFdTNNX1o3ODEtLWxVM3Vodnd4bWc3Z3FKVDdRb2s2bURkUm5aeW9IbmkxaWRnNzJnVGpyUkh0cy1sMUtKUHNNZFBhQ3hsYUt0YXowcWVvZjVua2NQY1RBaEdTWldHQ25nUFlBRTNrMUFjeXN3eGlBZFg1dw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-29T16:46:36+00:00"
+    },
+    {
+      "id": "hl-b2a41d48b14fa724",
+      "date": "2026-12-29",
+      "title": "Israel Plans One Million Drones in Robotics Warfare Push",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjREWF8yWkF2ZGg2V3BWUjdFR2x6UXRHRlQzSHFJVHVYc2dRNGp5YWwzNzZuOThrMUNvaV9ONzJrTERXVHNsWEQxaXNTQ1ZzRTNtRkRaUU9zb1I4cnM3SHg2TkRGeGZvWU5Eb3l2SkpWN0pleTVDM0h3bUZTeE5PczgzLTNLZzg4ZmVGOTJxVFVocVFfdWwzeWl0SDB3UGpOdG1SR3llQVB6U0U?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-29T11:58:13+00:00"
+    },
+    {
+      "id": "hl-298bb50efda73f09",
+      "date": "2026-12-29",
+      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T11:45:00+00:00"
+    },
+    {
+      "id": "hl-791a057fe90c9f96",
+      "date": "2026-12-29",
+      "title": "防衛株が上昇、IHIが5%高 米国のキューバ攻撃受け",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KakRTMWFNZ2RvY0J5dzZ4em9QZ01Id0NPQmlhZG50OF9LSnNBZjJqaG42RFpPNHRNTFBGSm5jbWtFaTV4MlJ2VjFsMHdUZG5xTjdSenhPNGRYZDZCV1ZvN1VXOUMwZ0lwQy1uRw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T10:15:49+00:00"
+    },
+    {
+      "id": "hl-ac47138135010994",
+      "date": "2026-12-29",
+      "title": "Pentagon to Remove CXMT From Military-Linked Companies List",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0tTcFl1TWpwZzBVX1M1SDZCaWRMZDc2bTdwa2ZSMjlFUVdEVktpQVhHTFQwNWE3clVocnVZMEFoWWFlbGR6bDU4dzlQWm5MNkl0anltaEtqdWJ5Z0hZeXdKRkpsYldRSGg1VXMyd3VwdHJwN3RBOEJMSTBFYWlNVWo4Z1UzNzJrQ0VuTkJ5ZHhWVndqZnU5amIwVjBtMXdxZGc?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-29T10:14:00+00:00"
+    },
+    {
+      "id": "hl-5038e697b60d84cf",
+      "date": "2026-12-29",
+      "title": "Finland buys $85 million anti-drone radar system after airspace incursions",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T09:25:43+00:00"
+    },
+    {
+      "id": "hl-8ee2a52b6edd8b3d",
+      "date": "2026-12-29",
+      "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T04:15:36+00:00"
+    },
+    {
+      "id": "hl-516c3253aacd58b7",
+      "date": "2026-12-29",
+      "title": "上海株前引け 反発 キューバ攻撃で防衛株に買い 半導体も上昇",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uZFJMTXdNTzdUc2ZmcGlrYlNRN1dZZmdaTUhHTlNBaS1DaGNfU19PM2hfMzVaVjhhOVljOE9tVENmOGJ4aWx5M09xcFFPWThDSlcxUk91aVYxWGtnTUFsdGxmbFBtTkV6eE1lZA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T03:45:38+00:00"
+    },
+    {
+      "id": "hl-55231242a5f527d3",
+      "date": "2026-12-29",
+      "title": "IHIなど防衛関連株が高い､地政学リスクの高まりを意識 - 四季報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PVF8wamRsRGllQjc2c0hQMEFnM0pOTGU1aDVBdk9aeHhEN19iT2VpUXlwejRHeVlzWVg0TFplc2FTWGN2Mk1pMW94Rnl0ZVZwUnk4NUZ0OA?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-29T00:55:27+00:00"
+    },
+    {
+      "id": "hl-d747e7414148d026",
+      "date": "2026-12-29",
+      "title": "1位｢小泉防衛相｣､訪日1300万円消費の中国富裕層も話題に､2026年読まれた《政治･経済･投資》の記事TOP20",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4YlFkdUUyVkZxUlZ0VHF5WGFqQVZaLUlnclhKZWI4bHhOaUctUWhpOEEwUlVqT1gwZkVrOFZzU3hUWkY1RkxzTWFwWFIteGx6QzY3dGRZckg0R3c?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "id": "hl-98ec73c44c130ff2",
+      "date": "2026-12-29",
+      "title": "1位｢小泉防衛相｣､訪日1300万円消費の中国富裕層も話題に､2026年読まれた《政治･経済･投資》の記事TOP20",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8ycDZ2U1RXSm9IbVNjbjZoN3k4bWUxMDVhcHNUYnVSMDB2R3U1dFJ4dTR6a1RqempMamI2RktSQm1aWWRjOW9DYnVrNy1QZXMwT2c?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "id": "hl-05752e2129b4640d",
+      "date": "2026-12-28",
+      "title": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDBPYWFIbUpseHNZdWhrbHZkUktISjJ1TVdtVktORzdWTExOOElITk16djlhWWcyWU1aZnJGZ0lpaGNYdlhjcUo2TGdJa3ZwNGNtREpKd1hRMEdCXy1HX1BNeUlEdmpDVHRBTlVYWG5yR1hjZEdwRTMzQ0VLVEFlZ3Mtcl9Kcl9tUW1PMnF6QlF5U1ptNVVudWN2Sm14RkVSNlo1bkhvZVBpbHNiMWJZ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T23:14:00+00:00"
+    },
+    {
+      "id": "hl-e5e7f7c712f1a1e5",
+      "date": "2026-12-28",
+      "title": "Kochav Defense Acquisition Corp. (KCHV) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRGhGMFN2cHNWOG9KYXBhdFFoYzBKZThZWmF5dWlORnloZFhib0c2bmRKZml3dUx5ckZDTjdSWGdWdTVPR1NIZGhUNHNMZ3pGYmxMMjNia2Z3NjNQTERHbm1tMHBOV25NQjc4TXlFY2VaODUwVEJtVTRlY3JYMXd6Mk55WQ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T21:10:00+00:00"
+    },
+    {
+      "id": "hl-cdd33c9de8c64152",
+      "date": "2026-12-28",
+      "title": "〈防衛費拡大〉｢買う力｣は足りているか､｢業者のカタログが仕様書に｣の死角…専門家が警鐘､自衛隊調達の危うさ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ralBjVEVXYUxhTnlETXQwN2FtaHZuS3VnVnVpYlhNNzJucTYtUHZSazI2Ym96ZFFsa0FLd1lBd3htWkZkU0xEcGpFa2Q1UEowWEZoMm1Qak5ybUE?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-28T21:00:00+00:00"
+    },
+    {
+      "id": "hl-4ab605e1f9b336d4",
+      "date": "2026-12-28",
+      "title": "〈防衛費拡大〉｢買う力｣は足りているか､｢業者のカタログが仕様書に｣の死角…専門家が警鐘､自衛隊調達の危うさ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4dlB0UVQ0MTZWaHQ1WGQ3U0hOMzdNcjU1dk9yeFZrWVJJMkJ6V1ctbHMzbDYtcVVmdzE3SXNEMktWVzVKanM2RWw0dTNPaWtxS1h1YjJmMkZpOUZTVGdZ?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-28T21:00:00+00:00"
+    },
+    {
+      "id": "hl-82258ec0ff7f4b74",
+      "date": "2026-12-28",
+      "title": "Defense Metals Corp. (DFMTF) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CVmRXejlOU2w4T1VfWWUzUFdVZDFDX0pFRzhFcENWMVhXM3lFUjJZSlZiZEY0MnJDbTU2SnV0RFBoc05IQi0tTno4czhTaFhlal9PRm1ITV9VUU84MkgyMm1BajExSGx1ZDVVU0phbDZTS1VNcGRmSQ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T20:45:00+00:00"
+    },
+    {
+      "id": "hl-560335d2d013bfa9",
+      "date": "2026-12-28",
+      "title": "Calling It ‘Phase One,’ Donald Trump Orders a Military Strike on Cuba",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdjJRcC1heFVQaC1oT3NNVmQ0QkpKcnJSX1U2bFVLdmJ0WjB3QVZHbmlwU1lrLTRoV2NGUlZlYkxrMmh5Y3p1UEF0b3Vsdmt1NnhzR1A1R3VJSl9hNWtKQi1VZkRjdzdXTUpJM2tSQWN5c1FKa0pNOWlFM0tSYm1EUHIzV09tRlVqVDFWWU05ZW52UTVkOHNrTGRBWEpFYUdMOWZRSUlaQ21DUllxZ0hRQW83dzVkeThqN29TcVZaRGVGbGFWTHM1UlJrVF85bTRuSnAyRDBFUGltci13cUZ4aWU4MlQ2a3RxT1E?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T20:44:00+00:00"
+    },
+    {
+      "id": "hl-67d88828c2893896",
+      "date": "2026-12-28",
+      "title": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWlObFhRUWs5dk9aM2FFZmREWFFRbkJaRXVVbi12V19OQVhjQXBrYXcwYVNHalU1aHFLS2ZsczFiTEFOWUdINW1nU0JDT0MwOVBMajRKRHZ6VTJnMFNVYXpKcktzZ0kteU10QlNpM1BodS1Nb19oWUtUZUdrNWx3ZFZkQnlvNV8zbmQ2NU1lbGdiWC1DUVBuc0Z6LXlSNTg2OUR2RUVwTWVsaEhuSFpjRzBFd0RrSmYtdmRjTmhRblFJTEdBNHpFUUdQYUZpOXg0?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-28T20:01:25+00:00"
+    },
+    {
+      "id": "hl-20f94a1558057e8c",
+      "date": "2026-12-28",
+      "title": "陸尉死亡、防衛省・自衛隊は「膿を出し切れるか」 与党から厳しい声",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TNHk4b2M0UURpQUs2RjZ5Wkx1WmVYbWN3ZGtNaXhtUjh3djNBUmhTbzNBTG5fQmlyOUN2YzZFcUk0VDFnX0NBNlgyXzRuckhFeHJ6VHUzTENqSm9hN2p3OV9HeVQyYXl5aTA1bg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-28T20:00:00+00:00"
+    },
+    {
+      "id": "hl-45370268782966cf",
+      "date": "2026-12-28",
+      "title": "Trump’s Rationale That Cuba Posed Drone Threat to U.S. Draws Scrutiny",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnpHUHU1SFZYNlIxMlJoVENqdHo0WXhsT0VJZWljY19UamxKaEwzQkFMajN6bWJPUDN0eUROQ3dUNTlXZV9aT0NNYnd4bXdhYmsweVk1akNNZHYtaTRRRklaWjZKbGFWVjYzQTl6WjVOTFlzbmJOcXhKd240RklubW1iSk5xQk9CaW1tTHBUSkwzSzE2OVpta192QlYwdDdRRWJEVTNmdWlZbnBSSzVhdmFtUS0tMU56bk5lS0xyU2w?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T19:49:00+00:00"
+    },
+    {
+      "id": "hl-83b1592fbb71f493",
+      "date": "2026-12-28",
+      "title": "Tessera Defense & Homeland Security Inc. (HLSQ) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54ak8wVXh0c1FJSG1mam15eUFUbEl1QWxQelRsbjlmRkt6aDA2Vmt4VmFIUGloeVFCUnVkV0YwX2l4UGtIQkt0NjY2LUowWjVDcGhmODdXa3h5Zi0xNm1QNHYwRVlxNjZBVE92anR1bEdFaWVzRFliN1hTdXQ0YlE?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T17:35:00+00:00"
+    },
+    {
+      "id": "hl-2e4dab2c9b4eceed",
+      "date": "2026-12-28",
+      "title": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkVobl9PM3dfSTlmSkhRQklTMWw2N1FBQ0VJYUJDbWg4ZFZic3RJLWVtbHNZUWYyOHRqdnJzSzdhNWp0VDR2SEhLMFJiU1ZWSzdfNVktMnhkVlpjYUJmWDBtUUk2dUpCWHNMaUV5a2RwaGhvTUU0LUdYUlE1bUQ1eFB4b0pIOTExWTVIMEdpQ3hXUjJkMnJQNnluWjAySHNpb1NaM1Z6OHVtd0NaWHgwb3JNZTVGZw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-28T17:32:32+00:00"
+    },
+    {
+      "id": "hl-3366a5498bcd675d",
+      "date": "2026-12-28",
+      "title": "Trump’s Cuba Claims Assailed: ‘Those Drones Are Kiddie Stuff’",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObGNzT0NEYmlYWEE5VGR4X1dPaVF0aW1BVUwzaXczS0cxLWw3U1FWUWtCaUIzN3NOdXRPTzZDZjlhRUd6a2wxeWxMMVVWdTF2RkhtN084ZGQ0aXU2RGYwOG05VmlhclBzY0ZwUnFTa0hqZlRSVnNIYWVLUUpZSlRFMl9fNGU3d2d3M3l0NWFLWTZ1ZFFXdVZRTFRPaWVSN3M3RjhjMUdGV2lTOGc2c01jb3hxbDNQdw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-28T17:19:19+00:00"
+    },
+    {
+      "id": "hl-13aa731034093019",
+      "date": "2026-12-28",
+      "title": "Trump Defends Cuba Attack, Says Drones Posed Threat to US",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmtnTzFvYld2T0xpSk1YTXhWTmFTVE1RaTVBOWdyZFNFRnNhWENXd29EUFNBQUx4QVRpNGtpVGVvX3luOHhWeFdQR3FaOGFOOUV6cWd6NVJPdEpWaUgwa3RzWU1PN1E5TGVrRDVWSUwtSTU4d1hMRmZrVng2SjNsTDZ1RVM3X0ZvVzBicjBGT1lqdVFSN2FnSmpOUzA1alQtcWt4N0hIdE56ZG9XbFBzSW1TTHg?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-28T17:06:50+00:00"
+    },
+    {
+      "id": "hl-06276648e75260e1",
+      "date": "2026-12-28",
+      "title": "小泉進次郎防衛相、年末訓示で深く反省と陳謝 陸自3尉「私的訓練」死亡事件",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03U3ZtVTRqbFY2VWdwa2ZFRmlfRTRCdTh3cFg2Wl9ZVFJNSlNvcHh1VFkwR3NxMWhPNWJjR0pTazB6djV1eFVFVzhQZFg4aVA0Z3kwR2dXdlVDbWtXQUp6U3A3U1o2NXZHemFJSA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-28T16:30:00+00:00"
+    },
+    {
+      "id": "hl-571a0930dd715707",
+      "date": "2026-12-28",
+      "title": "T3 Defense Inc. (DFNS) Financials - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTFtakpWdmlKLVZMT1hZYWtJUFlLcWF2enpUa0pHYndQaHdrY2hMQXhvRkZyc1pVOE1KaFRtaTByVXRwSURhU25TcFpLWUFaODFySTYyRmQ3NUsxbkZIWVF1RTdEa3ppZmJGUzBZTDZnN2w5NTZLbnlKS2FNYkVwWTQ0QQ?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-28T16:26:00+00:00"
+    },
+    {
+      "id": "hl-37c49172d2461bc0",
+      "date": "2026-12-28",
+      "title": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-28T11:44:03+00:00"
+    },
+    {
+      "id": "hl-5b1aaf92e987d495",
+      "date": "2026-12-28",
+      "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-28T10:42:00+00:00"
+    },
+    {
+      "id": "hl-c87bf7bbdd115132",
+      "date": "2026-12-28",
+      "title": "South Africa condemns US military strikes against Cuba, foreign ministry says",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZSzhabmcxd3ZVVTJqMlo5TjNuZVhjZVZWb3gwdXlIdHhOTVR0b0VYVmgxWlVhZmx4VFRLWjZVNGdkdlhNVTZ1bmVwQzlHTERZMENNU0FaRWNEdVFoM1pyWUpoR2hHM1JpVkk3T3JmbDZyVk8yVU1mUGwzb2JrSVBJN3JzVFVTWTV5T09UWGRkME1zdy10WGZfaXcxWDd6bDhiamIxZlM3VEpxVDU2NV9lSE1RSVZQT25VT3N5d3R6Y2c0Qnc?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-28T10:40:03+00:00"
+    },
+    {
+      "id": "hl-d2922940a4975da5",
+      "date": "2026-12-28",
+      "title": "官房長官、防衛装備輸出へ「業界再編が必要」 金融の資金供給重視",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XQzVOOHJhZGJFTzllbmg0SEVfTnVzb2lSak00SEFMYzlya3dpRU5ISzdSQ3FsdnNjeVlMU1ZXamh1cmltd3FmZk5ENlk2NDdCbUl1Z0g0eDNOTGV4UENwUTNxdGZScGZFN3FNdw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-28T10:20:00+00:00"
+    },
+    {
+      "id": "hl-f7000ceb2334b65f",
+      "date": "2026-12-27",
+      "title": "H3ロケット成功、「はやぶさ2」の地球防衛実証 日本の宇宙開発前進",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRFNCYXZTUEVuYXJRTkpvZ2FXRXBLbUNxMTdfVXZyei1VQk1kTURJZldrWV9GaG1RaXowakFfcTVJdXJYU1VseElwbFdmNno0eUxYR2l2ZU05N1ZWOUFobER4bVQ5c2RXQkJEMw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "id": "hl-99248b1d72bf87b9",
+      "date": "2026-12-27",
+      "title": "米国の武器輸出許可、同盟国向けの手続き簡略に 防衛産業の垣根低く",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1adjgtYUlQaHJNeWpmMTFGS2ItMWZxRi15aFZrel9ab3MyRmZteHhlTDFCRUpVc2Z0TnRRMTF1a09FT19NVGxOY3VMbk0xSVhCaU44V0szN09yS2dxeEhoRnd1S2VBRzVGVFFveQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "id": "hl-8ff58f284fd2a3fa",
+      "date": "2026-12-27",
+      "title": "電磁砲・NTTの光通信チップ 読まれた記事〜防衛・宇宙編 - 日経テックフォーサイト",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmdNczNKVl9sbkhPY3N2UHB2V09naC1LTEJVbzdPN2VzRTJTNlJYRFplTktIdjJuWk1WVE9oSEdVQnQzUDhtQkZzbFF4b0hvdkZEWGpFMlJHaVZPMFdSaVVBWVgxWDhTd3hqRjRydXhzVElUVnoyNXpzS2VsdEY5b3p1NF8zbEk?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "id": "hl-0464761b1129111a",
+      "date": "2026-12-27",
+      "title": "スカパーJSATの株価、自社観測衛星で再び株高軌道へ 防衛需要に照準 - 日経ヴェリタス",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CekpOZXBTYjhKQjRMOFc1OUtVbkJna1lGSlJ0b1NVU2FFZm45YnpjSzhrS2w1d3dFZ2dqRk9qSG9icXhpUzUzUjI3QnJQSU00YU5jaEtXbTAwUVQ2STFpc0F2WFc0MHJvNkp1Q0xaQUNLQ1E5VGVUN0lTNTR6UQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "id": "hl-e53132b160d92a4d",
+      "date": "2026-12-27",
+      "title": "イラン大統領、27年度予算案を議会提出 防衛能力を強化",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94dVR4WWZzNmNtdEN2ZTYxTnpyZUNYQ3V2QTJHMGtfVUM2MEh2c1RJOTlRUnZYWkRlOTNQT3lwd2ktSDNjaHFuRWUtMy04V0gyRms2eW42bVVMOWgtS1ZQNTlHZGpGbzZyVFNlMg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-27T15:42:02+00:00"
+    },
+    {
+      "id": "hl-a20bc8d2a8903f9a",
+      "date": "2026-12-27",
+      "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-27T15:05:16+00:00"
+    },
+    {
+      "id": "hl-17dcf6779b5b3f6c",
+      "date": "2026-12-27",
+      "title": "Cuba on edge as rumors of potential US military action rattle island",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-27T08:00:00+00:00"
+    },
+    {
+      "id": "hl-03673403dc311076",
+      "date": "2026-12-27",
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTThDUzhrZEFCSGN6Ul9MNWFRVk5QUmZpRUNqckJET2s2NlJPOHRkeGxiSTdub1lNZEx6amptVHBaWU1CWV8yTWcwZ19McGZOY2lLRXg2ZXF5WFV6dGhCM1RkY2N4WUVkTjJ6TVl3dGsyY1ExQkF0QndmUGJpeUc4dTNCbGNBYkI4Rm9BbnhfclN0ei150gGaAUFVX3lxTFB4TFdUajJkLWRjWnFaODBtdnh1alZKSjNnYTZFdkk3bUZ4NlhEZGR5aGkzRlhublRDNnRHSkU0R3NwTDRkaGFsRlpzVjUxcHp0YkxTRjdSLWpLWDZ4WHhYd1AyQndubElDS1lPU2czUWkwNVZQUFBzNHZfMnZmY2o0UjhZYWI2WlZxQUxSbXIyUDI4ZmFTc0pic2c?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-27T07:53:10+00:00"
+    },
+    {
+      "id": "hl-d75fcb2629bde87f",
+      "date": "2026-12-26",
+      "title": "令和時代のネットワーク防衛術 - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODlvQ2hTay12azhreF9yT1pMSFNPSmQyVWNwZG5qaWx1WnpiY05SZjkzX19yeVFOSzdnOUpsMHpweDYyOFVtSEZxVDl5Q0Q0VXo5cVFtT1NjcmdPRkQ1RUdIT0xXcjljaVA5aWVnc1RDeU5JOWE1QV9ERmE1aE5kZlA0V2gzR00tYzRjczlWeFREUndyWFlSZng5MlNsVlAzSjdiRXhtU3l2azBrclZYXzZlN3hTUmFRSVY3ZC1USTRIUm1BQXhJ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-26T21:47:20+00:00"
+    },
+    {
+      "id": "hl-187255546d0f4816",
+      "date": "2026-12-26",
+      "title": "Poland says Russian drone crashed on its territory",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-26T21:40:08+00:00"
+    },
+    {
+      "id": "hl-d81303e14c01d217",
+      "date": "2026-12-26",
+      "title": "膨張する防衛費の背後で進む｢日本経済の軍事化｣がもたらす国家の帰結､軍事費負担が国家を貧しくさせる歴史の教訓",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OemhpU0c4b0ZLRlJ2SGFEWFlqZWVaVXhERDFJQnY1S2I5N2ZDbFpJTWJaUXJ4TnNIM2JoZFF1ZkItRlpSU3N0N2N6b21hdnU0aE5YcEZOaXlWcGM?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-26T21:00:00+00:00"
     }
   ]
 }

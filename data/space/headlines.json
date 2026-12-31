@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-30T17:36:31.570549+00:00",
+  "fetched_at": "2026-12-31T17:46:10.426321+00:00",
   "theme": "space",
   "sources": [
     "日経",
@@ -13,16 +13,208 @@
     "SpaceNews"
   ],
   "fetch_notes": [
-    "日経: 失敗 (HTTP Error 503: Service Unavailable)",
-    "Bloomberg: 失敗 (HTTP Error 503: Service Unavailable)",
-    "Reuters: 失敗 (HTTP Error 503: Service Unavailable)",
-    "CNBC: 失敗 (HTTP Error 503: Service Unavailable)",
-    "WSJ: 失敗 (HTTP Error 503: Service Unavailable)",
-    "日刊工業: 失敗 (HTTP Error 503: Service Unavailable)",
-    "東洋経済: 失敗 (HTTP Error 503: Service Unavailable)",
-    "SpaceNews: 9件"
+    "日経: 失敗 (HTTP Error 429: Too Many Requests)",
+    "Bloomberg: 13件",
+    "Reuters: 6件",
+    "CNBC: 2件",
+    "WSJ: 2件",
+    "日刊工業: 0件",
+    "東洋経済: 2件",
+    "SpaceNews: 8件"
   ],
   "items": [
+    {
+      "id": "hl-c177008500d8856a",
+      "date": "2026-12-31",
+      "title": "IOWN､宇宙､造船､海底ケーブル…2027年の大飛躍を先取り！ - 四季報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ITWF0dWpyT3ROcXZHcG14S1hEamtCcEVRcnJOUnhiWkEyV2s0dnlYcDF0Ukg3eTJqeGhLVFg1Uld1Z2g2ajF4Z1BvelVWRkxVOXJZOHd4bw?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-31T17:00:10+00:00"
+    },
+    {
+      "id": "hl-ce2c3d38c271a9dd",
+      "date": "2026-12-31",
+      "title": "画像 | 滞空時間6秒､公道不可の｢ロケット｣モデル——テスラの《空飛ぶクルマ》は商機を生むか 12ページ目 | ビジネス",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DNDUwTU1JeVp2YmJjYVRtNTNSbmZIRUlKVTVBMm1DVV9KT0RtTDRSZmVDdl84UnlGazRmUVh4SGd2YXktLWM2Mmx0dnJ5MHhMSUJmdEJYVndUVFlvUmdr?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-31T08:39:09+00:00"
+    },
+    {
+      "id": "hl-b39f4dfc1c501966",
+      "date": "2026-12-30",
+      "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-30T20:49:05+00:00"
+    },
+    {
+      "id": "hl-32b137e4db604cfb",
+      "date": "2026-12-30",
+      "title": "Space Exploration Technologies Corp",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90dllScWI3RTF2ZmszZTRRNWxVQm1fYnZFeXl5SkZVRUc4bzlZX2dqMFRqWGwzczNKWVBJVzUtUEYtTzhYLUVrdTV6M084cnhtb09famUyUmxEa3J4V3l0QnpMWQ?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-30T20:45:59+00:00"
+    },
+    {
+      "id": "hl-c61b430128ea1433",
+      "date": "2026-12-30",
+      "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-30T19:48:36+00:00"
+    },
+    {
+      "id": "hl-3a61dedf181bf51d",
+      "date": "2026-12-30",
+      "title": "Investors eye space as extension of AI infrastructure bets​",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-30T17:45:03+00:00"
+    },
+    {
+      "id": "hl-a1e616f59a6303f5",
+      "date": "2026-12-30",
+      "title": "Andrea Williams, Space Exploration Technologies Corp: Profile and Biography",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Szg0NGFUTXZPSzVfSElSTHhQX3RHSUUtQXVXR2JSMWZBX0dRd1Q2U0xFVEN2WHJaYkY1bUhzZV9idU1Od3NUcXVtOHdsVERWaU9kUlNrenYtY1UtNkE?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-30T13:49:47+00:00"
+    },
+    {
+      "id": "hl-2da0d639f496eb72",
+      "date": "2026-12-29",
+      "title": "Watch Weighing the Future of Data Centers in Space",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGk3TG85Y1VlYkxvZmJzWjdxclNybW5TOXE4ZEVNQkhZR21aZmR2c2tEX05qd251TTVmdVZXZWo4bloyTWp3RUc1ckQwQTkzQjNaVG10a29nWVlZN1U1d1NLcHB5eUVhUlRmS1NwZ29xTEFLSlRiSUxkYVNoS1pxWEkwUGlSNTVJWmFJU2R1NjZkMjYwNldSQU55dTFON2Vr?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-29T19:04:17+00:00"
+    },
+    {
+      "id": "hl-169bdd4c53bf3466",
+      "date": "2026-12-29",
+      "title": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3E1ODI4UTdCSWtNYUdrSDN1OUdPQ290bElSa2hYTUFqVVBSbnplMnFJS1FiSk9EVHZlemJQYWtuU25aUXptbkpaMVIySkxVQThpblgyQWhvdVdtVjZRSW5jbmFMdHM2UFoxNFZWRHdwUUxLY2MwVFZSYmY3MTRTVEdOZlplY2k0cGdRRmJnclRvWWdRaTRsQTln?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-29T17:44:00+00:00"
+    },
+    {
+      "id": "hl-254fba82e4cf7829",
+      "date": "2026-12-29",
+      "title": "SpaceX Asks to Launch Satellite Network for Moon Communications",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmNYa2o2c3lHZjBRSFF3SnNjcnhmOXotWVVoNXdwck9pS1NBSE4wUTVwWVFYSDM1MGNjeV9hZVcwaE9vMklaa2dqeDh3cGVVWkdiUDBuYkZvekRjZ2FwUTJsVnk1djM0N1R1ZzZodnJpVnMyLW9vbzZtWUE1LW1NaGgwNGlVWkRXZUlhdm9JamhoUFZRYlZ0XzZVZ3BuNTVzTnNNTlBMdGVIT0t2bTNiWlVPMk8?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-29T16:51:30+00:00"
+    },
+    {
+      "id": "hl-51293e863d9e2cfd",
+      "date": "2026-12-29",
+      "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T16:24:00+00:00"
+    },
+    {
+      "id": "hl-9d342d1db02549fa",
+      "date": "2026-12-29",
+      "title": "Space Capital's Chad Anderson on record space investment and the 2027 outlook",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN2xFVnhPVXNURi1pUTVzSFc3b3hBQjVxdmJRRU00UERHSWZaYllBZ0JNcXROZlNqWnJ0d1R4WTVoMlJyUXhZWGlhZWMtTE9kdmp2a1RmLU1xaGhvMFdmQjluR0d5NlB4Ni0wWWpNazhOaUplaGlwZUtrSWFkSjF0QjVOckZTOE92bFY3b1JOWDI3bGFqRHUtZnd5SnJnRmhmZ1N5YzV0Y055eTBQNEtHZzJlTjNzQ1lYYXJn?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-29T12:09:08+00:00"
+    },
+    {
+      "id": "hl-3150fffd8c96052e",
+      "date": "2026-12-29",
+      "title": "Space stocks' wild ride in 2026 and what's next for the sector",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDBLTjJCTUdvSElhZHpFYmNXRGR0ZGU4akxXOHFhOUdHNU4ySF9yN3czX2t1RnFfUzViMExnR29PdFBoa2U1WGJkdkJfWTdfdVdKSHZhcjZ6d0NuUTdlWXRPaUNPUEI3ZTBrRXBnRHNtSzRfbDFCZk14cnJRZGJJbHpnR1dEMGU0NzZFenBfMFk3QmJIYVZQYkpnRnRobWdCZnFEMUFn?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-29T12:06:10+00:00"
+    },
+    {
+      "id": "hl-32dd54464c085c95",
+      "date": "2026-12-29",
+      "title": "China reports record 99 space launches in 2026",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUgyUFpkcWhFX2Y3LTFGS0pTVEItSldFMTNzeVU3dFJuOWVFV1RDdVpoSGNFUUl0YTdKV0ZDRmNmX3dTSnVnaXgwWlBndDhUcUVCSDBzczZFcmVWVGlYX3o4dnVYbC1ZT2JQcGtySHh4MWh1RklkUUJCRnlrY1BkTzFlV2RWX1dNSndfN19EX19fR1pwS1lPTm9DUzJwSmZXZ2dqNA?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T08:34:09+00:00"
+    },
+    {
+      "id": "hl-222e8fcb790c5c50",
+      "date": "2026-12-28",
+      "title": "Brian Bjelde, Space Exploration Technologies Corp: Profile and Biography",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JSEhCS0Fka3V5U01aQlZjQ1hYSWlBcWNsVklhRE9FNVcyMUhZZGpNT2ZKVWNsUzRxX3lTWWJscE9nMk1YaUNMWW13QWpQZTRMWVI3ZXlocHpjMG1YUGc?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-28T14:37:53+00:00"
+    },
+    {
+      "id": "hl-c06a9266059c9291",
+      "date": "2026-12-28",
+      "title": "Chris Boynton, Karman Space & Defense Gulfport LLC: Profile and Biography",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ocjQ5UUdfWTJKR3VYWmduRFJoZkI1ZVZDbmtCTnNlUnlmNXFuT2VrZkdIZ0F3UWFFeWNwYlBTRF9TdWlQb3Y0Q19HN0VXVjlkNjB3d0VBNlFHQXd2cWc?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-28T11:24:32+00:00"
+    },
+    {
+      "id": "hl-a58710541cae8f16",
+      "date": "2026-12-28",
+      "title": "Joe Petrzelka, Space Exploration Technologies: Profile and Biography",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XbGhFNXVOZHBuTzNqdFRtN1o2dWZLTXc0aDB5MHJzeTM2QTAzSlhQUUlMWm5RS3ltNHE4Vlh6ZXpkMEl5Y2xZVnI4UmswckJxTlZVY1ota183QXVieUE?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-28T10:57:24+00:00"
+    },
+    {
+      "id": "hl-859cf61f87e55b90",
+      "date": "2026-12-28",
+      "title": "Jon Rambeau, Karman Space & Defense Gulfport LLC: Profile and Biography",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55RHQ5VVhzVzhwOE1Yc2ROb19OWTFlX0RjdmJTR3ptRktNak5nb1ZCbmNNNHY2bzFCQzRCcDRFTVRacUEtTXJ0b1R4MThYY19CZ3NnaUp5bDBJM2R4MDBCSGp5MmRqZDhYVUwtVmVicw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-28T09:03:13+00:00"
+    },
+    {
+      "id": "hl-3f7df186c2e8771b",
+      "date": "2026-12-28",
+      "title": "Bernd Lienhard, Silicon Space Technology Corp: Profile and Biography",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FS0dleFhabWxPR0Q3R3FXWVpkQURVZWRzc2sta1lOajNuTzN6UVNvcXB6VFNzWHVkc3dFcXRWV0hZYVZBbUd4WkhoWUxtV3Zsc2ZLOXM1SDlKOWN4SThlbTFTRQ?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-28T08:06:22+00:00"
+    },
+    {
+      "id": "hl-b8249bac223e47da",
+      "date": "2026-12-27",
+      "title": "Suzanne Clarkson, Third Space Group Ltd/The: Profile and Biography",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96NU5ESENCWEVRbU5XWEpJbW5KcDJ3VElpdkstMU9ISGhuXzBEZGtmUWM0N0ppVFNYbEdYQXp2SFhQV1BjWnV1SUpIT0NKa2FIT3B2Y0JqU3YwQzFqNmc?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-27T21:27:32+00:00"
+    },
+    {
+      "id": "hl-e3cdf6bb2991f16b",
+      "date": "2026-12-27",
+      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-27T02:34:15+00:00"
+    },
+    {
+      "id": "hl-33ab3d8a3c1b6418",
+      "date": "2026-12-26",
+      "title": "Watch What’s Behind Russia’s Space Nuke Threat",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTG9wWWNxdUYtR1R4REpZdDN0SHJaSHRHbDhFWHZ1cUpUMUt0cmxVZE4yVGZyZlhlbkJYOVJEX0JYdS1DZEczbzhteHdkNXBIclFNS3hnMjhRWmRna0ZXZmd4QzE1cWJrMk5FTXdrMVhteXoxQ3dDQy1YV1ZNODlobkc0T29iTHBmMGE2Y1JxdnQwa2hwWTJYNlB4dXljejNIUEVWcWd3?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-26T13:34:23+00:00"
+    },
+    {
+      "id": "hl-768fde364b1efe92",
+      "date": "2026-12-26",
+      "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-26T06:27:27+00:00"
+    },
+    {
+      "id": "hl-b46600ae1e6c4bb1",
+      "date": "2026-12-25",
+      "title": "After Years of Flying in Space, They Say Their Biggest Mission Is Here on Earth",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGpBZDA3UkV3NnczZDJnMTlMUGEzRWl0eVhLSkJVYk9XWTV4OW5USU5CZjlIV1FYZ0d0VEVsZTJoaGNfelhFQ1dfVDNkMktRTmxEeHZqbEx3bVlsaTBfZTJoanI3cnJWRzhqQ2czTk94cnhiMkFQTS1Wbm85dlNJcU9MVU1oOENnbndEd05SQk94Q1lLaUJ1Vkljd2hidElvdW9IU2xXR2p1Zl9aZlJ4UzJJVWhLdVV6UWZ6X2dHejhLSG9sSlo3eTY5dw?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-25T02:00:00+00:00"
+    },
     {
       "id": "hl-18b2980f4895abdd",
       "date": "2026-12-22",
@@ -62,30 +254,6 @@
       "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
       "source": "SpaceNews",
       "published_at": "2026-12-17T15:52:56+00:00"
-    },
-    {
-      "id": "hl-83d5f415ad94ad79",
-      "date": "2026-12-16",
-      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-      "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-16T19:02:39+00:00"
-    },
-    {
-      "id": "hl-cbeb620c2c0849ee",
-      "date": "2026-12-16",
-      "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-      "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-16T15:00:00+00:00"
-    },
-    {
-      "id": "hl-8e031c9f2a91ecb8",
-      "date": "2026-12-16",
-      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-      "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-16T15:00:00+00:00"
     }
   ]
 }

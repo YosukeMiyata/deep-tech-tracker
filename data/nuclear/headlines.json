@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-29T17:48:23.806195+00:00",
+  "fetched_at": "2026-12-31T17:46:12.622497+00:00",
   "theme": "nuclear",
   "sources": [
     "日経",
@@ -12,15 +12,31 @@
     "東洋経済"
   ],
   "fetch_notes": [
-    "日経: 9件",
-    "Bloomberg: 4件",
+    "日経: 失敗 (HTTP Error 429: Too Many Requests)",
+    "Bloomberg: 2件",
     "Reuters: 5件",
-    "CNBC: 1件",
-    "WSJ: 6件",
-    "日刊工業: 1件",
-    "東洋経済: 8件"
+    "CNBC: 失敗 (HTTP Error 429: Too Many Requests)",
+    "WSJ: 3件",
+    "日刊工業: 0件",
+    "東洋経済: 6件"
   ],
   "items": [
+    {
+      "id": "hl-4cb3bd5ac92567a6",
+      "date": "2026-12-31",
+      "title": "Exclusive | America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlE1RzZKOEctNXF3R0sxTmVCQ19lQkRneUJWRDVkNHRhNTdtVm95b3R4cGhCWWpqbkx4N2pZc1pVODg2emI1QnFINEFFbzkyRllqVzZtaVpZWkdJT3BaYVdrQVRsel9QZ2EyQWx0UzQ5YTJBM3J2RzFhQkhfVU42NlRnWWtZNFNwV2R3MVVYZjlGcDh6M3BtNXNJVkMxTmdCR19MOHBNVjRLcG01U2JLOERSX0didVRj?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-31T01:00:00+00:00"
+    },
+    {
+      "id": "hl-6758b3aee2726585",
+      "date": "2026-12-30",
+      "title": "ONE Nuclear Energy Inc. (ONEN) Historical Prices - The Wall Street Journal",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81M09ia18xVWx5NlVYZHg1cFZWTGVBTUp1TmdKdzB6ZklrQS11aWg3em9YaVhjUFh3OGpyaU5xY3RpcVFYY1JWVmZyWGhfNlRYakVINm50WjE4ZTl4d05VWUdzTUkyM0xqcDBBSHpaOUd2UWJ1elFFYlh5RlhWa2s?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-30T00:13:58+00:00"
+    },
     {
       "id": "hl-003c317367bad7b1",
       "date": "2026-12-28",
@@ -30,10 +46,26 @@
       "published_at": "2026-12-28T10:55:43+00:00"
     },
     {
+      "id": "hl-fe28799bf065a10b",
+      "date": "2026-12-27",
+      "title": "アメリカが小型原子炉へ舵を切る理由 日本製鋼所依存からの脱却とSMR2011で見えた規格競争､日本は現実を見ているか",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CRG44bFpuQS11S0g3QU9xbmRZSmZKQzEwekQxTVBJdjJvSzhuSWZ3Tk92eURjWjk0SUxkNkZKWFUxemN2Tmt0QTVHN1VNbEt6bHFlWURBejZCeFE?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-27T21:00:00+00:00"
+    },
+    {
       "id": "hl-850609ed99b212c7",
       "date": "2026-12-27",
       "title": "アメリカが小型原子炉へ舵を切る理由 日本製鋼所依存からの脱却とSMR2011で見えた規格競争､日本は現実を見ているか",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCUUZkbWdFZUxvYTA5SDFZRFNjYnpXODhzRUJ1UVpxOXJGY1dCZ2ZxczdrMEZ6ejJ2dUUtUnhfS3BmSV8yWlZ4VTJEWndyNFNRSUxmOF94NTQyV3c?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-27T21:00:00+00:00"
+    },
+    {
+      "id": "hl-6c5235578f9aa6f8",
+      "date": "2026-12-27",
+      "title": "アメリカが小型原子炉へ舵を切る理由 日本製鋼所依存からの脱却とSMR2011で見えた規格競争､日本は現実を見ているか",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0QkF6OGNLMjNLbzZ4QU5zMk9YS1VQaWhXaXU0b21zdHp3NXkxTEM4SkhxU1lYNVlQTWtTU19tSTFNLXRoYnlQcFNfd2tXQm5ZUVE?oc=5",
       "source": "東洋経済",
       "published_at": "2026-12-27T21:00:00+00:00"
     },
@@ -46,28 +78,12 @@
       "published_at": "2026-12-27T14:09:41+00:00"
     },
     {
-      "id": "hl-d23f4525d05c0211",
-      "date": "2026-12-27",
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXBVNGFheU5CWHE5ZHdVSWo5SFAxT2docUlRaE5kME5jdlBxX1lRVEVKZm82a3FpTF9TUU9YNUFQemJXei1RMzA3MDh5Tk1zbFZNXzNVMVJWejNVZ1Vtb0wta1VuRnFGcXA1Q2ZUUWdJZzM4MHdMNGtlYTY3WkctVVIyNmNTZmNkSnFnS3FKZFMyWEdtWlphX2ptb0VnUHNaeWtzc9IBqgFBVV95cUxQYlc5dkJnMGRjaUtQbkJZTDhJUm5oZjZmZTJrLXFaYkJEVnpnUXBEQWtoZXR4SW9UckhXWm1BdndaQmdGWm9CT0F3Rmphekl1Z1ZtY3V5M1FjOTU1Yy1vMk9pb2p5WTFMZnN2ZzBtcXY1bnp5MnFIODdqcmV3cTlQY2RGSWt1RHJFZlVQc1cxZHE5b0xCVnRUeVJ3dlpCejAyWFFXWWp0QVBKdw?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-27T13:42:06+00:00"
-    },
-    {
       "id": "hl-db7725fcbc803efa",
       "date": "2026-12-26",
       "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
       "source": "Reuters",
       "published_at": "2026-12-26T04:19:00+00:00"
-    },
-    {
-      "id": "hl-7e96b8e6ab101d73",
-      "date": "2026-12-25",
-      "title": "画像 | アメリカが小型原子炉へ舵を切る理由 日本製鋼所依存からの脱却とSMR2011で見えた規格競争､日本は現実を見ているか",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04ZXpqM0FoM3laVm93TTN3d2Frc2trS05jd05BdWp5S1BlbW41RmZGOG9Idkx6X01TUC1iNmdGZHFPb0pVQzlyeHlURzJZN0NEZXZ3aGVLZw?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-25T21:00:00+00:00"
     },
     {
       "id": "hl-8bf66bffc8890c0d",
@@ -78,148 +94,12 @@
       "published_at": "2026-12-25T13:32:52+00:00"
     },
     {
-      "id": "hl-257cb2bdee5f27d8",
-      "date": "2026-12-25",
-      "title": "北陸電力、志賀原発の津波防護施設を設置方針 規制委会合で表明",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PUHFoU2VaZkZod1lHejBKVTFmdFdobjRmNFFOcGxILWRIcW9VSHA5eDJsM3VrTkRGTWxmZHQ1WXBXR2xPUEFhdHhENW43UlV3WWJ3S1NMXzh6Z2RQN1pBUWdmNlBQM0hlaGFRdw?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-25T10:30:00+00:00"
-    },
-    {
-      "id": "hl-3ada93b2c6d51048",
-      "date": "2026-12-25",
-      "title": "中部電力、原子力トップに初の事務系で組織刷新 前会長ら役職外れる",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pWEdvRkJrY01IRmdxTl9vbGhFRnhZLTRYanFPTWhxWUpwUGtpbHBhR05aTFpETDBwdXFIcW1HRENSTHAyOW9hbnMtRGVTbXM1MTVDaHF2OW5oaVFfaHFIejBlVGhzTzBaYnV4VA?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-25T08:23:41+00:00"
-    },
-    {
-      "id": "hl-02381ad36a3f12e3",
-      "date": "2026-12-25",
-      "title": "児童ポルノ禁止法改正案は継続審査に／そして、原子力発電を考える（第25回）電力事業の歴史を追う――オイルショック、電源三法、次世代軽水炉 - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1NSMkdmRWpFX2ZXTjJOSG1qZkV2dE9uOV9TdUNqY0dENGVCRE9DVFU1TG5iYWlhbW9lN2JlMFBNZmxGVmJHdi1oQXc1Y3FHc0ROTXJxczRLQTFRYkdIRDh4QVFaQzJXYjhlclVGTWk4VVVvcm1aRkR1dFNNVm1oNndocmdRdXRhUTdNdzZxTW14dUtJYUw4?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-25T05:41:03+00:00"
-    },
-    {
-      "id": "hl-8301fbc795fc5c86",
-      "date": "2026-12-24",
-      "title": "Nano Nuclear Energy Inc. (NNE) Financials - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oNUZ5ZGh4NGxnSkhfWFRZd1JmQUhFblB4S0JWTVNjQU56NnlxVldtQkFZZ3JKMDRLQ0VjZUlzaTJWUnFKTk5zQVp2NEZtd25YaFhZQUJJdzdxZWlsaUpJbWJiaHlvci1fWFZYTmhmSWtUNWJBZGJJaA?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-24T21:56:00+00:00"
-    },
-    {
-      "id": "hl-ae3c463200cd0ecc",
-      "date": "2026-12-24",
+      "id": "hl-5499d971a1860d64",
+      "date": "2026-12-23",
       "title": "Eagle Nuclear Energy Corp. (NUCL) Financials - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56QWFPOWVLS011V3Vyanl6dkdSM1NWSHVrSjBCSzFYQlQ3NGxyYmRsUHFpV2RmX1lBY19nUzRvR1BhcllvaUlXb2xjcEhhMEVtUzY4Ykc0Ry1UTHhicVVZRkE5SEJLOEk3dWx4WXpXeUVnMnNJS0h2dUhB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YY2wwSjBKTGJFMkJFdVZvNXF6QzRWaF9UMi04Qk1QeFY1RnplbFkwT2tLMHprY0ZJUW1YaGhVc2pIaUdYb1RfUTVEc3NZcVBpWmsyN3V4aWNhRUx0ZUp1d0FQWWR5YjhLLXNqVnpoY2tXcm9jWTZidmVTMlNIMEk?oc=5",
       "source": "WSJ",
-      "published_at": "2026-12-24T18:00:00+00:00"
-    },
-    {
-      "id": "hl-d55f8fa88f7829e7",
-      "date": "2026-12-24",
-      "title": "東京電力、柏崎刈羽原発7号機の再稼働に必要な施設の工事再開",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YWElnUXd3WWxQMF83Rzh5QmdQM2IzT3BwR2twaEhvcXJaczVhczNQNThOWFBXUmw0UGI0SHdRZ294ZS0zczVGT3Y1U1BGYUZLR1NUSlo2ZjVfSVdmOWx2eW1hMWNfYzVQMGRSeQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-24T06:00:00+00:00"
-    },
-    {
-      "id": "hl-943700a5a6db4bbe",
-      "date": "2026-12-23",
-      "title": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGxUQVNnNUZqU1BoVHd4Z1k0d0JpOExLbzBkZmF0VWU2Wmp0MTRFeE51MVBuN0ZpbzVwMVkxbWlxQ0Y4WHYxYW5NQVdOLWt5RDFOSm54aXdCYm4wNkF4T2wxMG5vQWZweTl4RlZWbFhZbURhbjgyS1ExNGlZQVc1UXo4ejVQVUk2MlNQa2NrR04tQ3M0ZXJma0VRZk05N2V6YnkyeVVFZlp0Q19SdEhwS0tmOE9VQ1I2eU5yNklaRVF5TktyZEE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-23T23:38:08+00:00"
-    },
-    {
-      "id": "hl-fc32fa2f1b13998f",
-      "date": "2026-12-23",
-      "title": "原子力ルネサンス再来 - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSkZaVEZMb2dxT0RGQkNkVVJJa0FDZnRidTJTTkVVYUxYZERHSVBWaDVabTZHbU5kWEU0cEREUFJjdzZtUFRRWnluRjkyNmQ0UV9CRTBLQ0JYaUZuUXhPWTdMZjhZclNVa3d3UzgzQWZ5b3ptNzBVdnFzQ3l1Zkd1TTExYUc1TDRHMXptQlpMUFVlUVpQLVhjNlZkLWpUZlFiWlZYZklXMFdYVXhZUjFRdlhqUDJVbXFXNDk2bDNEMF9jSWN1U3c?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-23T21:31:50+00:00"
-    },
-    {
-      "id": "hl-1517382b08c2deac",
-      "date": "2026-12-23",
-      "title": "ONE Nuclear Energy Inc. (ONEN) Financials - The Wall Street Journal",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0w5VjI1bFVzVVpvUGJMTE9ZOTBObWh4aFpRa2pKbGQ5TDFIT3ZXbm0tMm5qQUhLelBUY21fNjY1WHliM2xWcVdsRGJ2UVUxMGVid2ZGU19TS05mOENvWnZURlNOMW5LdDdmaWRSeHdkWVZHeWRMbHZaLTdPMU9xemc5bw?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-23T20:59:00+00:00"
-    },
-    {
-      "id": "hl-9e1fc9e4bdef2e6d",
-      "date": "2026-12-23",
-      "title": "浜岡原発3基、停止長期化へ",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wNnZfYlV3YXRhQ3hPZkxaOFBKWmU2V1h0b1JSaW42Wl80ZGNZZzE0YzFIZzFnbFhXemc1WnUyeFY4S1RYUUk0b3drWVN1OEREVmMxeTNWdVI?oc=5",
-      "source": "日刊工業",
-      "published_at": "2026-12-23T20:00:00+00:00"
-    },
-    {
-      "id": "hl-87b9ed1071d1c45b",
-      "date": "2026-12-23",
-      "title": "Watch The US Town at the Center of a Nuclear Future",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmZSM0t3Vl94N180MnlTdXlnbmxCOEQ2RGlrUUVMRGRfZkd4cnJnN2NEM01FWjFER2thZU1KMDBYQmtvNVJCVXpPTXpnZUthYXp3emgyZTNUUWg4UFNEZlc5QkZqTnF2ODVjZ0pmaWIyVHpIcGh2NWlzRFJaYnVyTFlya3d6NF9tVDlxYzYxeloyWEx0aGFlSk16RWR6UEozM2c?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-23T17:06:27+00:00"
-    },
-    {
-      "id": "hl-b67e8a506f5f23e2",
-      "date": "2026-12-23",
-      "title": "Scrapping Specialists Chase Windfall as Retired Nuclear Subs Clog Docks",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVBMam1hLTFLN2xYSjhXdTYyeVlydlpJWGtZYUZOVEgwa09qRjFFX2xjVXprNm84THV2bi1DS09WYUpyNTFkbGdvdXQ4cWM0R1hRME9aVW52dUdFTGZzLUthMTJvTHVGU1BUQTBkUHYyOG5RWTNnbjRPV2h3Z3VSMWdhQ2JMVVlYRTUwTWw0WDI2ZFM5LWw2UGZzSTFsWDlDelpNdkthblZ4ZElsZkhxcjh5VnlnVUF2?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-23T12:09:00+00:00"
-    },
-    {
-      "id": "hl-99d5506ef66f3675",
-      "date": "2026-12-23",
-      "title": "東北電力とフランス電力公社、原子力分野で協定 発電所保守などで連携",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UcFB4OENrY0lESGRyZElWQVFkV2U4QUZFT09KeTQ5NzFhZkFib1M3U2ZsRWdiT1N0TUxQcnYxRjBEUUJwV3JjN2Q0WDlsSDRQMjVYY1liS2lrbEFxUzNIWXVEekZjZEwwalBVYQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-23T07:45:23+00:00"
-    },
-    {
-      "id": "hl-9db5babb38f1f79f",
-      "date": "2026-12-23",
-      "title": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXVFVzFZOXJMUEt6VnFoaUVMVHB6UEQ5a2UyVXFPNnNyZjNSUFNPdVJkdzhTVFhtQkVOR1VKeHJKQ1MzSjhteDFxZUNrTkY4YThqTUZUZE1WYW9PVjZsa1FVQzlqOHY1R3Fxc1NRQjlvOHhuS2VrUF9HWkViVHRacGplOFA3ZDF3NDBYOFZveDJncWJxd1dYYktWaEJRd3U4UVM3cUN0WmNmV0pwbXgw?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-23T04:47:06+00:00"
-    },
-    {
-      "id": "hl-98c62725cb22d08a",
-      "date": "2026-12-23",
-      "title": "浜岡原発の追加検査を正式決定 データセンター急増、電力確保には逆風",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWGhNcDVtcFpkR0J3cjVnWVl3NzJZQ08wNTJHenF2b3NQRmgwc2s3VmYwX05ZWThJV0tycjA1TUNiTTFOUWRsLVhqQ0N4WXY5aHF4cXdIWks5dDcxeVd2MngybTN0RDkxVDRTYw?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-23T03:16:24+00:00"
-    },
-    {
-      "id": "hl-fbbfd468e781f359",
-      "date": "2026-12-23",
-      "title": "東京電力ホールディングス[9501]：原子力損害賠償・廃炉等支援機構からの資金の交付について 2026年12月23日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TVFZ4QTFDWUNrSmN6VFJxLTI0M3oyY3RNbE5Mdk9NVmxYdWd6TUlrbkstSTNxRUNtc3dpUXBPb1ppT3Q1X2F1SzFlSkQ4UWlFWE1JeFpZa19sd2I4TG9mbnpjdmd3ZFNwYVE?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-23T02:00:00+00:00"
-    },
-    {
-      "id": "hl-904169f51dd63d9a",
-      "date": "2026-12-23",
-      "title": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVFaQW1qSC1QdzhGUW1FeFJnU241ZVVlekZxWHFYU1NtQ2Nsc1ZoUzZXVk9DV2UxR2NmWTAydC1HaE9CQTJ1MVI0Z1JyRzlSazQzeVhfWF9tLXhCUTY2Z3V5a2l0TjdrdWlfT20ta0s4bHZOMG9YQkFnZ1ZLc1VFU3JrblFBdEYwOEhaVEhrSGxudklkb3JvR0ZsN0hYX2dvWXVWb3BmLTRNbHc?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-23T00:01:00+00:00"
-    },
-    {
-      "id": "hl-fc194cc11197f37b",
-      "date": "2026-12-22",
-      "title": "【兵庫】原子力製品のコスト見積及び予算管理業務 - 日経転職版",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zRmNCN0ZYXzdfNU0ydjJCTF9sZmwtN0JVR1JsVHNkQmxMTzVPNUZlb1ZZWTFyYS1yUnJieFkyQ1BDWGVJTGZYa2xJTHdpRFhHcVl2LXJ1ckhrbHFPWm90SXBITQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-22T06:31:19+00:00"
+      "published_at": "2026-12-23T01:39:42+00:00"
     }
   ]
 }
