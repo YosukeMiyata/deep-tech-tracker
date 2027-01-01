@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-31T17:46:10.426321+00:00",
+  "fetched_at": "2027-01-01T18:00:46.103254+00:00",
   "theme": "space",
   "sources": [
     "日経",
@@ -13,10 +13,10 @@
     "SpaceNews"
   ],
   "fetch_notes": [
-    "日経: 失敗 (HTTP Error 429: Too Many Requests)",
-    "Bloomberg: 13件",
-    "Reuters: 6件",
-    "CNBC: 2件",
+    "日経: 8件",
+    "Bloomberg: 11件",
+    "Reuters: 9件",
+    "CNBC: 3件",
     "WSJ: 2件",
     "日刊工業: 0件",
     "東洋経済: 2件",
@@ -24,20 +24,68 @@
   ],
   "items": [
     {
+      "id": "hl-222e8fcb790c5c50",
+      "date": "2027-01-01",
+      "title": "Brian Bjelde, Space Exploration Technologies Corp: Profile and Biography",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JSEhCS0Fka3V5U01aQlZjQ1hYSWlBcWNsVklhRE9FNVcyMUhZZGpNT2ZKVWNsUzRxX3lTWWJscE9nMk1YaUNMWW13QWpQZTRMWVI3ZXlocHpjMG1YUGc?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2027-01-01T07:52:18+00:00"
+    },
+    {
+      "id": "hl-32b137e4db604cfb",
+      "date": "2027-01-01",
+      "title": "Space Exploration Technologies Corp",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90dllScWI3RTF2ZmszZTRRNWxVQm1fYnZFeXl5SkZVRUc4bzlZX2dqMFRqWGwzczNKWVBJVzUtUEYtTzhYLUVrdTV6M084cnhtb09famUyUmxEa3J4V3l0QnpMWQ?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2027-01-01T06:48:42+00:00"
+    },
+    {
+      "id": "hl-371d45adfdc8ef11",
+      "date": "2026-12-31",
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-31T21:14:28+00:00"
+    },
+    {
+      "id": "hl-994395b28654a3d7",
+      "date": "2026-12-31",
+      "title": "画像 | 株価低迷の宇宙ベンチャー･アストロスケール､｢期待外れの防衛予算｣｢大型案件の遅延｣が資本政策に及ぼす影響",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IU3J1dG5uaTFRUGRqT2k2ZFZDYXUySWd1RmpKT2E5cnV4andudjFJeWhENWJGWEJjMjFsd09obXk1N0dCUFB3MXpyaHZrR1NYaVNmdHViamdMY2t0b1E?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-31T20:52:14+00:00"
+    },
+    {
+      "id": "hl-5d4b0bb8a5daafb8",
+      "date": "2026-12-31",
+      "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-31T20:26:07+00:00"
+    },
+    {
+      "id": "hl-9578852e7958a29a",
+      "date": "2026-12-31",
+      "title": "光の時代、半導体・宇宙・量子で到来か 編集長の注目点 - 日経テックフォーサイト",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWE1bjNjekFZa1VsTnoyT3J0NTNyMUlkSmM2MnBGQnAwcDlFTzJBSHZRY25TTEx6MFA2NmE2c0h4NEVuN1hJNVJNMkFJUmxVQTBNU09mb212N2pUbjQ4WkhPUzc2MURURHlndGpJQUo5aGdzRFVDMm0tSmJqaVhRSElvWFB1dGc?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-31T20:00:00+00:00"
+    },
+    {
       "id": "hl-c177008500d8856a",
       "date": "2026-12-31",
       "title": "IOWN､宇宙､造船､海底ケーブル…2027年の大飛躍を先取り！ - 四季報オンライン",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ITWF0dWpyT3ROcXZHcG14S1hEamtCcEVRcnJOUnhiWkEyV2s0dnlYcDF0Ukg3eTJqeGhLVFg1Uld1Z2g2ajF4Z1BvelVWRkxVOXJZOHd4bw?oc=5",
       "source": "東洋経済",
-      "published_at": "2026-12-31T17:00:10+00:00"
+      "published_at": "2026-12-31T08:00:00+00:00"
     },
     {
-      "id": "hl-ce2c3d38c271a9dd",
-      "date": "2026-12-31",
-      "title": "画像 | 滞空時間6秒､公道不可の｢ロケット｣モデル——テスラの《空飛ぶクルマ》は商機を生むか 12ページ目 | ビジネス",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DNDUwTU1JeVp2YmJjYVRtNTNSbmZIRUlKVTVBMm1DVV9KT0RtTDRSZmVDdl84UnlGazRmUVh4SGd2YXktLWM2Mmx0dnJ5MHhMSUJmdEJYVndUVFlvUmdr?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-31T08:39:09+00:00"
+      "id": "hl-5e9c4be9e99ecfd0",
+      "date": "2026-12-30",
+      "title": "数学の難問解くAI・画期的な膵臓がん治療薬・ローマン宇宙望遠鏡…2026年の科学ニュース3選",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUEZreTJrdS1QUUlsV3RjcUo0V3VmT3dSTmhGX1JZM2xCdmJWR3hfaVJFSXBVZXM0U3owNEZOLXlwS2ZZZGxTbU9KMzJya1RiMmV0VXdHREMzMS1ueE0wUmZ2aE9Rdjg5bWR5S2VLdlRZYnFtWFpISnBvNlktall0Z2VIUmoxTC1WaG5F?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-30T21:30:00+00:00"
     },
     {
       "id": "hl-b39f4dfc1c501966",
@@ -46,14 +94,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-12-30T20:49:05+00:00"
-    },
-    {
-      "id": "hl-32b137e4db604cfb",
-      "date": "2026-12-30",
-      "title": "Space Exploration Technologies Corp",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90dllScWI3RTF2ZmszZTRRNWxVQm1fYnZFeXl5SkZVRUc4bzlZX2dqMFRqWGwzczNKWVBJVzUtUEYtTzhYLUVrdTV6M084cnhtb09famUyUmxEa3J4V3l0QnpMWQ?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-30T20:45:59+00:00"
     },
     {
       "id": "hl-c61b430128ea1433",
@@ -78,6 +118,46 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Szg0NGFUTXZPSzVfSElSTHhQX3RHSUUtQXVXR2JSMWZBX0dRd1Q2U0xFVEN2WHJaYkY1bUhzZV9idU1Od3NUcXVtOHdsVERWaU9kUlNrenYtY1UtNkE?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-12-30T13:49:47+00:00"
+    },
+    {
+      "id": "hl-15b2029f2fc07a9b",
+      "date": "2026-12-30",
+      "title": "Opinion | There’s a Strong Case for Looking at Space",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTVpiaVhJT29LVkQzRUt5ek1sY1YzN2pXODNfQWVsRUFnZENPc2VaNHlmcUNGVksxSnVaYWpLMXcwUG5ReXZNNEt6c2l5OFppUlRvWDNBMXZ5bGdiNWlfb1ZtN3dOb1JfTWhpSTBGNlI3QThuVEN1cjNJbVJtbEJwRUlqcXRXNWg5RWttZjNWMjRSM25uamhHb1N3?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-30T11:15:00+00:00"
+    },
+    {
+      "id": "hl-b1ea545154d59bfa",
+      "date": "2026-12-30",
+      "title": "防衛・航空宇宙 欧州株（ネットリターン）ＥＴＮ[498A]：上場ETNに係る信託財産状況報告書の開示について 2026年12月30日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ycEg2bEYtbU9BVTVjZmQycHlvRnlxY2RkV0RFazBmV3VRNkRGODdtOEhOcVpUNVRCOHBSbG05UWNYNVZhTU5VU3luWWZ0U1RhTUt5OV9VWGVpYi11RjhMLVJXNnpPM0g3MEE?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-30T06:30:00+00:00"
+    },
+    {
+      "id": "hl-0af5555777acde86",
+      "date": "2026-12-29",
+      "title": "アルテミス2・ローマン望遠鏡・はやぶさ2拡張ミッション...2026年の宇宙ニュースを総まとめ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yNjMzNldCSnRzcTBleUtWLVZ2M2NTeGZ2RnNHdHE0cUtPbFprdkRQYWhxWkxxQVo2MHpTZmtHeUJ6dms0X3A0WWUwd3lRbDVrOWtQQmVoa19BdTFMWHFETGJFWTk?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T21:30:00+00:00"
+    },
+    {
+      "id": "hl-5eab7450a0f2c761",
+      "date": "2026-12-29",
+      "title": "New satellite images reveal damage to Port of Havana",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUkFjZTN4NDhVREJBbnFfQWprQU50MTQwV1hEN3diMFUxQmJZUWxtWEJtTjJuUGVIRkZFdzRyUDhBVENYT21EeGtCSVUtNHNCX1RWckJUQllaR1FMTXgtXzJibmxSY1ZSckEtOEVzSzVlcnktanJnRHpsOUpCelFMbzBvUDdyWVpKNVVNck9nZ21mQmpnN1E?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T20:00:00+00:00"
+    },
+    {
+      "id": "hl-50d1d4f20dce17e5",
+      "date": "2026-12-29",
+      "title": "天文学者も圧倒、NASA新宇宙望遠鏡の初画像 1枚に星3億個も",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DOGk0ZU9WWUlUeERpRFVPSEJWVmk2UnJIb0RzaUpwSDk0b3JtVzlkaWdzZXFPY0Z4UklsMFFpbHE1V0JyYnQyVDU2Wm5Fak10Z0dyY1JRNWRxY0tVUmxRNk5fZ2hVNlZPY1FyRg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-29T20:00:00+00:00"
     },
     {
       "id": "hl-2da0d639f496eb72",
@@ -128,20 +208,28 @@
       "published_at": "2026-12-29T12:06:10+00:00"
     },
     {
+      "id": "hl-298bb50efda73f09",
+      "date": "2026-12-29",
+      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T11:45:00+00:00"
+    },
+    {
+      "id": "hl-5038e697b60d84cf",
+      "date": "2026-12-29",
+      "title": "Finland buys $85 million anti-drone radar system after airspace incursions",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-29T09:25:43+00:00"
+    },
+    {
       "id": "hl-32dd54464c085c95",
       "date": "2026-12-29",
       "title": "China reports record 99 space launches in 2026",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUgyUFpkcWhFX2Y3LTFGS0pTVEItSldFMTNzeVU3dFJuOWVFV1RDdVpoSGNFUUl0YTdKV0ZDRmNmX3dTSnVnaXgwWlBndDhUcUVCSDBzczZFcmVWVGlYX3o4dnVYbC1ZT2JQcGtySHh4MWh1RklkUUJCRnlrY1BkTzFlV2RWX1dNSndfN19EX19fR1pwS1lPTm9DUzJwSmZXZ2dqNA?oc=5",
       "source": "Reuters",
       "published_at": "2026-12-29T08:34:09+00:00"
-    },
-    {
-      "id": "hl-222e8fcb790c5c50",
-      "date": "2026-12-28",
-      "title": "Brian Bjelde, Space Exploration Technologies Corp: Profile and Biography",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JSEhCS0Fka3V5U01aQlZjQ1hYSWlBcWNsVklhRE9FNVcyMUhZZGpNT2ZKVWNsUzRxX3lTWWJscE9nMk1YaUNMWW13QWpQZTRMWVI3ZXlocHpjMG1YUGc?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-28T14:37:53+00:00"
     },
     {
       "id": "hl-c06a9266059c9291",
@@ -168,20 +256,36 @@
       "published_at": "2026-12-28T09:03:13+00:00"
     },
     {
-      "id": "hl-3f7df186c2e8771b",
-      "date": "2026-12-28",
-      "title": "Bernd Lienhard, Silicon Space Technology Corp: Profile and Biography",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FS0dleFhabWxPR0Q3R3FXWVpkQURVZWRzc2sta1lOajNuTzN6UVNvcXB6VFNzWHVkc3dFcXRWV0hZYVZBbUd4WkhoWUxtV3Zsc2ZLOXM1SDlKOWN4SThlbTFTRQ?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-28T08:06:22+00:00"
-    },
-    {
       "id": "hl-b8249bac223e47da",
       "date": "2026-12-27",
       "title": "Suzanne Clarkson, Third Space Group Ltd/The: Profile and Biography",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96NU5ESENCWEVRbU5XWEpJbW5KcDJ3VElpdkstMU9ISGhuXzBEZGtmUWM0N0ppVFNYbEdYQXp2SFhQV1BjWnV1SUpIT0NKa2FIT3B2Y0JqU3YwQzFqNmc?oc=5",
       "source": "Bloomberg",
       "published_at": "2026-12-27T21:27:32+00:00"
+    },
+    {
+      "id": "hl-f7000ceb2334b65f",
+      "date": "2026-12-27",
+      "title": "H3ロケット成功、「はやぶさ2」の地球防衛実証 日本の宇宙開発前進",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRFNCYXZTUEVuYXJRTkpvZ2FXRXBLbUNxMTdfVXZyei1VQk1kTURJZldrWV9GaG1RaXowakFfcTVJdXJYU1VseElwbFdmNno0eUxYR2l2ZU05N1ZWOUFobER4bVQ5c2RXQkJEMw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "id": "hl-8ff58f284fd2a3fa",
+      "date": "2026-12-27",
+      "title": "電磁砲・NTTの光通信チップ 読まれた記事〜防衛・宇宙編 - 日経テックフォーサイト",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmdNczNKVl9sbkhPY3N2UHB2V09naC1LTEJVbzdPN2VzRTJTNlJYRFplTktIdjJuWk1WVE9oSEdVQnQzUDhtQkZzbFF4b0hvdkZEWGpFMlJHaVZPMFdSaVVBWVgxWDhTd3hqRjRydXhzVElUVnoyNXpzS2VsdEY5b3p1NF8zbEk?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-27T20:00:00+00:00"
+    },
+    {
+      "id": "hl-0464761b1129111a",
+      "date": "2026-12-27",
+      "title": "スカパーJSATの株価、自社観測衛星で再び株高軌道へ 防衛需要に照準 - 日経ヴェリタス",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CekpOZXBTYjhKQjRMOFc1OUtVbkJna1lGSlJ0b1NVU2FFZm45YnpjSzhrS2w1d3dFZ2dqRk9qSG9icXhpUzUzUjI3QnJQSU00YU5jaEtXbTAwUVQ2STFpc0F2WFc0MHJvNkp1Q0xaQUNLQ1E5VGVUN0lTNTR6UQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-27T20:00:00+00:00"
     },
     {
       "id": "hl-e3cdf6bb2991f16b",
@@ -200,22 +304,6 @@
       "published_at": "2026-12-26T13:34:23+00:00"
     },
     {
-      "id": "hl-768fde364b1efe92",
-      "date": "2026-12-26",
-      "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-26T06:27:27+00:00"
-    },
-    {
-      "id": "hl-b46600ae1e6c4bb1",
-      "date": "2026-12-25",
-      "title": "After Years of Flying in Space, They Say Their Biggest Mission Is Here on Earth",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGpBZDA3UkV3NnczZDJnMTlMUGEzRWl0eVhLSkJVYk9XWTV4OW5USU5CZjlIV1FYZ0d0VEVsZTJoaGNfelhFQ1dfVDNkMktRTmxEeHZqbEx3bVlsaTBfZTJoanI3cnJWRzhqQ2czTk94cnhiMkFQTS1Wbm85dlNJcU9MVU1oOENnbndEd05SQk94Q1lLaUJ1Vkljd2hidElvdW9IU2xXR2p1Zl9aZlJ4UzJJVWhLdVV6UWZ6X2dHejhLSG9sSlo3eTY5dw?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-25T02:00:00+00:00"
-    },
-    {
       "id": "hl-18b2980f4895abdd",
       "date": "2026-12-22",
       "title": "Italian startup Space Industries maps growth plans for new factory",
@@ -230,30 +318,6 @@
       "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
       "source": "SpaceNews",
       "published_at": "2026-12-22T15:00:00+00:00"
-    },
-    {
-      "id": "hl-b56165fd23ad95cc",
-      "date": "2026-12-17",
-      "title": "Using space to fix the weather forecast with Rei Goffer",
-      "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-17T18:31:12+00:00"
-    },
-    {
-      "id": "hl-04b0804d30e65b95",
-      "date": "2026-12-17",
-      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
-      "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-17T16:00:00+00:00"
-    },
-    {
-      "id": "hl-9195378c02694352",
-      "date": "2026-12-17",
-      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
-      "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
-      "source": "SpaceNews",
-      "published_at": "2026-12-17T15:52:56+00:00"
     }
   ]
 }
